@@ -10,7 +10,7 @@
   var ART = {};
   ARTICLES.forEach(function (a) { ART[a.id] = a; });
   // 环图顺序：violet→orange→blue→aqua（相邻色对已过色盲校验；尾首 aqua↔violet 同样通过）
-  var DONUT_ORDER = ['认知与成长', '深度调查', 'AI 与科技', '工程与实践', '商业与宏观', '科学与人文'];
+  var DONUT_ORDER = ['认知与成长', '深度调查', 'AI 与科技', '工程与实践', '财富密码'];
   var CAT_COLOR = {};
   ARTICLES.forEach(function (a) { CAT_COLOR[a.cat] = a.color || '#338ced'; });
   CATS.forEach(function (c) { if (!CAT_COLOR[c.name]) CAT_COLOR[c.name] = c.color; });

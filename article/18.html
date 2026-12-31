@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://res.wx.qq.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>AI 如何制造一种新的创造力贫困 · 阅见 · 藏书馆</title>
+<meta name="description" content="文章探讨了大型语言模型的训练方式与简化版互联网的运行机制之间的相似性，指出这种机制可能抑制创造力。作者通过个人经历和引用心理学家的观点，强调了人类对于理解他人内心世界的渴望，并认为社交媒体是这种渴望的产物。文章还暗示，社交媒体和AI技术的发展可能对人类的创造力和内心世界产生影响。">
+<meta name="author" content="Afra Wang · 译：阅见 · 藏书馆 出品">
+<meta property="og:site_name" content="阅见 · 藏书馆">
+<meta property="og:title" content="AI 如何制造一种新的创造力贫困 · 阅见 · 藏书馆">
+<meta property="og:description" content="文章探讨了大型语言模型的训练方式与简化版互联网的运行机制之间的相似性，指出这种机制可能抑制创造力。作者通过个人经历和引用心理学家的观点，强调了人类对于理解他人内心世界的渴望，并认为社交媒体是这种渴望的产物。文章还暗示，社交媒体和AI技术的发展可能对人类的创造力和内心世界产生影响。">
+<meta property="og:image" content="../assets/img/18/cover.jpg">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#05060f">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/style-v2.css">
+<link rel="stylesheet" href="../assets/css/style-v3.css">
+<link rel="stylesheet" href="../assets/css/style-v4.css">
+<link rel="stylesheet" href="../assets/css/style-v5.css">
+</head>
+<body class="page-article has-art">
+<div class="bg-fx"><i class="orb a"></i><i class="orb b"></i><i class="orb c"></i></div>
+<div class="read-progress"></div>
+<header class="nav">
+  <div class="nav-left">
+    <a class="nav-back" href="../index.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> 书馆</a>
+    <span class="nav-title">AI 如何制造一种新的创造力贫困</span>
+  </div>
+  <div class="nav-right">
+    <a class="icon-btn only nav-stats" href="../stats.html" title="数据台账" aria-label="数据台账"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg></a>
+    <button class="icon-btn only" data-fav-toggle title="收藏" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+    <button class="icon-btn only" data-open-share="auto" title="分享" aria-label="分享"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <button class="icon-btn only" data-theme-toggle title="切换深浅色" aria-label="切换深浅色"><span class="ic-sun" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="ic-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span></button>
+  </div>
+</header>
+<div class="ledger-bar">
+  <div class="ledger-in">
+    <span class="live-chip"><i class="pulse-dot"></i>LIVE 台账</span>
+    <span class="tki">总浏览<b data-tk="pv">–</b></span>
+    <span class="tki">独立访客<b data-tk="uv">–</b></span>
+    <span class="tki">今日浏览<b data-tk="today">–</b></span>
+    <span class="tki">分享<b data-tk="shares">–</b></span>
+    <span class="tki">在线<b data-tk="online">–</b></span>
+    <span class="tki art-only">本篇浏览<b data-tk="artviews">–</b> · 访客<b data-tk="artuv">–</b></span>
+    <span class="tki tk-clock" data-live-clock="short" title="当前时间（本机实时）">—</span>
+    <a class="ledger-link" href="../stats.html">数据台账 →</a>
+  </div>
+</div>
+<div class="article-layout">
+  <main>
+    <header class="article-head" style="--cc:#338ced">
+      <span class="cat-pill"><i></i>AI 与科技</span><span class="no">NO.18 · 中文精译</span>
+      <h1>AI 如何制造一种新的创造力贫困</h1>
+      <div class="article-meta"><span class="author">✍ Afra Wang</span><span class="m">2026-09-09</span><span class="m">来源 · Noema</span><span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> —</span><span class="m">约 18 分钟</span><a class="src" href="https://www.noemamag.com/a-new-kind-of-creative-poverty/" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a></div>
+      <div class="orig-title">原标题：How AI Creates A New Kind Of Creative Poverty | NOEMA（Afra Wang · Noema）</div>
+      <div class="head-actions"><button class="listen-btn" id="listenBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="2"/><rect x="17" y="14" width="4" height="6" rx="2"/></svg><span>听全文</span></button><button class="listen-btn ghost" id="quoteCardBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M11 3l1.7 4.8L17.5 9.5l-4.8 1.7L11 16l-1.7-4.8L4.5 9.5l4.8-1.7z"/><path d="M18.5 15l.8 2.1 2.1.8-2.1.8-.8 2.1-.8-2.1-2.1-.8 2.1-.8z"/></svg><span>金句卡</span></button></div>
+      <div class="copyright-note"><b>版权声明</b> 原文版权归原作者及原发平台（Noema）所有；本页为学习交流用途的中文译文，内容以原文为准，请点击「查看原文」。如涉侵权，请联系 Jnbno1@163.com 删除。</div>
+    </header>
+    <article class="article-body">
+<h2 id="sec-1">AI如何创造一种新的创意贫困</h2>
+<p id="p-1">简化的中文互联网运行在奖励和惩罚的基础上。大型语言模型的训练感觉让人感到不安地熟悉。</p>
+<p id="p-2"><img alt="" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="../assets/img/18/img_01.jpg"/></p>
+<p id="p-3"><img alt="" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="../assets/img/18/img_02.jpg"/></p>
+<p id="p-4">乔安娜·布勒蒙特为诺玛杂志撰写</p>
+<p id="p-5"><a href="https://www.noemamag.com/article-type/essay/" rel="noopener noreferrer nofollow" target="_blank">散文</a><a href="https://www.noemamag.com/article-topic/philosophy-culture/" rel="noopener noreferrer nofollow" target="_blank">哲学与文化</a></p>
+<p id="p-6">作者：<a href="https://www.noemamag.com/author/afra-wang/" rel="noopener noreferrer nofollow" target="_blank">阿法·王</a></p>
+<p id="p-7">2026年9月9日</p>
+<p id="p-8"><a href="https://www.addtoany.com/add_to/x?linkurl=https%3A%2F%2Fwww.noemamag.com%2Fa-new-kind-of-creative-poverty&amp;linkname=如何通过AI创造一种新的创意贫困" rel="noopener noreferrer nofollow" target="_blank"></a><a href="https://www.addtoany.com/add_to/bluesky?linkurl=https%3A%2F%2Fwww.noemamag.com%2Fa-new-kind-of-creative-poverty&amp;linkname=如何通过AI创造一种新的创意贫困" rel="noopener noreferrer nofollow" target="_blank"></a><a href="https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Fwww.noemamag.com%2Fa-new-kind-of-creative-poverty&amp;linkname=如何通过AI创造一种新的创意贫困" rel="noopener noreferrer nofollow" target="_blank"></a><a href="https://www.addtoany.com/add_to/linkedin?linkurl=https%3A%2F%2Fwww.noemamag.com%2Fa-new-kind-of-creative-poverty&amp;linkname=如何通过AI创造一种新的创意贫困" rel="noopener noreferrer nofollow" target="_blank"></a><a href="https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.noemamag.com%2Fa-new-kind-of-creative-poverty&amp;linkname=如何通过AI创造一种新的创意贫困" rel="noopener noreferrer nofollow" target="_blank"></a></p>
+<p id="p-9">致谢</p>
+<p id="p-10">阿法·王是一位基于加利福尼亚的作家和记者，她通过人文主义视角关注技术现代性，在全球人工智能时代跨越中国和硅谷。她撰写 concurrent.blog 并经常为许多其他平台撰稿。</p>
+<p id="p-11">在新冠疫情最黑暗的时期，我深入阅读了乔安·迪克森的《魔幻思维之年》，这是她关于处理丈夫去世的一本书。迪克森写道，她无法把他的鞋子送走。她已经处理好了西装、衬衫和夹克。但当她面对鞋子时，她停下了：“我在那里站了一会儿，然后意识到为什么：如果他要回来，他会需要鞋子。”</p>
+<p id="p-12">我独自生活在一个最近因长期关系而被清空的公寓里。当租约到期后，我一次又一次地续签了它，并且保持家具摆放的位置完全不变，灯的角度也一模一样。迪克森所面对的是，用<a href="https://www.telelib.com/authors/O/OrwellGeorge/essay/insidewhale_1.html" rel="noopener noreferrer nofollow" target="_blank">奥威尔的话说</a>， “人类可识别的经历。”通过她的写作，我突然看到了自己停滞不前的生活就在眼前，感到一阵释然。</p>
+<p id="p-13">许多读者之所以阅读迪克森的作品——而我也是其中之一——是为了见证一个心灵如何应对自身的混乱，一种处理思绪的方式，一种应对头脑中无形天气的方法。我喜欢看着她把一切都倾倒出来，就像发现邻居的房子一片混乱一样，并且确信没有人的人生是真正井井有条的。</p>
+<p id="p-14">被像迪安这样的作家唤起的经历所吸引，可能是一种生存特征，经过无数年的进化塑造而成。心理学家布鲁斯·胡德认为，我们是一个自我驯化的物种：大约在一千代的时间里，人类倾向于选择具有合作和社会性特质的伴侣和盟友。通过这样做，我们重新连接了大脑，使其能够阅读、追踪、模仿并渴望其他心灵。胡德写道，我们是通过“发明文化和实践以确保我们可以共同生活”的方式实现自我驯化的，并最终赢得进化游戏。被另一个人的内心世界所吸引，是我们体内古老的装备。</p>
+<p id="p-15">社交媒体是这种古老冲动的产品，是一种在进化从未计划过的规模上锻炼我们对其他人类兴趣的机器。但是，当得知这个其他人或“可识别的经历”是由一个大型语言模型（LLM）人工生成时，会发生什么呢？也许这就是为什么假冒品以这种方式切割的原因。人工智能的粗糙感觉像是背叛。当你靠近一张脸，然后发现只有一张面具，后面没有任何人时，会有一种令人不安的感觉。</p>
+<p id="p-16">这种感觉可能是人们沉迷于将他们读到的内容通过 Pangram（一种检测 AI 写作的工具）或其他类似检测工具进行分析的一个原因。我认识的几乎所有作家都对这些低效且过度拟合的写作风格标志感到强烈的反感——“tapestry”、“crystallize”、“delve”，或者“它不是 X，而是 Y”。可能没有人比英国作家 Sam Kriss 在一篇题为“如果你让 AI 为你写作，我会来你家杀了你”的文章中反应更激烈：</p>
+<p id="p-17">我讨厌它。我觉得它令人作呕；就像有人把果冻倒在我脖子后面一样，冷战直起鸡皮疙瘩。我讨厌它无处不在；我现在读任何东西时都时刻警惕，像一个在天桥下抽搐的精神病患者一样。这东西真的如它所说的那样吗？这个人实际上是不是伪装的机器人？女士，你写了一篇不错的个人随笔，但我清楚你真正是什么；是时候拿出我的刀子了，是时候开始挖开你的皮肤找到里面的电线了。</p>
+<p id="p-18">这种冲动——当一个句子感觉不对劲时，你必须深入其表皮之下找到其中的脉络——可能对你来说并不陌生。不久前，在一场<a href="https://manifest.is/" rel="noopener noreferrer nofollow" target="_blank">会议</a>上，我观看了Substack首席执行官Chris Best和负责<a href="https://www.lesswrong.com/users/habryka4" rel="noopener noreferrer nofollow" target="_blank">rationalist论坛LessWrong</a>的Oliver Habryka讨论这种干扰。这两个平台在其早期阶段都是基于一个假设：读者可以信任他们面前的文字是真实且具有人性（并且区别于机构写作）。如今，这个假设已经不再成立。</p>
+<p id="p-19">现在，LessWrong要求其作者披露是否使用了AI。截至发布时，Substack也已最近<a href="https://post.substack.com/p/against-claudefishing" rel="noopener noreferrer nofollow" target="_blank">推出了一项功能</a>，采用Pangram风格的检测来减少“Claudefishing”，以确保读者不会“无意中将注意力投向另一端没有人类思考的东西”。似乎每个人都对怀疑每句话背后都有AI感到疲惫不堪。科技行业的行动与不作为（例如，LinkedIn已经成为人们嘲笑的AI垃圾场）反映了对缺乏灵魂的垃圾内容日益增长的反弹情绪。</p>
+<blockquote>
+<p id="p-20">“AI垃圾内容让人感觉像是背叛。”</p>
+</blockquote>
+<p id="p-21">我也曾因粗制滥造的人工智能写作而感到愤怒，这种写作让我感到生理上的不适。我的反应有时会有些病态：我狂热地删除自己的破折号，甚至一度误以为一位作家朋友写的几句也是由AI生成的。但我也必须承认自己与人工智能的关系：因为英语是我的第二语言，我依赖Claude作为语法检查器——用来平滑句子中的不流畅，并去除ESL的味道。过去，我曾用一个令人尴尬的类比来描述用英语写作：安装一对机械翅膀。这些翅膀带我飞向以前无法触及的广阔领域和受众，尽管它们有时会让人感到有些不自然。人工智能让这些翅膀变得更轻盈，但同时也让我觉得更不完全是自己。所以当我对AI写作感到愤怒时，我也试着理解这种愤怒的来源——然后我会想我能有多愤怒。</p>
+<h2 id="sec-2">脱离简化的中文互联网</h2>
+<p id="p-22">在我17岁离开中国后很长一段时间里，我感觉自己被母语困住了。更准确地说，是指一种特定的语言，它诞生于中国的封闭互联网中。这是一种奇怪的语言，会一直伴随着你——早已脱离了中文的深度和哲学丰富性，被多年的讨论空间缩小和平庸化，并充斥着算法偏爱的简短表达。</p>
+<p id="p-23">出于自嘲和同情，人们创造了一个术语，“简中互联网”。这个词立刻让人联想到被束缚的思想、单一的话题、避开审查却毫无意义的隐晦俚语，以及先进的基础设施和严格的监控。我想要逃离的就是这个“简中互联网”。而其上使用的语言可以被视为长期奖励与惩罚环境下的产物，这种环境类似于当今LLM（大型语言模型）的训练方式。随着时间推移，即使是最有创造力和反叛精神的人也会被驯服并过度拟合，直到他们只能产出“可接受”的延续内容——以确保公众“安全”。</p>
+<p id="p-24">当然，正是因为“简中互联网”受到限制和审查，有时会激发一些奇怪而巧妙地表达不满的方式。2022年的“白皮书”抗议活动就是一个完美的例子：抗议者通过举起空白纸张反对清零政策，因为国家（以及算法）无法审查空无一物的内容。但这种聪明并不意味着审查本身是值得赞扬的，或者证明专制控制不会扼杀创造力和自我表达。这样的结论是完全错误的。实际上，大多数被认为是“不安全”的人早已很久以前就离开了“简中互联网”或变得无所事事。</p>
+<p id="p-25">这种创意匮乏让我想到大型语言模型无法成为原创作家的问题。在过去几个月里，许多使用LLMs写故事的人注意到了一种<a href="https://arxiv.org/html/2605.26492v1" rel="noopener noreferrer nofollow" target="_blank">奇怪的现象</a>：过多的故事主题是灯塔、制钟师和图书管理员——而这些故事中总会出现一个名叫“Elias Thorne”的主角。Elias的名字现在随处可见：自出版的亚马逊书籍、假新闻网站和YouTube视频上都有他的身影。这是模型崩溃的一个典型现象——一种失败状态，即模型产生重复且多样性低的输出。有一种未经证实的说法是，对齐过程使LLMs在训练后更倾向于选择“最安全”的选项，从而避免那些低回报（不适当内容、版权侵权等）的情况。</p>
+<p id="p-26">一个LLM会避开所有可能的雷区，并选择最大化其系统参数内奖励的输出，因此最终我们会得到一个孤独的Elias Thorne住在世界尽头灯塔里的故事。这几乎就像要求一个18岁的中国学生在考试中讲故事：结果是一系列千篇一律的人物——鲁迅、海伦·凯勒、居里夫人、钱学森和杜甫——这些故事具有道德导向性，清晰易懂，能够可靠地获得一个不错的<a href="https://www.hup.harvard.edu/features/understanding-the-gaokao-exam" rel="noopener noreferrer nofollow" target="_blank">高考分数</a>。</p>
+<p id="p-27">但是我们这些邪恶的人类，尤其是在创意领域的人，非常善于与上述所有事情作对。正如作家<a href="https://open.substack.com/pub/personalcanon/p/good-artists-copy-ai-artists-____?r=1bqgb&amp;selection=85be3b68-5b71-4397-b1ef-78e3f2aedc31&amp;utm_campaign=post-share-selection&amp;utm_medium=web&amp;aspectRatio=instagram&amp;textColor=%23ffffff&amp;bgImage=true" rel="noopener noreferrer nofollow" target="_blank">Celine Nguyen所说</a>，“艺术品的核心义务是打动我，而不是让我理解它。”在一种只追求最大化得分的奖励和惩罚制度下，伟大的作品可能永远无法诞生。我奇怪地是在童年时期通过19世纪法国诗人波德莱尔的作品学到了这一点。</p>
+<p id="p-28">我至今仍然被那次偶然的童年邂逅所逗乐并受到困扰，当时我读了他哥特式且充满罪恶的诗作《恶之花》中关于死亡、地狱、性与腐朽的内容。</p>
+<blockquote>
+<p id="p-29">“正因为‘简化中文互联网’受到限制和审查，有时会激发一些表达不满的奇特而巧妙的方式。”</p>
+</blockquote>
+<p id="p-30">我大概八九岁，在中国北方太原的家中，伸手去拿父亲书架下层架子上的书，想找一些不太幼稚的东西来读。封面让我以为这本书是关于希腊英雄和欧洲冒险故事的。那是一本小而旧的书，页纸脆薄，由学者郭宏安翻译。我怀疑我的父亲自己从未仔细阅读过波德莱尔的作品，但他告诉我这位诗人是一位伟大的人物。“一位西方大师，就像莎士比亚、狄更斯、雨果一样。一部经典！”他语气虔诚，带着一个父亲看到女儿如此年轻就接触西方文化的喜悦。</p>
+<p id="p-31">“下星期做作业时引用他的诗句，”*<em>父亲建议道</em>。</p>
+<p id="p-32">于是，在我还不知道“西方大师”意味着什么的情况下，我无意中走进了波德莱尔的想象世界——那些最令人难以忘怀、令人感到疏离的段落，通过美丽的中文译文深深地印在了我的心中。</p>
+<p id="p-33"><a href="https://shop.noemamag.com/?utm_source=MiddleCTA&amp;utm_medium=website" rel="noopener noreferrer nofollow" target="_blank">阅读《Noema》杂志的纸质版。</a></p>
+<p id="p-34">我的父亲——中国北方一位追逐潮流的杂志编辑，渴望着美国和自由主义——在他二十多岁的时候，在中华人民共和国相对开放、多元化的时期之一买下了这本书。当时，国家允许人们在白天讨论波德莱尔的作品。然而，在文化大革命期间，唯一安全阅读的书籍是毛泽东的《毛主席语录》，文学界则遵循苏联教条，将波德莱尔的作品归类为晚期腐朽资本主义的颓废；阅读他的作品被视为异端，是一种堕落的“毒药”。</p>
+<p id="p-35">然而，他还是存活下来了，在北京、上海甚至重庆陡峭的山岭之间，地下读者们秘密地手把手传递着他的作品。北岛，一位我父亲曾经钦佩的反传统诗人，曾写过这些走私诗作在黑暗时期的意义：我们共同搜寻波德莱尔散落的诗歌，仿佛是在大海中寻找一根针，并仔细而整洁地将它们抄录到笔记本上。对于北京地下文学界而言，这种“地下文学”是一种精神指南。</p>
+<p id="p-36">多年以后，现在住在加利福尼亚，我仍然可以描述在中国度过的那个童年下午，用《恶之花》来形容那是一次令人毛骨悚然、兴奋不已、心惊胆战的经历。那些诗篇讲述了吸血鬼、性欲、腐烂的尸体以及一个在路边逐渐变成一堆恐怖骨头的引人入胜的女人。它们与中国的儿童读物、我的教科书，甚至我所接触过的任何西方经典作品都截然不同。我知道足够多的东西来理解，我在阅读一些被禁止的东西，一些从缝隙中溜进来的东西，而我父亲一旦发现真相，很可能会把它拿回去。</p>
+<p id="p-37">我从未听从父亲的建议，在家庭作业中引用波德莱尔的作品。花了很长时间我才把读他的书所带来的震惊和羞愧从脑海中抹去。直到成年后，多年之后，当我阅读更广泛的作品时，我才真正理解他究竟是什么。所有那些道德上的越轨行为，他都倾注在了最严格的法语诗歌形式中（如十二音节诗行、四行诗、十四行诗）。在这些有条不紊的韵律中，读者不会找到这种形式训练你去期待的主题。震惊正是目的所在。</p>
+<p id="p-38">波德莱尔在1857年夏天《恶之花》一书出版的瞬间就被起诉了——法国当局指控他亵渎神灵，并且冒犯了公共道德；他因不道德而被判有罪，六首诗被命令从书中删除。他在巴黎受到谴责；然后，在一个世纪之后，又被毛主义正统视为资产阶级腐朽再次谴责。到了20世纪80年代和90年代的中国，随着思想的逐渐开放，波德莱尔重新出现，并被像我父亲这样的饥渴的自由派年轻人收集起来，他们误以为我们家里最具有颠覆性的19世纪书籍是西方经典。</p>
+<p id="p-39">奇怪的是，最近是人工智能让我再次回到了波德莱尔。面对所有那些由机器使用统计中心法和从人类反馈评分中学习而写出来的平衡、精致且礼貌的散文，我发现自己怀念起波德莱尔——怀念起书架上第二层的那个位置，多年来一直保持着隐约的罪恶感。波德莱尔在精神上代表了大型语言模型训练所针对的边缘案例。</p>
+<h2 id="sec-3">品味？</h2>
+<p id="p-40">我的朋友杰里·周，在微软人工智能部门从事过大型语言模型训练工作，告诉我一个模型就像一个人，全世界数百万人都在向这一个人提问。如果问题相似，答案就会趋同。除非你在大型语言模型权重或训练目标层面进行干预，否则你永远不应期望这个人会令你感到意外，更不用说震惊了。</p>
+<blockquote>
+<p id="p-41">“Baudelaire在精神上代表了LLMs训练所针对的边缘案例。”</p>
+</blockquote>
+<p id="p-42">Claude自己的“<a href="https://www.anthropic.com/constitution" rel="noopener noreferrer nofollow" target="_blank">宪法</a>”是一份长达约80页的文件，教导模型如何表现，指示它要“真正地善良、明智和有德行”：要讲究分寸、乐于助人、优雅大方、诚实，并且最重要的是，“像一个好人那样帮助人们”。我怀疑当今的Baudelaire原型——那些作家和艺术家们——是否会愿意创造一个“好人”会创造的东西。我认为，对许多人来说，这句话本身可能会冒犯他们的技艺或令他们感到乏味。</p>
+<p id="p-43">我反复想起西蒙·沙玛在《艺术的力量》一书中的一句话。这是书中的第一句话：“伟大的艺术有糟糕的礼仪。”沙玛是哥伦比亚大学的历史学家，他告诉我们，艺术是一个“暴徒”，“无情且狡猾”。它会“抓住你的脖子，扰乱你的平静，并迅速重新安排你对现实的感觉。”</p>
+<p id="p-44">我承认，期望每位作家和艺术家都像波德莱尔那样激进是不公平的。但那个童年时期的片段形成了我早期的一个信念：伟大可以在边缘地带出现，被视为不安全，并且仍然无法用任何实证标准来衡量。一个“西方大师”不必是狄更斯或<a href="https://archive-yaleglobal.yale.edu/content/victor-hugos-chinese-adventures" rel="noopener noreferrer nofollow" target="_blank">Hugo</a>那样的正直作家，他们“关心无产阶级和弱者”，正如中华人民共和国课程所偏爱的那样。他也可以是一个在一百多年间被法国法院和毛主义共同谴责的人。</p>
+<p id="p-45">那天下午，在我把波德莱尔放回书架后，我回到书桌完成了家庭作业。在那之后的几年里，我肯定写过无数篇作文，所有这些都严格遵循中国教育系统的规范，完全符合老师的阅读要求。无论是他们还是我，都不会记得其中任何一篇。即使到现在，我仍在努力摆脱那些学校和简体中文互联网灌输给我的肌肉记忆。</p>
+<p id="p-46">后世对波德莱尔的评价是，他是法国古典主义最后一位诗人，也是法国现代主义的第一位诗人。那本邪恶的书多年之后，使他成为了法国象征主义之父。近一个世纪后的1949年5月31日，对他判决正式被推翻，六首被禁诗歌得以在法国重新出版。20世纪的伟大批评家瓦尔特·本杰明称他为现代诗人的先驱，在工业化巴黎兴起的城市商品资本主义的生死搏斗中挣扎——那时还没有人知道如何描述这种现象。</p>
+<p id="p-47">在没有波德莱尔的老法国，没有人拥有描述现代城市现实的语言。然而，波德莱尔展示了本杰明所描述的那种现实的“令人震惊、直接而原始的感觉印象”，这种现实充满了诸如妓女、泥泞、煤气灯、拥挤的人群和永恒的疏离感等现代性体验。</p>
+<p id="p-48">在商业气息浓厚的巴黎，谁需要本雅明所说的“一个拾荒者，他收集城市的废弃物，然后将其转化为诗歌”？谁能想到这个拾荒者会成为现代衰落的一个代表性形象？研究者郑东王在其关于<a href="https://zhengdongwang.com/2024/12/29/2024-letter.html" rel="noopener noreferrer nofollow" target="_blank">人工智能评估</a>的文章中指出的大语言模型能力判断中的盲点，也是人类社会的一个盲点：“我们甚至不知道自己真正想要什么，直到看到它，那时它可能已经改变了。”<em>是的，世界很久以来都不知道它需要一个波德莱尔，直到理解了他</em>。旧有的坐标系，比如曾经起诉波德莱尔并没收其50法郎的法国政府，既不能允许也不能理解这种既无形又完全真实的体验。</p>
+<p id="p-49">我认为，这正是我父亲那一代人在中国文化大革命期间成长起来的中国人所追求的那种感觉。波德莱尔超越了他所在社会用来区分“好”与“坏”的所有标准，并因此受到了惩罚。北岛这位诗人，在那些年里将波德莱尔作为秘密的精神偶像，与他的同代人在20世纪80年代更加开放的中国一起创立了<a href="https://en.wikipedia.org/wiki/Misty_Poets" rel="noopener noreferrer nofollow" target="_blank">Misty Poetry运动</a>，这一运动对我父亲产生了深远的影响。该运动反对文化大革命时期所推崇的一切——那些以积极情感、教育价值为标志的社会主义现实主义作品和政治抒情诗，作者被塑造为“人民”或“时代”的代表——相反，它充满了不可知的事物和无法预见的情境。</p>
+<blockquote>
+<p id="p-50">“尴尬的事实是，人工智能仍然给我们带来平淡无奇的文字和糟糕的写作。”</p>
+</blockquote>
+<p id="p-51">今天的硅谷在某种程度上类似于惩罚波德莱尔的法国国家，一个沉醉于丰饶和自身工业革命的时代。我们被说服相信，人工智能将为我们带来繁荣和智能爆炸，它将在任何一天治愈癌症。从事<a href="https://www.anthropic.com/institute/recursive-self-improvement" rel="noopener noreferrer nofollow" target="_blank">递归自我改进</a>研究的人已经让我相信，人工智能将在我们能够用语言表达的每一个基准上表现出色。然而，尴尬的事实是，人工智能仍然给我们带来平淡无奇的文字和糟糕的写作。</p>
+<p id="p-52">AI感到心灰意冷；它并没有“彻底革新”内容。相反，它越来越在“同质化”（<a href="https://www.nature.com/articles/d41586-026-00781-9" rel="noopener noreferrer nofollow" target="_blank">same-ifying</a>）写作、设计以及与人类表达相关的一切，并且以反向的方式塑造我们的思想。在过去几年里，硅谷的许多人一直把“品味”视为解药。人们认为，“好品味”能让一个人的眼光更加敏锐，能够识别出在AI生成的无限内容中脱颖而出的无形品质。对于领导者来说，“品味是一种竞争优势”，《大西洋月刊》<a href="https://www.theatlantic.com/technology/archive/2025/06/good-taste-ai/683101/" rel="noopener noreferrer nofollow" target="_blank">声称</a>。</p>
+<p id="p-53">文化评论家兼软件设计师Celine Nguyen <a href="https://asteriskmag.com/issues/15/why-we-like-things" rel="noopener noreferrer nofollow" target="_blank">观察到</a>，“品味已成为一个万能术语”，《纽约客》的专栏作家Kyle Chayka<a href="https://www.newyorker.com/culture/infinite-scroll/why-tech-bros-are-now-obsessed-with-taste" rel="noopener noreferrer nofollow" target="_blank">建议</a>，它已经成为硅谷最新的陈词滥调——就像“颠覆”在2010年代一样。这个词已经变得广泛重复且具有内在的盈利性，成为纠正AI产出的一种杠杆。“品味是新的护城河”，这些AI创业者说。</p>
+<p id="p-54">该术语也传播到了中国及其同样盛行的人工智能产业。在简体中文互联网上，科技爱好者和人工智能从业者交流如何用“好品味”来构建事物。我的内心测震仪却读出了不同的信号。其中一些所谓的“好品味”很快就会成为新的中等平庸、新的可预测性、新的“这不是X，而是Y”。波德莱尔对此毫无用处。他是一个故意设法引发反感的人。他相信“怪诞与悲剧的混合对心灵来说就像不和谐的声音对厌倦了的事物的耳朵一样令人愉悦。”一个以自己糟糕品味为荣的人。“糟糕品味令人振奋之处”，他在<a href="https://blacksunlit.com/2017/07/excerpts-from-my-heart-laid-bare-by-charles-baudelaire-translated-from-french-by-rainer-j-hanshe/" rel="noopener noreferrer nofollow" target="_blank">私人日记</a>中写道，“在于以冒犯为乐的贵族享受。”</p>
+<p id="p-55"><a href="https://shop.noemamag.com/?utm_source=BottomCTA&amp;utm_medium=website" rel="noopener noreferrer nofollow" target="_blank">喜欢这篇文章？订阅Noema，获取更多精彩内容。</a></p>
+<p id="p-56">来自Noema杂志的更多文章</p>
+<p id="p-57"><img alt="" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="../assets/img/18/img_03.jpg"/></p>
+<p id="p-58"><a href="https://www.noemamag.com/article-type/essay/" rel="noopener noreferrer nofollow" target="_blank">Essay</a></p>
+<p id="p-59"><a href="https://www.noemamag.com/article-topic/philosophy-culture/" rel="noopener noreferrer nofollow" target="_blank">Philosophy &amp; Culture</a></p>
+<p id="p-60"><a href="https://www.noemamag.com/the-end-of-empathy" rel="noopener noreferrer nofollow" target="_blank">共情的终结</a></p>
+<p id="p-61"><a href="https://www.noemamag.com/author/jacobbaynham/" rel="noopener noreferrer nofollow" target="_blank">雅各布·贝恩汉姆</a></p>
+<p id="p-62"><img alt="" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="../assets/img/18/img_04.jpg"/></p>
+<p id="p-63"><a href="https://www.noemamag.com/article-type/essay/" rel="noopener noreferrer nofollow" target="_blank">Essay</a></p>
+<p id="p-64"><a href="https://www.noemamag.com/article-topic/philosophy-culture/" rel="noopener noreferrer nofollow" target="_blank">Philosophy &amp; Culture</a></p>
+<p id="p-65"><a href="https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer" rel="noopener noreferrer nofollow" target="_blank">不要将我征召到抗癌战争中</a></p>
+<p id="p-66"><a href="https://www.noemamag.com/author/carriearnold/" rel="noopener noreferrer nofollow" target="_blank">Carrie Arnold</a></p>
+<p id="p-67"><a href="https://www.noemamag.com/noemas-top-10-reads-of-2026" rel="noopener noreferrer nofollow" target="_blank"></a></p>
+<p id="p-68"><a href="https://www.noemamag.com/article-type/essay/" rel="noopener noreferrer nofollow" target="_blank">Essay</a></p>
+<p id="p-69"><a href="https://www.noemamag.com/article-topic/future-of-democracy/" rel="noopener noreferrer nofollow" target="_blank">Future of Democracy</a></p>
+<p id="p-70"><a href="https://www.noemamag.com/noemas-top-10-reads-of-2026" rel="noopener noreferrer nofollow" target="_blank">Noema's Top 10 Reads Of 2026</a></p>
+<p id="p-71"><a href="https://www.noemamag.com/author/noemaeditors/" rel="noopener noreferrer nofollow" target="_blank">Noema editors</a></p>
+    </article>
+    <footer class="article-foot">
+      <div class="end-actions">
+        <button class="btn grad" data-open-share="auto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> 分享到微信 / 朋友圈</button>
+        <a class="btn ghost" href="https://www.noemamag.com/a-new-kind-of-creative-poverty/" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a>
+        <button class="btn ghost" data-fav-toggle><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> <span class="fav-lbl">收藏</span></button>
+      </div>
+      <div class="share-panel">
+        <div class="sp-left">
+          <h3>微信扫码 · 转到手机上读</h3>
+          <p>扫右侧二维码即可在手机上打开本文；想发朋友圈，复制文案配这张二维码，或直接用系统分享。</p>
+          <div class="end-actions" style="margin-top:14px">
+            <button class="btn grad" id="panelShare">分享给微信好友</button>
+            <button class="btn ghost" id="panelCopy">复制朋友圈文案</button>
+          </div>
+        </div>
+        <div class="sp-qr"><canvas id="panelQr" data-px="150"></canvas></div>
+      </div>
+      <nav class="pn"><a class="prev" href="17.html"><span class="lbl">← 上一篇</span><span class="ttl">智能体文明的兴起与覆灭</span></a><a class="next" href="19.html"><span class="lbl">下一篇 →</span><span class="ttl">Anthropic 的“关不掉的监管俘获机器”：一份财务审计</span></a></nav>
+    </footer>
+  </main>
+  <aside class="toc desk" aria-label="目录">
+    <h4>本文目录</h4>
+    <a class="lvl2" href="#sec-1">AI如何创造一种新的创意贫困</a><a class="lvl2" href="#sec-2">脱离简化的中文互联网</a><a class="lvl2" href="#sec-3">品味？</a>
+  </aside>
+</div>
+<footer class="footer"><div class="wrap">
+  <div class="row" style="align-items:center">
+    <div class="f-brand"><span class="bc-logo">FX</span><div>阅见 · 藏书馆<span style="display:block;font-weight:400;font-size:12px;color:var(--text-3)">YUEJIAN · LONGFORM ARCHIVE · 范式序合 出品</span></div></div>
+    <nav class="f-links"><a href="../index.html">书馆首页</a><a href="../index.html#guide">阅读导读</a><a href="../stats.html">数据台账</a><a href="../index.html#about">关于 · 名片</a><a href="mailto:Jnbno1@163.com">联系作者</a></nav>
+  </div>
+  <p class="copy-strong"><b>版权声明：</b>本站收录文章版权均归原作者及原发平台所有；中文译文由本地大模型生成，仅供学习交流、不作商业用途，每篇均附原文链接与出处。如权利人认为内容侵犯权益，请邮件联系 Jnbno1@163.com，我们将在 48 小时内删除。</p>
+  <p style="margin-top:10px"><strong>廖洲萍</strong> · 创始人 · 企业管理顾问 · AI 数字化转型顾问 ｜ +86 152 9783 5569 ｜ Jnbno1@163.com ｜ 江西赣州盈海家博城 ｜ 赣州市范式序合科技有限公司</p>
+  <p>新增文章：运行 <code>scripts/add_article.py &lt;链接&gt;</code>（支持 X 长文与全球网页文章）自动抓取 → 本地翻译 → 建站。数据台账仅记录匿名统计（随机访客 ID + 设备类型），不收集 IP、姓名或手机号。</p>
+</div></footer>
+<div class="dock">
+  <button class="only-mob" id="dockToc" title="目录" aria-label="目录"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+  <button id="dockShelf" title="我的藏书馆" aria-label="我的藏书馆" data-open-shelf><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v15H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 19a2.5 2.5 0 0 1 2.5-2.5H20"/></svg></button>
+  <button id="dockPrefs" title="阅读设置" aria-label="阅读设置"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20L10 5l6 15M6.2 14.5h7.6M16 20l3-8 3 8M17 17.5h4"/></svg></button>
+  <button id="dockTop" class="top" title="返回顶部" aria-label="返回顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</div>
+<button id="resumeChip" class="btn resume-chip">⏵ 继续上次阅读</button>
+<div class="panel" id="prefsPanel">
+  <h5>阅读设置</h5>
+  <div class="seg" id="fontSeg"><button data-font="sans">黑体</button><button data-font="serif">宋体</button></div>
+  <label>字号<span style="display:flex;gap:6px;align-items:center"><button id="fsMinus" class="chip mini">A-</button><input type="range" id="fsRange" min="14" max="24" step="0.5" aria-label="字号"><button id="fsPlus" class="chip mini">A+</button></span></label>
+</div>
+<div class="modal-mask" id="tocSheet" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="目录">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>目录</h3><button class="sheet-close" data-close-toc aria-label="关闭">✕</button></div>
+    <nav class="toc-mob" id="tocMob"></nav>
+  </div>
+</div>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<div class="audio-bar" id="audioBar" hidden>
+  <div class="ab-progress" id="abProgress"><i id="abProgressFill"></i></div>
+  <div class="ab-in">
+    <button class="ab-btn" id="abPrev" title="上一节" aria-label="上一节"></button>
+    <button class="ab-btn" id="abBack" title="后退 15 秒" aria-label="后退 15 秒"></button>
+    <button class="ab-btn ab-play" id="abPlay" title="播放/暂停" aria-label="播放或暂停"></button>
+    <button class="ab-btn" id="abFwd" title="前进 15 秒" aria-label="前进 15 秒"></button>
+    <button class="ab-btn" id="abNext" title="下一节" aria-label="下一节"></button>
+    <div class="ab-info">
+      <div class="ab-title" id="abTitle">—</div>
+      <div class="ab-sub"><span id="abTime">00:00</span><span id="abDur">/ 00:00</span><span class="ab-voice">晓晓朗读</span></div>
+    </div>
+    <button class="ab-btn ab-speed" id="abSpeed" title="语速">1×</button>
+    <button class="ab-btn" id="abClose" title="关闭播放器" aria-label="关闭">✕</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="shelfMask" aria-hidden="true">
+  <div class="sheet shelf-sheet" role="dialog" aria-label="我的藏书馆">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>我的藏书馆</h3><button class="sheet-close" data-close-shelf aria-label="关闭">✕</button></div>
+    <div class="shelf-stats" id="shelfStats"></div>
+    <div class="shelf-tabs" id="shelfTabs"></div>
+    <div class="shelf-list" id="shelfList"></div>
+    <div class="shelf-foot">
+      <button class="btn grad" id="makeReportBtn">✨ 生成我的阅读报告卡</button>
+      <span class="shelf-hint">收藏、进度只保存在本机浏览器 · 不注册不上传</span>
+    </div>
+  </div>
+</div>
+<div class="modal-mask" id="reportMask" aria-hidden="true">
+  <div class="sheet report-sheet" role="dialog" aria-label="阅读报告卡">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>我的阅读报告</h3><button class="sheet-close" data-close-report aria-label="关闭">✕</button></div>
+    <div class="card-preview"><canvas id="reportCanvas"></canvas></div>
+    <div class="card-actions">
+      <button class="btn grad" id="reportSaveBtn">保存图片</button>
+      <button class="btn ghost" id="reportShareBtn">系统分享</button>
+    </div>
+    <p class="card-tip">保存后到微信「朋友圈」从相册发布 · 长按图片也可保存</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="quoteMask" aria-hidden="true">
+  <div class="sheet report-sheet" role="dialog" aria-label="金句卡">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>金句卡</h3><button class="sheet-close" data-close-quote aria-label="关闭">✕</button></div>
+    <div class="card-preview"><canvas id="quoteCanvas"></canvas></div>
+    <div class="card-actions">
+      <button class="btn grad" id="quoteSaveBtn">保存图片</button>
+      <button class="btn ghost" id="quoteNextBtn">换一句</button>
+      <button class="btn ghost" id="quoteShareBtn">系统分享</button>
+    </div>
+    <p class="card-tip">在正文里选中任意一句 → 弹出「金句卡」· 或点「换一句」用馆藏金句</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareMask" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="分享">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>分享到微信 / 朋友圈</h3><button class="sheet-close" data-close aria-label="关闭">✕</button></div>
+    <div class="sheet-qr">
+      <div class="box"><canvas id="shareQr" data-px="188"></canvas></div>
+      <p>微信扫一扫、或截图/长按识别 · 手机端直接阅读</p>
+    </div>
+    <div class="share-grid">
+      <button class="share-item" id="shCopyLink"><span class="ic" style="background:#8b5cf6">链</span><span>复制链接<small>粘贴给微信好友</small></span></button>
+      <button class="share-item" id="shCopyPyq"><span class="ic" style="background:#22c55e">圈</span><span>复制朋友圈文案<small>配二维码发圈</small></span></button>
+      <button class="share-item" id="shNative"><span class="ic" style="background:#0ea5e9">享</span><span>系统分享<small>手机原生分享面板</small></span></button>
+      <button class="share-item" id="shSaveQr"><span class="ic" style="background:#f59e0b">码</span><span>保存二维码<small>存相册发朋友圈</small></span></button>
+    </div>
+    <div class="wx-guide" id="wxGuide">在微信里打开本页：点击右上角 <b>···</b> → <b>分享给朋友</b> 或 <b>分享到朋友圈</b>，即可带标题卡片分享。</div>
+  </div>
+</div>
+<script src="../assets/data/site-data.js"></script>
+<script src="../assets/data/meta-18.js"></script>
+<script src="../assets/data/audio-data.js"></script>
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/qr.js"></script>
+<script src="../assets/js/share.js"></script>
+<script src="../assets/js/track.js"></script>
+<script src="../assets/js/clock.js"></script>
+<script src="../assets/js/shelf.js"></script>
+<script src="../assets/js/audio.js"></script>
+<script src="../assets/js/reader.js"></script>
+</body>
+</html>

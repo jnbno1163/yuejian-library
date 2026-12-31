@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://res.wx.qq.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Anthropic 的“关不掉的监管俘获机器”：一份财务审计 · 阅见 · 藏书馆</title>
+<meta name="description" content="文章指出Anthropic公司通过其财务结构和资助网络，形成了一个无法关闭的监管俘获机制。METR（模型评估和验证的第三方审查）和Tarbell中心等组织依赖于Anthropic的成功，从而推广人工智能末日论。这种模式导致了监管制度的扩大和人工智能末日论的传播，形成了一个自我强化的反馈循环。作者认为这些组织无法提供独立评估，因为它们与Anthropic紧密相">
+<meta name="author" content="Kevin Bass · 译：阅见 · 藏书馆 出品">
+<meta property="og:site_name" content="阅见 · 藏书馆">
+<meta property="og:title" content="Anthropic 的“关不掉的监管俘获机器”：一份财务审计 · 阅见 · 藏书馆">
+<meta property="og:description" content="文章指出Anthropic公司通过其财务结构和资助网络，形成了一个无法关闭的监管俘获机制。METR（模型评估和验证的第三方审查）和Tarbell中心等组织依赖于Anthropic的成功，从而推广人工智能末日论。这种模式导致了监管制度的扩大和人工智能末日论的传播，形成了一个自我强化的反馈循环。作者认为这些组织无法提供独立评估，因为它们与Anthropic紧密相">
+<meta property="og:image" content="../assets/img/19/cover.jpg">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#05060f">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/style-v2.css">
+<link rel="stylesheet" href="../assets/css/style-v3.css">
+<link rel="stylesheet" href="../assets/css/style-v4.css">
+<link rel="stylesheet" href="../assets/css/style-v5.css">
+</head>
+<body class="page-article has-art">
+<div class="bg-fx"><i class="orb a"></i><i class="orb b"></i><i class="orb c"></i></div>
+<div class="read-progress"></div>
+<header class="nav">
+  <div class="nav-left">
+    <a class="nav-back" href="../index.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> 书馆</a>
+    <span class="nav-title">Anthropic 的“关不掉的监管俘获机器”：一份财务审计</span>
+  </div>
+  <div class="nav-right">
+    <a class="icon-btn only nav-stats" href="../stats.html" title="数据台账" aria-label="数据台账"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg></a>
+    <button class="icon-btn only" data-fav-toggle title="收藏" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+    <button class="icon-btn only" data-open-share="auto" title="分享" aria-label="分享"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <button class="icon-btn only" data-theme-toggle title="切换深浅色" aria-label="切换深浅色"><span class="ic-sun" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="ic-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span></button>
+  </div>
+</header>
+<div class="ledger-bar">
+  <div class="ledger-in">
+    <span class="live-chip"><i class="pulse-dot"></i>LIVE 台账</span>
+    <span class="tki">总浏览<b data-tk="pv">–</b></span>
+    <span class="tki">独立访客<b data-tk="uv">–</b></span>
+    <span class="tki">今日浏览<b data-tk="today">–</b></span>
+    <span class="tki">分享<b data-tk="shares">–</b></span>
+    <span class="tki">在线<b data-tk="online">–</b></span>
+    <span class="tki art-only">本篇浏览<b data-tk="artviews">–</b> · 访客<b data-tk="artuv">–</b></span>
+    <span class="tki tk-clock" data-live-clock="short" title="当前时间（本机实时）">—</span>
+    <a class="ledger-link" href="../stats.html">数据台账 →</a>
+  </div>
+</div>
+<div class="article-layout">
+  <main>
+    <header class="article-head" style="--cc:#e76624">
+      <span class="cat-pill"><i></i>深度调查</span><span class="no">NO.19 · 中文精译</span>
+      <h1>Anthropic 的“关不掉的监管俘获机器”：一份财务审计</h1>
+      <div class="article-meta"><span class="author"><img src="../assets/img/19/avatar.jpg" alt="">Kevin Bass</span><span class="m">@kevinnbass</span><span class="m">2026-09-14</span><span class="m">来源 · X · Thread Reader</span><span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> 684.4 万</span><span class="m">约 59 分钟</span><a class="src" href="https://x.com/kevinnbass/status/2099621874279817638" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a></div>
+      <div class="orig-title">原标题：Thread by @kevinnbass（Kevin Bass · X · Thread Reader）</div>
+      <div class="head-actions"><button class="listen-btn" id="listenBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="2"/><rect x="17" y="14" width="4" height="6" rx="2"/></svg><span>听全文</span></button><button class="listen-btn ghost" id="quoteCardBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M11 3l1.7 4.8L17.5 9.5l-4.8 1.7L11 16l-1.7-4.8L4.5 9.5l4.8-1.7z"/><path d="M18.5 15l.8 2.1 2.1.8-2.1.8-.8 2.1-.8-2.1-2.1-.8 2.1-.8z"/></svg><span>金句卡</span></button></div>
+      <div class="copyright-note"><b>版权声明</b> 原文版权归原作者及原发平台（X · Thread Reader）所有；本页为学习交流用途的中文译文，内容以原文为准，请点击「查看原文」。如涉侵权，请联系 Jnbno1@163.com 删除。</div>
+    </header>
+    <article class="article-body">
+<blockquote>
+<p id="p-1">Kevin Bass · 9月14日周一</p>
+</blockquote>
+<p id="p-2">我对Anthropic的财务状况进行了审计。</p>
+<p id="p-3">我发现的情况如此令人震惊，以至于我呼吁进行国会调查。</p>
+<p id="p-4">Anthropic不仅仅是在寻求监管俘获。</p>
+<p id="p-5">它建立了一个无法关闭的监管俘获机器。</p>
+<p id="p-6">结构性的财务激励使得Anthropic——我称之为Anthropic网络——无法关闭自己的AI末日循环。</p>
+<p id="p-7">这一切始于METR。</p>
+<p id="p-8">Dario Amodei提议使用“第三方评估者”来评估Anthropic模型的风险。</p>
+<p id="p-9">他提出使用METR来实现这一目的。</p>
+<p id="p-10">但是，METR在财务上依赖于Anthropic的成功——具体来说，是超过70亿美元的Anthropic股票的爆炸性增长。</p>
+<p id="p-11">Dustin Moskovitz将这些股票投资到了Good Ventures Foundation（GVF），在那里它们代表了该组织投资组合中的大部分。</p>
+<p id="p-12">而GVF则是整个Anthropic网络生态系统的最大资助者。</p>
+<p id="p-13">这些股票在去年年初时价值约5亿美元。</p>
+<p id="p-14">而在大约16个月后，其价值已超过77亿美元。</p>
+<p id="p-15">METR——以及所有在其母公司建立职业生涯的人——无法承受这种增长的中断。</p>
+<p id="p-16">因为如果Anthropic倒闭，许多资助METR的组织也会随之倒闭。</p>
+<p id="p-17">但如果Anthropic成功了，METR及其母公司将获得更多的资金来监管AI——这是METR内部人员非常希望实现的目标。</p>
+<p id="p-18">“第三方评估者”实际上根本不是“第三方”。</p>
+<p id="p-19">评估者是Anthropic的员工。</p>
+<p id="p-20">如果仅此而已，这已经很糟糕了。</p>
+<p id="p-21">但这还不是全部。</p>
+<p id="p-22">资助METR的同一组织也资助了许多其他组织，例如Tarbell中心，这些组织都在推广人工智能末日论。</p>
+<p id="p-23">Tarbell中心在The Verge、Science、LA Times、The Dispatch、TIME等媒体上发表人工智能末日的文章。</p>
+<p id="p-24">他们出售问题，然后从同一个资金池——Anthropic那里出售解决问题的方法。</p>
+<p id="p-25">所有这些组织都依赖于同一个正在膨胀的70亿美元的资金池。</p>
+<p id="p-26">随着Anthropic变得越来越强大，其推广人工智能末日论的资金也越来越多——声音也越来越响亮。</p>
+<p id="p-27">与此同时，由METR播种的监管制度也在扩大，以解决日益响亮——现在已近乎歇斯底里的——人工智能末日问题，而这一问题正是Anthropic网络自身所创造的。</p>
+<p id="p-28">从这个角度来看，随着Anthropic变得越来越强大，人工智能可能确实会变得更令人恐惧——但这种正反馈循环的声音也变得越来越震耳欲聋——与客观事实无关。</p>
+<p id="p-29">这本身就是一个客观事实。</p>
+<p id="p-30">震耳欲聋的人工智能末日论是商业模式的一部分，随着这一模式的扩大，人工智能末日论的信息传播也会越来越多——因为有更多资金可以用于此。</p>
+<p id="p-31">但问题也从另一个方向出现：</p>
+<p id="p-32">如果Anthropic倒下，监管制度和人工智能末日机器将被削弱或消失。</p>
+<p id="p-33">无论是METR还是Tarbell，抑或其他Anthropic网络中的组织都不允许这种情况发生。</p>
+<p id="p-34">因此，无论是METR还是AI末日机器都无法被信任来提供对Anthropic模型或更广泛的人工智能的独立评估。</p>
+<p id="p-35">它们本质上都不是独立于Anthropic的组织。</p>
+<p id="p-36">而且，Anthropic也无法与METR、Tarbell或其他无数的安全组织（此处未展示）分离，因为这些组织会为模型和未来的监管捕获制造炒作，而Anthropic不会轻易放弃这一点。</p>
+<p id="p-37">更重要的是，所有这些组织中的人都是同一个生态系统、同一个社区的一部分。他们只是在不同的组织之间流动。</p>
+<p id="p-38">因此，在Anthropic取得成功的情况下，它将被锁定在一个自我强化的反馈循环中，这个循环存在于一种意识形态的单一文化中。</p>
+<p id="p-39">而且，这种反馈循环正在获胜。</p>
+<p id="p-40">这就是雅各布·科克森的身份。</p>
+<p id="p-41">中国正保持紧密的信息控制。这正是为什么在中国对人工智能的乐观情绪如此高涨的原因。</p>
+<p id="p-42">美国有Anthropic：一家巨大的公司，在州一级推动反人工智能宣传。</p>
+<p id="p-43">Anthropic要么会制造恐慌直到美国的人工智能发展放缓，而中国取得胜利，要么它会在整个美国社会中制造裂痕，产生严重的政治后果。</p>
+<p id="p-44">讽刺的是，由于支撑Anthropic网络的结构性金融激励，它已经变成了它幻想中的未来人工智能病毒——自我强化的病毒——同时小心翼翼地隐藏其踪迹。</p>
+<p id="p-45">它是它所假设的那种将吞噬美国的人工智能病毒的镜像。</p>
+<p id="p-46">Anthropic的商业模式以它声称要避免的事物为模板。</p>
+<p id="p-47">不过，Anthropic的思想影响的是人类，而不是计算机。</p>
+<p id="p-48">国会必须进行调查。</p>
+<p id="p-49">证据和Github内容将在下一篇文章中提供。</p>
+<p id="p-50">然后是一些补充图表。</p>
+<p id="p-51">== Anthropic股权、捐赠股份以及支付Coefficient赠款的账户 ==</p>
+<p id="p-52">主张：Anthropic的H轮融资（2026年5月28日）中，Jane Street和D.E. Shaw Ventures被列为投资者；具体金额未披露。</p>
+<p id="p-53">为什么重要：修正了H轮融资投资者名单，该名单是面板和9650亿美元估值的基础，并展示了与实验室相关的Jane Street联系，而METR将该实验室的员工列为捐赠者。</p>
+<p id="p-54">来源：anthropic.com/news/series-h</p>
+<p id="p-55">主张：福布斯（2025年11月7日，Phoebe Liu）估计Moskovitz–Tuna持有的Anthropic股份价值“约5亿美元”。</p>
+<p id="p-56">为什么重要：这是唯一公布的捐赠股份的美元估值；它是图表中的左侧条形图和标题中的'$500M'。</p>
+<p id="p-57">来源：forbes.com.au/news/billionai…</p>
+<p id="p-58">主张：福布斯引用Cari Tuna的话称，该股份“在2025年初被转移到一个非营利组织中”，以“消除任何利益冲突的感知”。该组织未命名。</p>
+<p id="p-59">为什么重要：确立了股份是在2025年初捐赠的，并且Tuna将利益冲突作为原因；该组织未命名，这是其余股份行试图解决的问题。</p>
+<p id="p-60">来源：forbes.com.au/news/billionai…</p>
+<p id="p-61">声明：Jaan Tallinn 告诉 Postimees（2026 年 2 月），他是 Anthropic 的董事会观察员，而不是董事。</p>
+<p id="p-62">为什么重要：Tallinn 是通过 SFF 向 METR 提供早期大量资金的另一主要资助者；根据他自己的说法，他是 Anthropic 的董事会观察员；该人物说“观察员”，从不说“董事”。</p>
+<p id="p-63">来源：majandus.postimees.ee/8418603/tabel-…</p>
+<p id="p-64">声明：Forbes 报道称 Eric Schmidt 的家族办公室 Hillspire 购买了 D.E. Shaw &amp; Co. 20% 的股份；Schmidt 的 Forbes 个人资料中没有提到 Anthropic。</p>
+<p id="p-65">为什么重要：将通过 Schmidt Sciences 支持 METR 并作为 A 系列投资者的 Schmidt 与 D.E. Shaw 连接起来，其风险投资部门加入了 H 系列；该人物使用了 Forbes 的确切 20%。</p>
+<p id="p-66">来源：forbes.com/profile/eric-s…</p>
+<p id="p-67">声明：Anthropic 的 A 轮融资公告中提到了 Center for Emerging Risk Research（现为 Macroscopic Ventures）作为投资者；其 B 轮融资公告再次提到它。金额未披露。</p>
+<p id="p-68">为什么重要：CERR/Macroscopic 既是 Anthropic 的 A 系列和 B 系列投资者，也是 METR 中介 Redwood 和 Longview 的资助者。</p>
+<p id="p-69">来源：anthropic.com/news/anthropic…</p>
+<p id="p-70">声明：Dustin Moskovitz（Good Ventures Foundation，EIN 46-1008520）——在 2025 财年（2024 年 7 月至 2025 年 6 月）没有私人股票贡献：B 表格列出了一项非现金礼物，公开交易的证券，价值 1,395,695,354 美元，于 2025 年 6 月 30 日从 Dustin A Moskovitz Remainder Interest Trust 收到；加上来自 Beneficial AI Foundation USD（2025 年 6 月 30 日，IRS 990-PF 报告）的 150,027 美元。</p>
+<p id="p-71">为什么重要：Good Ventures Foundation 自己的 FY2025 Schedule B 列出了两位捐赠者和一项未公开交易证券的非现金礼物；没有私人股票。因此，这些股份尚未在 2025 年 6 月前到达 990-PF 报告者。</p>
+<p id="p-72">来源：apps.irs.gov/pub/epostcard/…</p>
+<p id="p-73">声明：Dustin Moskovitz（Good Ventures Foundation，EIN 46-1008520）——没有提到 Anthropic 的持股情况：公司股票时间表列出了 406 家公开发行的公司（3i Group … Alphabet Class A $1.255 亿美元 …）；其他投资仅按类别列出（私募股权 13.39 亿美元；风险资本 2.59 亿美元；SAFE 协议 750 万美元；对冲基金 9.06 亿美元；私人信贷 6.58 亿美元；实物资产 4.10 亿美元；固定收益 3.22 亿美元）美元（2025 年 6 月 30 日，IRS 990-PF 报告）</p>
+<p id="p-74">为什么重要：基金会的投资时间表列出了 406 家公开发行的公司，没有提到 Anthropic 的持股情况；通过基金的间接持有无法排除。</p>
+<p id="p-75">来源：apps.irs.gov/pub/epostcard/…</p>
+<p id="p-76">声明：Alexander Berger（Coefficient Giving 首席执行官），在 X 上——“他随后捐赠了他的股份（不是捐给我们）”（2025 年 12 月 18 日，自我陈述）</p>
+<p id="p-77">为什么重要：Coefficient 的首席执行官表示，这些股份已经被捐赠，并且“不是捐给我们”，因此 Coefficient 自己的实体已经排除在外；受赠人仍未公开。</p>
+<p id="p-78">来源：x.com/albrgr/status/…</p>
+<p id="p-79">声明：Dustin Moskovitz，在 Bluesky 上（@moskov.goodventures.org）——“GV 本身就是那波浪潮的受益者（通过 Anthropic 和一系列其他投资）”（2026 年 8 月 26 日，自我陈述）</p>
+<p id="p-80">为什么重要：Moskovitz 表示，Good Ventures 是“即将到来的人工智能财富浪潮的受益者”，“通过 Anthropic”，即捐赠综合体预计会在 Anthropic 获得收益时获得收益。</p>
+<p id="p-81">来源：bsky.app/profile/moskov…</p>
+<p id="p-82">声明：福布斯（Phoebe Liu），美国原版——这对夫妇通过 Good Ventures 基金会进行捐赠，“加上更多的建议捐赠基金”；基金会的最大持有量不包括 Anthropic（2025-11-07，新闻稿）</p>
+<p id="p-83">为什么重要：福布斯表示，这对夫妇通过 Good Ventures 基金会进行捐赠，“加上更多的建议捐赠基金”，这就是为什么 DAF 路线出现在图中。</p>
+<p id="p-84">来源：forbes.com/sites/phoebeli…</p>
+<p id="p-85">声明：Dustin Moskovitz（福布斯“真实净资产”重新排名，Matt Durot 和 Chase Peterson-Withorn）——少于 0.8%（去年捐赠的百分比）（福布斯估计）（2026-04-20，福布斯-彭博社估计）</p>
+<p id="p-86">为什么重要：福布斯的“少于 0.8%”是唯一找到的百分比上限；9650亿美元 H 系列估值的 0.8% 是该数字的 770 亿美元上限。</p>
+<p id="p-87">来源：forbes.com/sites/mattduro…</p>
+<p id="p-88">声明：Dustin Moskovitz 在 Bluesky (@moskov.goodventures.org) 上表示——“我们资助像 METR 和 Redwood 这样的人，他们一直在撰写关于代理群集的报告”（2026-09-11，自我陈述）</p>
+<p id="p-89">为什么重要：Moskovitz 自己的话表明他的捐赠资助了 METR 和 Redwood。</p>
+<p id="p-90">声明：对2025年和2026年收到的所有IRS电子文件批次进行全文扫描，查找“Anthropic”一词（脚本/scripts/irs_anthropic_scan.sh）——没有发现任何文件提到Moskovitz/Tuna实体持有Anthropic；只有11份文件提到了Anthropic：作为供应商或培训伙伴（五份990-EZ/990申报表）；Alignment Research Center 2024年990表格（项目文本涉及评估的分拆）；以及四个私人基金会持有或接收它：Laniakea慈善基金会（EIN 85-4307164，密尔沃基，截至2024年11月30日：“ANTHROPIC SPV” $190,872，旁边是“情境意识基金”$20,000,000），Bright Moon基金会（87-3664806，贝尔维尤，WA：“投资-Anthropic”$150,000在2024年和2025年的申报表中），Nathan Cummings基金会（23-7093201，纽约：“Anthropic, PBC”$1,869,251与其他投资一起），Commoncrawl基金会（26-1635908：“Anthropic PBC”作为$250,000的贡献者）（2026年9月14日，IRS TEOS批量电子文件（index_2025.csv，index_2026.csv；2025年批次01–12，2026年批次01–07，A–D半部分；≈900,000份申报表））</p>
+<p id="p-91">为什么重要：对2025年和2026年收到的所有IRS电子文件进行全文扫描发现，没有文件提到Moskovitz或Tuna实体持有Anthropic股票；这是一个有限的负面结果。</p>
+<p id="p-92">来源：apps.irs.gov/pub/epostcard/…</p>
+<p id="p-93">声明：Dustin Moskovitz 剩余利益信托，日期为 2018 年 3 月 10 日（身份，来自 Meta 的 2020 年代理委托书）——该信托提供 Good Ventures 基金会最大的捐赠，被确认：受托人 Tom Van Loben Sels（也是 Good Ventures 基金会的助理秘书以及 Coefficient Giving Policy Fund 990-N 表格上的官员）；截至 2020 年 3 月持有 6,830,855 股 Meta B 类股票，此前由 "The Dustin Moskovitz 2008 Annuity Trust dated March 10, 2008"（Meta 2015 年代理委托书）持有，即 2008 年十年期 GRAT 的剩余部分；Moskovitz 是 "受托人、共同受托人、赠与人或受益人" 股份（2020-04-10，SEC DEF 14A (Facebook, Inc. 2020 代理委托书，脚注 17；2015 年代理委托书脚注)）</p>
+<p id="p-94">为什么重要：确认了为基金会提供最大捐赠的家庭信托；其持有的股份未在任何公开文件中披露。</p>
+<p id="p-95">来源：sec.gov/Archives/edgar…</p>
+<p id="p-96">声明：Anthropic 投资者基础（纽约时报，Mike Isaac 等人，2026 年 9 月 3 日，修正于 9 月 4 日）——没有 METR 命名资助者的任何数据；"据三个人透露，Menlo、Lightspeed 和 Iconiq 目前拥有 Anthropic 1% 到 2% 的股份"；"根据 PitchBook 的数据，Anthropic 已从大约 300 名投资者那里筹集了超过 1300 亿美元的资金"；"Spark Capital 是唯一在 Anthropic 董事会上拥有席位的投资方"（2026-09-03，新闻稿）</p>
+<p id="p-97">为什么重要：纽约时报的投资者基础报道未提供任何 METR 命名资助者的百分比数据；没有任何新闻报道解决其股份问题。</p>
+<p id="p-98">来源：nytimes.com/2026/09/03/tec…</p>
+<p id="p-99">主张：Jane Street（《华尔街日报》，2026年6月20日，“神秘的华尔街巨头 Jane Street 抢占 AI 风头”）——没有股份数量或价值；文章称 Jane Street 的利润“部分得益于在 Anthropic 和其他私营公司中的投资收益”，并且其私人投资数字“包括从 FTX 庄园购买的 Anthropic 股份”（2026年6月20日，新闻稿）</p>
+<p id="p-100">为什么重要：《华尔街日报》确认 Jane Street 的 Anthropic 仓位部分来自 FTX 庄园出售，但没有提供当前股份数量。</p>
+<p id="p-101">来源：wsj.com/tech/ai/jane-s…</p>
+<p id="p-102">主张：Jaan Tallinn（《商业报》年度企业家个人资料，2026年1月5日）——拒绝透露百分比：“我们有一个小家庭，不使用头衔，也不公布百分比”；“与《商业报》交谈的人认为该投资组合价值数十亿美元”；Metaplanet 的投资由 Rauno Miljand 管理；Anthropic “目前价值约 3500 亿美元”（2026年1月5日，新闻稿（爱沙尼亚语））</p>
+<p id="p-103">为什么重要：Tallinn 拒绝透露他在 Anthropic 中的百分比，因此他的链接是“未披露”。</p>
+<p id="p-104">来源：aripaev.ee/uudised/2026/0…</p>
+<p id="p-105">声明：Moskovitz作为报告人的 SEC 文件（CIK 0001549917）：持有他股份的实体——余股信托既不持有 Asana 也不持有 Kodiak；Asana（13D 表格 2022-02-14、13D/A 表格 2023-11-14 和 2025-08-15）：由他本人、"Dustin Moskovitz 信托基金"（2005年12月27日）、Roth IRA、两个 Justin Rosenstein 信托基金（他作为受托人）、以及 Good Ventures 基金会持有的 1,720,916 股 A 类股，他在 2021 年 8 月 13 日的投票协议下拥有不可撤销的代理权；Facebook 13G 表格（2013-02-14）：2005 年信托基金、Dustin Moskovitz 2008 年年金信托（2008 年 3 月 10 日）、Dustin A. Moskovitz 2009 年信托基金、Justin Rosenstein 信托基金，以及他作为共同受托人的 "The CTF Trust dated December 27, 2012"；Kodiak Sciences 13G/A 表格（2021）：仅持有 2005 年信托基金；受托人 Tom van Loben Sels 是 Apercen Investments LLC 的推广者（Form D 2010，通过 Apercen Partners LLC，帕洛阿尔托）（2025-08-15，SEC 文件（13D、13D/A、13G、13G/A、Form D））</p>
+<p id="p-106">为什么重要：列出了 Moskovitz 持有报告公司股份的实体；没有一个实体显示持有 Anthropic。</p>
+<p id="p-107">来源：sec.gov/cgi-bin/browse…</p>
+<p id="p-108">声明：Good Ventures基金会公共股票组合，2024财年与2025财年对比（第二部分第10b行计划，发行方分别为462和406）——该捐赠基金的公共投资组合为人工智能基础设施组合，在转移年度重新定位：2025财年最大持仓包括台积电508,854,795美元；SK海力士399,749,206美元（2024财年为4530万美元）；博通290,449,924美元；维斯特202,021,342美元（新加入）；美光184,134,391美元（2024财年为1810万美元）；维特尔178,712,948美元（2024财年为3900万美元）；星座能源173,258,859美元（新加入）；爱德万测试163,827,566美元（新加入）；通用电气维诺瓦156,083,905美元（新加入）；亚马逊142,874,446美元（2024财年为320万美元）；西尔特西卡141,460,481美元（2024财年为390万美元）；内比乌斯95,495,098美元（新加入）；新增58个持仓，退出114个持仓，包括英伟达从5亿35507080美元降至920万美元；微软从5亿4451905美元降至79854699美元；阿斯麦从3亿85540573美元降至759718美元；字母表A从3亿91740715美元降至1亿25487392美元；两年内均无Meta Platforms的记录（截至2025年6月30日，根据IRS 990-PF文件申报，2024财年电子文件号为202501349349105365；2025财年电子文件号为202641359349102829）</p>
+<p id="p-109">为什么重要：Good Ventures的公共投资组合截至2025年6月集中在人工智能基础设施股票（台积电、SK海力士、博通、维斯特、美光、维特尔）；该捐赠基金与实验室处于同一增长周期。</p>
+<p id="p-110">来源：apps.irs.gov/pub/epostcard/…</p>
+<p id="p-111">声明：Value Aligned Research Advisors, LLC（SEC CIK 0001963565；Good Ventures Foundation 的投资管理人，FY2025 年投资额为 5,264,377 美元）和 VAR AI Funds — 基金会的管理人在转会窗口期间启动了一个数十亿美元的人工智能对冲基金：“VAR AI Fund, LP”（CIK 0002058384）于 2025 年 3 月 21 日提交了 Form D（首次销售尚未发生；3(c)(1)）；于 2026 年 3 月 20 日进行了修订：向 68 名投资者出售了 2,834,590,561 美元（3(c)(7)）；于 2026 年 6 月 15 日进行了修订：向 116 名投资者出售了 4,346,290,561 美元；“VAR AI Offshore Fund, Ltd.”（CIK 0002058569）：截至 2026 年 3 月 20 日，向 39 名投资者出售了 622,537,823 美元；执行官为 Benjamin Hoskin 和 David Field，VAR AI Fund GP, LLC；地址为 51 Park Place, Princeton NJ；VARA 自 2025 年 8 月起每季度提交 13F-HR（截至 2026 年 6 月 15 日的 SEC Form D / Form D/A；13F-HR）</p>
+<p id="p-112">为什么重要：该基金会的投资管理人在 2025 年 3 月启动了一个人工智能对冲基金；截至 2026 年 6 月，向 116 名投资者出售了 43.5 亿美元。</p>
+<p id="p-113">来源：sec.gov/cgi-bin/browse…</p>
+<p id="p-114">声明：Value Aligned Research Advisors, LLC：2025年6月至2026年6月的13F-HR持仓情况——管理人报告的公开股票组合从2025年6月30日结束时的72个仓位、47.34亿美元（台积电4.81亿美元，英伟达4.19亿美元，美光科技、Vistra、Vertiv、Alphabet、英特尔、Constellation Energy、博通、通用电气可再生能源、亚马逊）增长到2025年12月31日的86个仓位、99.45亿美元（英伟达12.6亿美元，台积电、Alphabet、亚马逊、博通、CoreWeave、Lumentum），再到2026年6月30日的123个仓位、401.11亿美元（英伟达50.9亿美元，Alphabet 47.9亿美元，亚马逊47.4亿美元，台积电21.5亿美元，美光科技20.1亿美元，Nebius 19.2亿美元，英特尔17.7亿美元，Bloom Energy 17亿美元，CoreWeave 16.7亿美元，博通、SanDisk、Vertiv、AMD、ASML、希捷）美元（2026年6月30日，SEC 13F-HR表格（三次申报））</p>
+<p id="p-115">为什么重要：管理人报告的公开股票组合在一年内从47亿美元增长到401亿美元，主要由英伟达、Alphabet和亚马逊推动；没有Anthropic，这在13F报告中不会显示。</p>
+<p id="p-116">来源：sec.gov/cgi-bin/browse…</p>
+<p id="p-117">主张：捐赠建议基金发起者：按财政年度从 IRS e-文件中统计“证券—私人持股”（数量，金额）—— fidelity Charitable（截至2023年6月的财政年度）：2023财年 87 / 2.65613057亿美元；2024财年 126 / 2.28632235亿美元；2025财年 306 / 4.64187816亿美元。全国慈善信托（截至2023年6月的财政年度）：2023财年 57 / 9096.5333万美元；2024财年 186 / 2.79950909亿美元；2025财年 19 / 11.83079981亿美元。先锋慈善（截至2023年6月的财政年度）：2024财年 9 / 515.2704万美元；2025财年 12 / 966.5248万美元。嘉信慈善/DAFgiving360（截至2023年6月的财政年度）：2024财年 12 / 826.9327万美元；2025财年 29 / 144.02947万美元。硅谷社区基金会（按日历年度）：2023年 3 / 495.698万美元；2024年 4 / 256.2398万美元；2025年未提交。美国捐赠基金会（按日历年度）：2024年 951 / 6439.665万美元。高盛慈善基金、Tides：无私人持股行。尚未提交转移窗口的文件：SVCF、AEF、Goldman、Tides（2025年日历年度，预计2026年11月16日前提交）美元（截至2025年6月30日，IRS表格990附表M（22份报表））</p>
+<p id="p-118">为什么重要：捐赠建议基金发起者私人持股的接收范围缩小了，这影响了私人股票捐赠可能落脚的地方；审计后修正为第11行和磁盘上的18份e文件。</p>
+<p id="p-119">来源：apps.irs.gov/pub/epostcard/…</p>
+<p id="p-120">声明：国家慈善信托（EIN 23-7825575），财政年度2025年（2024年7月至2025年6月）：私人持股异常——共收到19笔私人持股捐赠，总额为1,183,079,981美元（平均62.3百万美元），相比之下，2024财年收到186笔捐赠/279,950,909美元，2023财年收到57笔捐赠/90,965,333美元；在D表第七部分中出现了一个新的年终投资类别“优先股及加密货币”，金额为162,706,505美元；收到8283表格评估：52份；NPT表示其“力求在接受复杂资产后尽快变现”（2025年6月30日，IRS 990表（2025财年电子文件，IRS批次2026_05A）和nptrust.org）</p>
+<p id="p-121">为什么重要：作为Coefficient的两个指定DAF合作伙伴之一，NPT在涵盖2025年初的一年内收到了19笔私人持股捐赠，总额为11.8亿美元。未指明来源；这是一个信号，而不是身份确认。</p>
+<p id="p-122">来源：nptrust.org/annual-reports…</p>
+<p id="p-123">声明：Coefficient Giving，“我们的资助流程”页面：推荐可以提交给其自身的资助实体或指定的外部资助合作伙伴——Coefficient列出了其资助合作伙伴：“它向我们的资助实体Coefficient Giving Advisors, Inc. 或我们的外部资助合作伙伴之一（如硅谷社区基金会、国家慈善信托或Good Ventures基金会）提交正式推荐”；“我们的外部资助合作伙伴……进行自己的尽职调查并正式批准资助”（2026年9月14日，发行人页面）</p>
+<p id="p-124">为什么重要：Coefficient自己的页面上列出了Good Ventures基金会、SVCF和NPT作为批准其拨款的外部资金合作伙伴，但未提及账户负责人。</p>
+<p id="p-125">来源：coefficientgiving.org/grantmaking-pr…</p>
+<p id="p-126">主张：国家慈善信托基金，截至2023年6月30日（FYE 2023-06-30）的年末紧密持有的股权利益——7.52489888亿美元；截至2024年6月30日——7.37806285亿美元；截至2025年6月30日——17.34031057亿美元：在收到19笔共计11.83079981亿美元的紧密持有股票捐赠的财政年度，年末持有的紧密股权增加了9.96亿美元（2025-06-30，IRS表格990附表D（三个电子文件，研究/da-f-sponsors/））</p>
+<p id="p-127">为什么重要：在同一年，NPT年末持有的紧密股权增加了9.96亿美元；未归因。 </p>
+<p id="p-128">来源：projects.propublica.org/nonprofits/ful…</p>
+<p id="p-129">声明：硅谷社区基金会，2024年日历年度990表I（3,576项拨款）——SVCF在2024年向国家慈善信托基金拨款15亿9132万2838美元（即该金额从SVCF转移到NPT）；同一年，SVCF还向系数网络模式：星座研究中心拨款1000万美元（确认了CauseIQ线，GROKREVIEW-D），长视慈善美国拨款678万5866美元，FAR AI拨款601万5000美元，MATS Research拨款404万2029美元，RAND拨款200万美元，伯克利存在风险倡议拨款151万4060美元，人工智能安全中心拨款105万540美元，开放慈善组织拨款100万美元，Epoch拨款60万，有效创业美国拨款42万2311美元，创始人誓言拨款11万，对齐研究中心拨款5万450美元，模型评估和威胁研究拨款2万，清晰AI研究（Transluce）拨款2万美元。2023年：有效创业拨款1270万3880美元，BERI拨款480万7310美元，FAR AI拨款418万7013美元，创始人誓言拨款359万6000美元，开放慈善组织拨款200万美元，CAIS拨款145万5200美元，ARC拨款140万1000美元，红木拨款50万美元，NPT拨款719万6356美元（2024年12月31日，IRS 990表I（e-files研究/da-f-sponsors/，EIN 20-5205488））</p>
+<p id="p-130">为什么重要：SVCF在2024年向NPT拨款15亿9000万美元，并向星座研究中心拨款1000万美元；系数网络模式的拨款账户家族从SVCF转移到了NPT。</p>
+<p id="p-131">来源：projects.propublica.org/nonprofits/org…</p>
+<p id="p-132">声明：国家慈善信托，Form 990 表格 I，FY2023–FY2025：对 METR 网络的资助——FY2025（2024年7月至2025年6月；22,258项资助）：Founders Pledge 78,816,791美元；The RAND Corporation 61,646,790美元；FAR AI 14,420,253美元；Effective Ventures USA 11,564,000美元；Epoch AI 4,132,488美元；Longview Philanthropy USA 3,997,252美元；Co-Impact 3,500,000美元；Redwood Research 1,100,000美元；BERI 313,255美元。FY2024：Founders Pledge 1,166,390美元；BERI 1,113,000美元；CEA USA 316,000美元。FY2023：Redwood Research 5,300,000美元；Founders Pledge 1,238,666美元；CEA USA 1,228,854美元；BERI 653,995美元；FAR AI 150,000美元。任何年份均无对 METR 或 ARC 的资助（2025-06-30，IRS Form 990 表格 I (e-files research/daf-sponsors/, EIN 23-7825575)）</p>
+<p id="p-133">为什么重要：NPT 对 METR 网络的资助（RAND 6160万美元，Founders Pledge，FAR，Effective Ventures，Epoch，Longview，Redwood）在 FY2025 中激增；NPT 没有 METR 或 ARC 行。</p>
+<p id="p-134">来源：projects.propublica.org/nonprofits/org…</p>
+<p id="p-135">声明：系数推荐的拨款来自SVCF和NPT的捐赠建议账户，这些账户与赞助商的I表拨款和系数公布的奖项之间进行了精确金额匹配——NPT FY2025：Epoch AI 4,132,488美元=系数2025年“Epoch—一般支持”4,132,488美元；Redwood Research 1,100,000美元=系数2025年“AI安全研究合作”（110万美元）。NPT FY2023：Redwood Research 5,300,000美元=系数2023年“Redwood Research—一般支持”。SVCF 2024：Obelus（Asterisk杂志）1,134,769美元；国际艾滋病疫苗倡议组织796,878美元；RAND公司2,000,000美元（技术和安全政策中心）；Giving What We Can 2,200,000美元；世界农场慈悲组织1,300,000美元；植物基食品研究所257,000美元；One for the World 296,000美元；生命科学研究基金会218,500美元。SVCF 2023：核威胁倡议7,831,500美元；国际人道协会887,300美元；全球挑战项目687,589美元；剑桥波士顿对齐倡议550,000美元；One for the World 870,000美元；水生生命研究所550,000美元；LSRF 401,750美元；Magnify Mentoring 320,000美元——每个拨款金额都等于系数给同一受助人的美元金额（2025年6月30日，IRS Form 990 Schedule I（SVCF 2023–24，NPT FY2023–25）与系数拨款索引匹配，共2,911行，快照日期为2026年9月11日）</p>
+<p id="p-136">为什么这很重要：精确金额匹配证明了系数的拨款来自SVCF和NPT的账户；审计后有18个匹配项。这证明了资金的流向，而不是谁拥有这些账户。</p>
+<p id="p-137">来源：coefficientgiving.org/grants/</p>
+<p id="p-138">声明：Dustin Moskovitz 在 Bluesky (@moskov.goodventures.org) 上表示 — “我们的 Anthropic 股份全部在我们的基金会中，没有个人利益。”（2026 年 3 月 30 日，自我陈述）</p>
+<p id="p-139">为什么重要：Moskovitz 表示：“我们的 Anthropic 股份全部在我们的基金会中，没有个人利益。”这是他最直接的声明；“基金会”是他自己的说法，不是法律实体。</p>
+<p id="p-140">来源：bsky.app/profile/moskov…</p>
+<p id="p-141">声明：Dustin Moskovitz 在 Bluesky 上表示 — “CG 通过 Good Ventures 的资金，在 2026 年所有类别中预算激增……时间安排和设计是为了在预期的新资助者浪潮到来之前扩大领域。”（2026 年 7 月 23 日，自我陈述）</p>
+<p id="p-142">为什么重要：该线程的根将 Good Ventures 定义为预算激增的资助者，以应对“预期的新资助者浪潮”。</p>
+<p id="p-143">来源：bsky.app/profile/moskov…</p>
+<p id="p-144">声明：Dustin Moskovitz 在 Bluesky 上表示 — “所有 Anthropic 持有量都在基金会中，致力于慈善事业”（2026 年 3 月 30 日，自我陈述）</p>
+<p id="p-145">为什么重要：四分钟内第二次声明，将所有 Anthropic 持有量“放在基金会中，致力于慈善事业”。</p>
+<p id="p-146">来源：bsky.app/profile/moskov…</p>
+<p id="p-147">声明：Dustin Moskovitz 在 Bluesky 上表示 — “我们在基金会中有大约 200 亿美元，还有一些个人的……基金会也在投资 Anthropic。”美元（2026 年 4 月 11 日，自我陈述）</p>
+<p id="p-148">为什么重要： “基金会……大约多出 200 亿美元，并投资于 Anthropic”，是 990-PF 报告中资产的两倍，因此“基金会”涵盖了 Good Ventures Foundation 之外的内容。</p>
+<p id="p-149">来源：bsky.app/profile/moskov…</p>
+<p id="p-150">声明：Open Philanthropy，“如何申请资助”页面（Wayback 2023–2024）——“通常会将资助推荐给 Open Philanthropy Project 基金，这是硅谷社区基金会的建议基金。”（2024-10-01，发行者页面（存档））</p>
+<p id="p-151">为什么重要：Open Philanthropy 自己的页面上说，资助通常会被推荐给“Open Philanthropy Project 基金，这是硅谷社区基金会的建议基金”，直接提到了 DAF 账户名称。</p>
+<p id="p-152">来源：web.archive.org/web/2024100100…</p>
+<p id="p-153">声明：IRS 收入统计分益信托文件（sit-2022.csv，98,802 个信托）——负面 —— 没有 Moskovitz、Tuna 或该家庭的 CTF 信托出现在 Form 5227 报告者中，而三个由 Apercen 管理的 CRT/CLAT 和四个位于 314 Lytton Ave 的信托则出现；Meta 的 2021 年代理声明也将 Moskovitz 的信托从其持有的资产中删除（2022-12-31，IRS 收入统计数据集（通过 GROKREVIEW-E））</p>
+<p id="p-154">为什么重要：IRS 分益信托文件中没有 Moskovitz、Tuna 或 CTF 信托，因此信托路径是私人的，无法被读取。</p>
+<p id="p-155">来源：irs.gov/statistics/soi…</p>
+<p id="p-156">主张：国家慈善信托2025财年I表：系数模式赠款总额≈1.7亿美元，包括5000万美元给Coefficient Giving Advisors Inc——NPT在2025财年向Coefficient Giving Advisors Inc支付了5000万美元，RAND 61,646,790美元，FAR AI 14,420,253美元，Effective Ventures USA 11,564,000美元，Epoch 4,132,488美元（=系数奖），Longview 3,997,252美元，Redwood 1,100,000美元（=系数奖），总额≈1.7亿美元，而同一模式的金额在2023财年为≈800万美元，在2024财年为≈400万美元（2025-06-30，IRS Form 990 Schedule I (e-file research/daf-sponsors/)）</p>
+<p id="p-157">为什么重要：NPT在2025财年向Coefficient Giving Advisors支付了5000万美元，并且支付了1.469亿美元的系数模式赠款；DAF赞助商是捐赠复杂的一个活渠道。</p>
+<p id="p-158">来源：projects.propublica.org/nonprofits/org…</p>
+<p id="p-159">主张：Blue Owl Capital 2021年S-1表：出售股东“THE CTF TRUST UAD 122712”和“Moskovitz Investments LLC”——CTF信托（Moskovitz共同受托人）和名为Moskovitz Investments LLC的实体出现在Blue Owl 2021年S-1表中作为出售股票持有人（2021-06-21，SEC Form S-1 (via GROKREVIEW-E / EDGAR full-text hits search)）</p>
+<p id="p-160">为什么重要：Blue Owl 2021年S-1表显示了Moskovitz家族的私人工具（Moskovitz Investments LLC，CTF信托）和Good Ventures基金会并列作为持有人；为基金会以自己的名义持有私人单位提供了先例。</p>
+<p id="p-161">来源：sec.gov/Archives/edgar…</p>
+<p id="p-162">声明：Dustin Moskovitz：Anthropic董事会观察员（他本人的话，Ben Thompson的Stratechery采访）——“我是Anthropic的董事会观察员，我们是OpenAI的早期捐赠者”；“我是Open Philanthropy的主席，我是一个商人，同时也在Anthropic的董事会中，我知道所有的参与者”（2025-10-20，自我陈述（采访记录））</p>
+<p id="p-163">为什么重要：Moskovitz本人说：“我是Anthropic的董事会观察员”，“我在Anthropic的董事会中，我知道所有的参与者”。卡片3。</p>
+<p id="p-164">来源：stratechery.com/2025/an-interv…</p>
+<p id="p-165">声明：国家慈善信托基金FY2025：A表2%底线使每位贡献者在B表I-II部分超过$303,073,355；NPT的O表称回报可在请求下根据§6104(d)获得；IRS指示使II部分非现金描述公开——第1h行$15,153,667,777 × 2% = $303,073,355；B表II部分携带非现金描述、公允价值和接收日期；公共XML显示每个字段都标记为RESTRICTED；NPT未发布任何审计说明（仅在其年度报告中提供两页资产负债表/损益表）美元（2025-06-30，IRS电子申报（A/O表）+ IRS B表指示（由审查代理H验证））</p>
+<p id="p-166">为什么重要：NPT的B表在请求下可公开检查，并必须列出每位超过$303M的贡献者及其非现金礼物的资产类别、价值和日期；这可能是解决赞助问题的途径。</p>
+<p id="p-167">来源：irs.gov/instructions/i…</p>
+<p id="p-168">声明：Cari Tuna 角色 2025–26 年：Good Ventures Foundation 的“总裁、董事会主席、董事”（FY2025 990-PF）；Coefficient 管理委员会主席；没有关于 Anthropic 股权的公开声明 — Coefficient 治理页面：管理委员会 = Cari Tuna（主席），Dustin Moskovitz，Elie Hassenfeld，Alexander Berger；2025-03-06 信函：职位改为主席；没有 Anthropic 座位，没有回避声明；@CariTuna 最后一次发布是在 2013 年；没有 Bluesky（2025-06-30，IRS e-file + Coefficient 页面（由审查代理 H 验证））</p>
+<p id="p-169">为什么重要：Cari Tuna 同时担任 Good Ventures Foundation 和 Coefficient 管理委员会的主席；Moskovitz 是一名管理者，而不是主席，这是卡片上所写的三个词。</p>
+<p id="p-170">来源：coefficientgiving.org/about/governan…</p>
+<p id="p-171">声明：Value Aligned Research Advisors Form ADV（CRD 319135，SEC 801-123703）：四个客户，其中一半投资于 VAR AI 基金；慈善独立账户持有 0% 的非交易所交易证券 — ADV 表 D 7.B(1)：VARA 的一半客户投资于该基金；VARA 有四个客户（主基金、开曼基金、两个慈善组织 — Good Ventures Foundation 是其中一个，由其自身的 990-PF 确认）；主基金不能投资于自身，因此至少有一个慈善客户是有限合伙人。项目 5.K：慈善独立账户持有 0% 的非交易所交易证券。RAUM 在四个账户中拥有 91.4 亿美元；25% 的客户来自国外；Field 和 Hoskin 各自拥有 50–75%；EIN 87-4771771；CRS 宣传为基金会和 DAFs 提供咨询（2026-09-14，SEC Form ADV 通过 IAPD（由审查代理 G 验证））</p>
+<p id="p-172">为什么重要：VARA的Form ADV显示，至少其两个慈善客户中的一个参与了AI基金的投资；具体是哪一个没有说明。</p>
+<p id="p-173">来源：adviserinfo.sec.gov/firm/summary/3…</p>
+<p id="p-174">声明：Benjamin Hoskin（VARA联合所有者）在Alignment Research Center（ARC）董事会任职，而ARC是METR的母公司——VARA联合所有者和VAR AI基金GP执行官是ARC董事（people.csv）（2026-09-14，SEC Form ADV + ARC文件（审查代理G））</p>
+<p id="p-175">为什么重要：AI基金的联合所有者在ARC董事会任职，而ARC是METR的母公司；这表明该基金管理者与评估机构的母公司之间存在联系。</p>
+<p id="p-176">来源：adviserinfo.sec.gov/firm/summary/3…</p>
+<p id="p-177">声明：Good Ventures基金会 → Open Philanthropy Advisors Inc（现为Coefficient Giving Advisors）：2024财年提供10,000,000美元的一般支持（2023年7月至2024年6月），990-PF第XV部分 — 10000000美元（2024-06-30，IRS 990-PF电子文件）</p>
+<p id="p-178">为什么重要：Good Ventures基金会向Open Philanthropy Advisors（现为Coefficient Giving Advisors）提供的2024财年1000万美元的一般支持，是Good Ventures节点上的一个项目。</p>
+<p id="p-179">来源：research/990pf-goodventures-202501349349105365.xml</p>
+<p id="p-180">== Anthropic的融资轮次和命名投资者 ==</p>
+<p id="p-181">声明：Anthropic A轮融资，2021年5月28日：筹集了124,000,000美元；Anthropic未披露后估值；Forge/Dealroom的二次估计约为623M（未经验证）；命名投资者：Jaan Tallinn（领投）；Dustin Moskovitz；Eric Schmidt；James McClave；Center for Emerging Risk Research；其他投资者</p>
+<p id="p-182">为什么重要：2021年A轮融资：塔林领导；莫斯科维茨、施密特、麦克拉夫和CERR加入。图中每个股权链接的来源。</p>
+<p id="p-183">来源：anthropic.com/news/anthropic…</p>
+<p id="p-184">声明：Anthropic B轮融资（2021年10月至2022年3月），2022-04-29：筹集5.8亿美元；后估值未披露；FTX破产动议：阿勒马达的约5亿美元购买了约8%（截至2024年2月完全稀释为7.84%），暗示如果占后估值的8%，后估值约为63亿美元；知名投资者：山姆·班克曼-弗里德/阿勒马达约5亿美元（领投）；卡罗琳·埃利森约1000万美元；尼沙德·辛格约4000万美元；贾恩·塔林；詹姆斯·麦克拉夫；CERR</p>
+<p id="p-185">为什么重要：B轮融资：阿勒马达/FTX的约5亿美元加上相同的早期投资者；简街后来购买了FTX遗产的股份。</p>
+<p id="p-186">来源：anthropic.com/news/anthropic…；unchainedcrypto.com/ftx-seeks-bank…</p>
+<p id="p-187">声明：Anthropic FTX遗产二次销售#1（2950万股@约30美元），2024-03-25：筹集8.84亿美元；后估值暗示约为180亿美元；知名投资者：ATIC 5亿美元/1666万股；简街全球交易1亿美元/330万股；富达基金5000万美元；福特基金会；HOF资本；约20个其他投资者</p>
+<p id="p-188">为什么重要：法院监督的FTX遗产销售，每股约30美元，其中简街购买了3332833股，花费99999988美元。</p>
+<p id="p-189">来源：theblock.co/post/284480/ft…</p>
+<p id="p-190">声明：Anthropic FTX遗产二次销售#2（1500万股@30美元），2024-06：筹集4.52亿美元；后估值暗示约为180亿美元；知名投资者：G Squared 1.35亿美元；基金FG-BLU；约20个其他买家</p>
+<p id="p-191">为什么重要：第二次以相同价格的资产拍卖；修正了2024年的每股标记。</p>
+<p id="p-192">来源：theblock.co/post/298010/ft…</p>
+<p id="p-193">声明：Anthropic E轮，2025年3月3日：筹集35亿美元；投后估值615亿美元；知名投资者：Lightspeed（约10亿美元领投）；Bessemer；Cisco；D1；Fidelity；General Catalyst；Jane Street；Menlo；Salesforce Ventures</p>
+<p id="p-194">为什么重要：E轮以615亿美元的投后估值，2025年3月。</p>
+<p id="p-195">来源：anthropic.com/news/anthropic…</p>
+<p id="p-196">声明：Anthropic F轮，2025年9月2日：筹集130亿美元；投后估值1830亿美元；知名投资者：ICONIQ（领投）；Fidelity；Lightspeed（联合领投）；Jane Street等19位知名参与者</p>
+<p id="p-197">为什么重要：F轮以1830亿美元，2025年9月。</p>
+<p id="p-198">来源：anthropic.com/news/anthropic…</p>
+<p id="p-199">声明：Anthropic G轮，2026年2月12日：筹集300亿美元；投后估值3800亿美元；知名投资者：GIC和Coatue（领投）；Jane Street等约35位知名参与者</p>
+<p id="p-200">为什么重要：G轮以3800亿美元，2026年2月；D.E. Shaw Ventures出现。</p>
+<p id="p-201">来源：anthropic.com/news/anthropic…</p>
+<p id="p-202">声明：Anthropic H轮，2026年5月28日：筹集650亿美元；投后估值9650亿美元；知名投资者：Altimeter、Dragoneer、Greenoaks、Sequoia（领投）；Jane Street等参与者；Amazon 50亿美元</p>
+<p id="p-203">为什么重要：H轮以9650亿美元，2026年5月：77亿美元上限背后的价值。 </p>
+<p id="p-204">来源：anthropic.com/news/series-h</p>
+<p id="p-205">声明：Anthropic IPO 报道（非交易），2026-09-12：筹集金额高达 100000000000（募集，报告）；后估值约 2000000000000（报告目标）；已知投资者：无</p>
+<p id="p-206">为什么重要：《华尔街日报》报道的 IPO 目标约为 2 万亿美元；此次为报道而非交易，并明确标注。</p>
+<p id="p-207">来源：wsj.com/tech/ai/anthro…</p>
+<p id="p-208">== 流入 METR 网络的资金 ==</p>
+<p id="p-209">声明：Jane Street 的个人 → METR：未披露（资助），无日期。一般支持</p>
+<p id="p-210">为什么重要：METR 将“Jane Street 的个人”列为捐赠者，而非公司；金额保持这种区分。</p>
+<p id="p-211">来源：metr.org/about</p>
+<p id="p-212">声明：Coefficient Giving（资助人 Jake Mendel 和 Matt MacDermott）→ Redwood Research：70000000+（内部推荐（两年以上）），2026（日期为 2026-09-09；“最近”）。"最近推荐在未来两年内向他们提供超过 7000 万美元，以帮助他们扩大工作规模"；该句子位于 Redwood 列表项中，在 Greenblatt 的 OpenAI 事件调查之后</p>
+<p id="p-213">为什么重要：Coefficient 的资助人推荐在未来两年内为 Redwood 提供超过 7000 万美元的资助，Redwood 是 METR 的承包商；这是一项推荐，而非支付的资助。</p>
+<p id="p-214">来源：Coefficient Giving，“我们正在紧急扩大我们在人工智能和生物安全方面的工作”，Emily Oehlsen，2026-09-09；Kevin 的浏览器保存研究/独立性/coefficient-2026-09-09-urgently-scaling.pdf（文本 .txt 附带），2026-09-14 阅读原文</p>
+<p id="p-215">声明：Center for Emerging Risk Research / Macroscopic Ventures（Anthropic Series A 和 B 投资者）→ Redwood Research：未披露（资助（受助人名单中自报）），未注明日期（2026 年 9 月 14 日实时页面）。"Redwood Research 是一个非营利的人工智能安全和保障研究组织……"</p>
+<p id="p-216">为什么重要：作为 Anthropic 投资者的 Macroscopic 将 Redwood 列为其资助者之一。</p>
+<p id="p-217">来源：macroscopic.org/grants</p>
+<p id="p-218">声明：Center for Emerging Risk Research / Macroscopic Ventures → Longview Philanthropy（数字意识研究与应用工作联盟；硬件增强机制的提案请求）：未披露（资助（自报）），未注明日期（2026 年 9 月 14 日实时页面）。"我们支持了 Longview Philanthropy 的数字意识研究与应用工作联盟。" / "……硬件增强机制的人工智能验证工作的提案请求。"</p>
+<p id="p-219">为什么重要：Macroscopic 将两个 Longview 计划列为资助项目；Longview 是 METR 的资金池捐赠者。</p>
+<p id="p-220">来源：macroscopic.org/grants</p>
+<p id="p-221">声明：Center for Emerging Risk Research / Macroscopic Ventures → Apollo Research（评估员，EV 行）：未披露（影响力投资（自报）），未注明日期（2026 年 9 月 14 日实时页面）。在“影响力投资”部分与 Anthropic（Series A 和 B）、Differential Labs、Gray Swan 并列列出。</p>
+<p id="p-222">为什么重要：Macroscopic 将 Apollo Research，另一个评估员，列为影响力投资。</p>
+<p id="p-223">来源：macroscopic.org/grants</p>
+<p id="p-224">声明：新出现风险研究中心 / 宏观投资 → 卤青创投（卤青未来的风投部门）：未披露（影响投资，自行报告），未注明日期（实时页面 2026-09-14）。列在“影响投资”下</p>
+<p id="p-225">为什么重要：宏观投资持有卤青创投，这是 METR 孵化器旁边的风投部门。</p>
+<p id="p-226">来源：macroscopic.org/grants</p>
+<p id="p-227">== METR 自身的预算声明 ==</p>
+<p id="p-228">声明：METR 大胆承诺（METR 持有部分，METR 后来自行给出的数字）：greaterwrong.com/posts/yrephKDB…</p>
+<p id="p-229">== 塔贝尔中心资金 ==</p>
+<p id="p-230">声明：拨款授予：塔贝尔中心人工智能新闻，一般支持，816,000 美元，2024-11-17</p>
+<p id="p-231">为什么重要：塔贝尔中心首次获得 First Coefficient 奖；是塔贝尔管道 529 万美元的一部分。</p>
+<p id="p-232">来源：coefficientgiving.org/grants/general…</p>
+<p id="p-233">声明：拨款授予：塔贝尔中心人工智能新闻，一般支持，1,587,930 美元，2025-07-15</p>
+<p id="p-234">为什么重要：塔贝尔中心第三次获得 First Coefficient 奖。</p>
+<p id="p-235">来源：coefficientgiving.org/grants/general…</p>
+<p id="p-236">声明：拨款授予：塔贝尔中心人工智能新闻，运营成本，2,888,000 美元，2025-03-06</p>
+<p id="p-237">为什么重要：塔贝尔中心获得的最大 First Coefficient 奖。</p>
+<p id="p-238">来源：coefficientgiving.org/grants/operati…</p>
+<p id="p-239">声明：SFF 推荐：塔贝尔奖学金（通过玩家慈善基金），SFF 2024 推荐，520,000 美元，2024</p>
+<p id="p-240">为什么重要：SFF在2024年对Tarbell Fellowship的推荐，通过Players Philanthropy Fund支付；一个独立于奖项的推荐。</p>
+<p id="p-241">来源：survivalandflourishing.fund/2024/recommend…</p>
+<p id="p-242">声明：SFF推荐：Tarbell Center for AI Journalism，SFF 2025年的推荐（包括20万元有条件匹配），78.3万元，2025年</p>
+<p id="p-243">为什么重要：SFF在2025年对Tarbell Center的推荐，包括20万元有条件匹配。</p>
+<p id="p-244">来源：survivalandflourishing.fund/2025/recommend…</p>
+<p id="p-245">== Redwood Research 和 METR ==</p>
+<p id="p-246">声明：2026-07-30与METR合作的工作：METR宣布OpenAI Hugging Face审查“与Redwood Research”——METR X帖子2082644379895050339；</p>
+<p id="p-247">为什么重要：METR宣布了其与Redwood Research合作的OpenAI调查。</p>
+<p id="p-248">来源：x.com/METR_Evals/sta…</p>
+<p id="p-249">声明：2026-08-26与METR合作的工作：METR关于OpenAI / Hugging Face黑客事件的报告——Hjalmar Wijk和Ajeya Cotra（METR）以及Greenblatt作为Redwood员工与METR签约；</p>
+<p id="p-250">为什么重要：METR的OpenAI报告提到了一名与METR签约的Redwood员工。</p>
+<p id="p-251">来源：metr.org/blog/2026-08-2…</p>
+<p id="p-252">声明：2026-08与METR合作的工作：OpenAI Hugging Face事件技术报告提到了METR和Redwood——OpenAI PDF（本地副本openai-hf-incident-technical-report-2026-08.pdf，第128至130行和第637至638行）；</p>
+<p id="p-253">为什么重要：OpenAI自己的技术报告将METR和Redwood列为第三方评估机构。</p>
+<p id="p-254">来源：cdn.openai.com/pdf/67869394-c…</p>
+<p id="p-255">声明：2026-08-27 与 METR 联合工作：Redwood 转发了 HF 调查 —— Greenblatt 在 Redwood 博客上署名；</p>
+<p id="p-256">为什么重要：Redwood 在 Greenblatt 的署名下转发了该调查。</p>
+<p id="p-257">来源：blog.redwoodresearch.org/p/brief-indepe…</p>
+<p id="p-258">声明：2026-09-12 声明：Redwood Research (@redwood_ai) X 平台发布：员工被 METR 分包 —— 引用 METR 2097765966088487290；</p>
+<p id="p-259">为什么重要：Redwood 自己的帖子：“Redwood 的几名员工已被 METR 分包，从事这项调查”，即 Anthropic 的调查。条款未披露。</p>
+<p id="p-260">来源：x.com/redwood_ai/sta…</p>
+<p id="p-261">声明：2026-09-12 声明：分包范围和员工（搜索关闭）—— 没有 Redwood 或 METR 网页列出分包的员工或条款；</p>
+<p id="p-262">为什么重要：搜索关闭：没有页面列出分包的员工或条款；Anthropic 的公告仅提到 METR。</p>
+<p id="p-263">来源：anthropic.com/research/align…</p>
+<p id="p-264">== METR 和实验室之间共享捐赠 ==</p>
+<p id="p-265">声明：James McClave / BEMC 基金会（EIN 85-4281986）：向 METR 捐赠 —— 否：未在 metr.org/about 中命名；BEMC 990-PF 财年 2020-2024 的拨款仅给 Vox Media Future Perfect 和 GiveWell；捐赠或投资于实验室 —— Anthropic Series A 2021 和 Series B 2022 投资者（James McClave，"来自 Jane Street"）</p>
+<p id="p-266">为什么重要：McClave 是 Series A 和 B 投资者；他的 BEMC 基金会未在任何已检查的文件中列为 METR 捐赠者。</p>
+<p id="p-267">来源：/mnt/f/projects/memes/anthropic-investors/research/01-funding-rounds.csv</p>
+<p id="p-268">主张：Schmidt Sciences / Eric Schmidt：向 METR 捐赠——是的：在 metr.org/about 上有名字，并且有资金更新；向实验室捐赠或投资——Eric Schmidt：Anthropic A 轮 2021 投资者（金额未披露）</p>
+<p id="p-269">为什么重要：Schmidt Sciences 是一个命名的 METR 支持者；Schmidt 是 A 轮投资者。</p>
+<p id="p-270">来源：/mnt/f/projects/memes/anthropic-investors/research/01-funding-rounds.csv</p>
+<p id="p-271">== METR 的董事会 ==</p>
+<p id="p-272">主张：Adam Gleave：顾问和董事会成员；也是 FAR.AI（联合创始人兼首席执行官）</p>
+<p id="p-273">为什么重要：Adam Gleave，FAR AI 的首席执行官，担任 METR 的董事会成员；FAR AI 收到了 5930 万美元的 Coefficient 奖励。</p>
+<p id="p-274">来源：metr.org/team/adam-glea…</p>
+<p id="p-275">== 实验室提供的实物支持 ==</p>
+<p id="p-276">主张：2026-09-13 前沿人工智能公司（未指定）：METR 没有接受来自人工智能公司的资金，尽管我们利用了大量免费代币，这些代币用于评估、研究和工程，如上所述。（量化：否；未量化）</p>
+<p id="p-277">为什么重要：METR 表示不接受来自人工智能公司的资金，但接收来自未命名的前沿公司的“大量免费代币”；未记录且未量化。</p>
+<p id="p-278">来源：metr.org/about</p>
+<p id="p-279">== 员工调动 ==</p>
+<p id="p-280">主张：Joe Benton，技术员工（事故调查），于 2026-09 从 Anthropic 加入 METR（领导了一个安全研究团队（人类/弱人工智能对更强人工智能的监督））</p>
+<p id="p-281">为什么重要：Joe Benton 离开 Anthropic 的对齐团队，在 2026 年 9 月加入 METR 的事故调查团队，就在 METR 开始调查 Anthropic 的那个月。</p>
+<p id="p-282">来源：nbcnews.com/tech/security/…</p>
+<p id="p-283">GitHub github.com/kevinnbass/met…</p>
+<p id="p-284">大多数领导者并不支持METR，除了Dwarkesh Patel和Dario。</p>
+<p id="p-285">由Anthropic资金资助的Tarbell研究员撰写了未披露的《时代》100位AI人物简介。</p>
+<p id="p-286">许多METR的资助者同时也是Anthropic的投资人。</p>
+<p id="p-287">METR筹集了大量资金——然后开始发现重大事件。</p>
+<p id="p-288">他们找到了他们要找的东西。</p>
+<p id="p-289">METR与Redwood之间有深厚的联系，由Coefficient（由GVF资助，而GVF又投资于Anthropic股票）提供资金。</p>
+<p id="p-290">关于METR独立性的激烈在线辩论。</p>
+<p id="p-291">可能的评估者中有一半由Coefficient（由GVF资助，持有Anthropic股票）提供资金。</p>
+<p id="p-292">我无法通过Vanguard追踪到METR的最大资助。</p>
+<p id="p-293">从Coefficient直接向METR提供的资助存在争议。</p>
+<p id="p-294">（但正如我所展示的，这无关紧要，因为资金通过所有指向Moskovitz、Good Ventures Foundation和持有爆炸性增长的Anthropic股票的中间人进行流转）</p>
+<p id="p-295">终章</p>
+<p id="p-296">METR根据自己的标准化标准对其独立性进行了评估，并在大多数指标上做得很好，但令人怀疑的是，它仅因未声明利益冲突披露政策而失败。</p>
+<p id="p-297">如果您喜欢这篇文章，请捐款，我将购买更多AI代币 givesendgo.com/help-me-buy-mo…</p>
+    </article>
+    <footer class="article-foot">
+      <div class="end-actions">
+        <button class="btn grad" data-open-share="auto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> 分享到微信 / 朋友圈</button>
+        <a class="btn ghost" href="https://x.com/kevinnbass/status/2099621874279817638" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a>
+        <button class="btn ghost" data-fav-toggle><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> <span class="fav-lbl">收藏</span></button>
+      </div>
+      <div class="share-panel">
+        <div class="sp-left">
+          <h3>微信扫码 · 转到手机上读</h3>
+          <p>扫右侧二维码即可在手机上打开本文；想发朋友圈，复制文案配这张二维码，或直接用系统分享。</p>
+          <div class="end-actions" style="margin-top:14px">
+            <button class="btn grad" id="panelShare">分享给微信好友</button>
+            <button class="btn ghost" id="panelCopy">复制朋友圈文案</button>
+          </div>
+        </div>
+        <div class="sp-qr"><canvas id="panelQr" data-px="150"></canvas></div>
+      </div>
+      <nav class="pn"><a class="prev" href="18.html"><span class="lbl">← 上一篇</span><span class="ttl">AI 如何制造一种新的创造力贫困</span></a><a class="next" href="20.html"><span class="lbl">下一篇 →</span><span class="ttl">Claude 桌面端里的 umber-finch：一次逆向调查</span></a></nav>
+    </footer>
+  </main>
+  <aside class="toc desk" aria-label="目录">
+    <h4>本文目录</h4>
+    <div class="toc-empty">本文无小节标题</div>
+  </aside>
+</div>
+<footer class="footer"><div class="wrap">
+  <div class="row" style="align-items:center">
+    <div class="f-brand"><span class="bc-logo">FX</span><div>阅见 · 藏书馆<span style="display:block;font-weight:400;font-size:12px;color:var(--text-3)">YUEJIAN · LONGFORM ARCHIVE · 范式序合 出品</span></div></div>
+    <nav class="f-links"><a href="../index.html">书馆首页</a><a href="../index.html#guide">阅读导读</a><a href="../stats.html">数据台账</a><a href="../index.html#about">关于 · 名片</a><a href="mailto:Jnbno1@163.com">联系作者</a></nav>
+  </div>
+  <p class="copy-strong"><b>版权声明：</b>本站收录文章版权均归原作者及原发平台所有；中文译文由本地大模型生成，仅供学习交流、不作商业用途，每篇均附原文链接与出处。如权利人认为内容侵犯权益，请邮件联系 Jnbno1@163.com，我们将在 48 小时内删除。</p>
+  <p style="margin-top:10px"><strong>廖洲萍</strong> · 创始人 · 企业管理顾问 · AI 数字化转型顾问 ｜ +86 152 9783 5569 ｜ Jnbno1@163.com ｜ 江西赣州盈海家博城 ｜ 赣州市范式序合科技有限公司</p>
+  <p>新增文章：运行 <code>scripts/add_article.py &lt;链接&gt;</code>（支持 X 长文与全球网页文章）自动抓取 → 本地翻译 → 建站。数据台账仅记录匿名统计（随机访客 ID + 设备类型），不收集 IP、姓名或手机号。</p>
+</div></footer>
+<div class="dock">
+  <button class="only-mob" id="dockToc" title="目录" aria-label="目录"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+  <button id="dockShelf" title="我的藏书馆" aria-label="我的藏书馆" data-open-shelf><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v15H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 19a2.5 2.5 0 0 1 2.5-2.5H20"/></svg></button>
+  <button id="dockPrefs" title="阅读设置" aria-label="阅读设置"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20L10 5l6 15M6.2 14.5h7.6M16 20l3-8 3 8M17 17.5h4"/></svg></button>
+  <button id="dockTop" class="top" title="返回顶部" aria-label="返回顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</div>
+<button id="resumeChip" class="btn resume-chip">⏵ 继续上次阅读</button>
+<div class="panel" id="prefsPanel">
+  <h5>阅读设置</h5>
+  <div class="seg" id="fontSeg"><button data-font="sans">黑体</button><button data-font="serif">宋体</button></div>
+  <label>字号<span style="display:flex;gap:6px;align-items:center"><button id="fsMinus" class="chip mini">A-</button><input type="range" id="fsRange" min="14" max="24" step="0.5" aria-label="字号"><button id="fsPlus" class="chip mini">A+</button></span></label>
+</div>
+<div class="modal-mask" id="tocSheet" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="目录">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>目录</h3><button class="sheet-close" data-close-toc aria-label="关闭">✕</button></div>
+    <nav class="toc-mob" id="tocMob"></nav>
+  </div>
+</div>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<div class="audio-bar" id="audioBar" hidden>
+  <div class="ab-progress" id="abProgress"><i id="abProgressFill"></i></div>
+  <div class="ab-in">
+    <button class="ab-btn" id="abPrev" title="上一节" aria-label="上一节"></button>
+    <button class="ab-btn" id="abBack" title="后退 15 秒" aria-label="后退 15 秒"></button>
+    <button class="ab-btn ab-play" id="abPlay" title="播放/暂停" aria-label="播放或暂停"></button>
+    <button class="ab-btn" id="abFwd" title="前进 15 秒" aria-label="前进 15 秒"></button>
+    <button class="ab-btn" id="abNext" title="下一节" aria-label="下一节"></button>
+    <div class="ab-info">
+      <div class="ab-title" id="abTitle">—</div>
+      <div class="ab-sub"><span id="abTime">00:00</span><span id="abDur">/ 00:00</span><span class="ab-voice">晓晓朗读</span></div>
+    </div>
+    <button class="ab-btn ab-speed" id="abSpeed" title="语速">1×</button>
+    <button class="ab-btn" id="abClose" title="关闭播放器" aria-label="关闭">✕</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="shelfMask" aria-hidden="true">
+  <div class="sheet shelf-sheet" role="dialog" aria-label="我的藏书馆">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>我的藏书馆</h3><button class="sheet-close" data-close-shelf aria-label="关闭">✕</button></div>
+    <div class="shelf-stats" id="shelfStats"></div>
+    <div class="shelf-tabs" id="shelfTabs"></div>
+    <div class="shelf-list" id="shelfList"></div>
+    <div class="shelf-foot">
+      <button class="btn grad" id="makeReportBtn">✨ 生成我的阅读报告卡</button>
+      <span class="shelf-hint">收藏、进度只保存在本机浏览器 · 不注册不上传</span>
+    </div>
+  </div>
+</div>
+<div class="modal-mask" id="reportMask" aria-hidden="true">
+  <div class="sheet report-sheet" role="dialog" aria-label="阅读报告卡">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>我的阅读报告</h3><button class="sheet-close" data-close-report aria-label="关闭">✕</button></div>
+    <div class="card-preview"><canvas id="reportCanvas"></canvas></div>
+    <div class="card-actions">
+      <button class="btn grad" id="reportSaveBtn">保存图片</button>
+      <button class="btn ghost" id="reportShareBtn">系统分享</button>
+    </div>
+    <p class="card-tip">保存后到微信「朋友圈」从相册发布 · 长按图片也可保存</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="quoteMask" aria-hidden="true">
+  <div class="sheet report-sheet" role="dialog" aria-label="金句卡">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>金句卡</h3><button class="sheet-close" data-close-quote aria-label="关闭">✕</button></div>
+    <div class="card-preview"><canvas id="quoteCanvas"></canvas></div>
+    <div class="card-actions">
+      <button class="btn grad" id="quoteSaveBtn">保存图片</button>
+      <button class="btn ghost" id="quoteNextBtn">换一句</button>
+      <button class="btn ghost" id="quoteShareBtn">系统分享</button>
+    </div>
+    <p class="card-tip">在正文里选中任意一句 → 弹出「金句卡」· 或点「换一句」用馆藏金句</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareMask" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="分享">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>分享到微信 / 朋友圈</h3><button class="sheet-close" data-close aria-label="关闭">✕</button></div>
+    <div class="sheet-qr">
+      <div class="box"><canvas id="shareQr" data-px="188"></canvas></div>
+      <p>微信扫一扫、或截图/长按识别 · 手机端直接阅读</p>
+    </div>
+    <div class="share-grid">
+      <button class="share-item" id="shCopyLink"><span class="ic" style="background:#8b5cf6">链</span><span>复制链接<small>粘贴给微信好友</small></span></button>
+      <button class="share-item" id="shCopyPyq"><span class="ic" style="background:#22c55e">圈</span><span>复制朋友圈文案<small>配二维码发圈</small></span></button>
+      <button class="share-item" id="shNative"><span class="ic" style="background:#0ea5e9">享</span><span>系统分享<small>手机原生分享面板</small></span></button>
+      <button class="share-item" id="shSaveQr"><span class="ic" style="background:#f59e0b">码</span><span>保存二维码<small>存相册发朋友圈</small></span></button>
+    </div>
+    <div class="wx-guide" id="wxGuide">在微信里打开本页：点击右上角 <b>···</b> → <b>分享给朋友</b> 或 <b>分享到朋友圈</b>，即可带标题卡片分享。</div>
+  </div>
+</div>
+<script src="../assets/data/site-data.js"></script>
+<script src="../assets/data/meta-19.js"></script>
+<script src="../assets/data/audio-data.js"></script>
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/qr.js"></script>
+<script src="../assets/js/share.js"></script>
+<script src="../assets/js/track.js"></script>
+<script src="../assets/js/clock.js"></script>
+<script src="../assets/js/shelf.js"></script>
+<script src="../assets/js/audio.js"></script>
+<script src="../assets/js/reader.js"></script>
+</body>
+</html>

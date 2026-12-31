@@ -216,7 +216,7 @@
       ctx.fillStyle = '#f2f4ff'; ctx.font = '700 32px "Microsoft YaHei",sans-serif';
       ctx.fillText('阅读偏好', 86, 772);
       var top = readArts.concat(fav); var maxC = Math.max.apply(null, cats.map(function (c) { return catCount[c]; }).concat([1]));
-      var catColors = { '认知与成长': '#9887ef', 'AI 与科技': '#338ced', '深度调查': '#e76624', '工程与实践': '#00a888', '商业与宏观': '#e24d8b', '科学与人文': '#d28e05' };
+      var catColors = { '认知与成长': '#9887ef', 'AI 与科技': '#338ced', '深度调查': '#e76624', '工程与实践': '#00a888', '财富密码': '#d28e05' };
       if (!cats.length) { ctx.fillStyle = '#7f8bb0'; ctx.font = '500 28px "Microsoft YaHei",sans-serif'; ctx.fillText('读一篇后，这里会出现你的阅读偏好', 86, 830); }
       cats.forEach(function (c, i) {
         var y = 816 + i * 54;

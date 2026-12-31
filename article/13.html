@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://res.wx.qq.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>如何做一个严肃的读者 · 阅见 · 藏书馆</title>
+<meta name="description" content="亨利·奥利弗在访谈中探讨了文学鉴赏力的培养以及文化精英的现状。他认为，虽然存在大量优秀作品，但文化中出现了一个新的部分，导致文学和艺术的鉴赏标准发生变化。他批评了一些文化精英将流行文化作品与经典文学作品相提并论的做法，并认为这反映了商业化和相关性的需求。">
+<meta name="author" content="Ted Gioia × Henry Oliver · 译：阅见 · 藏书馆 出品">
+<meta property="og:site_name" content="阅见 · 藏书馆">
+<meta property="og:title" content="如何做一个严肃的读者 · 阅见 · 藏书馆">
+<meta property="og:description" content="亨利·奥利弗在访谈中探讨了文学鉴赏力的培养以及文化精英的现状。他认为，虽然存在大量优秀作品，但文化中出现了一个新的部分，导致文学和艺术的鉴赏标准发生变化。他批评了一些文化精英将流行文化作品与经典文学作品相提并论的做法，并认为这反映了商业化和相关性的需求。">
+<meta property="og:image" content="../assets/img/13/cover.jpg">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#05060f">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/style-v2.css">
+<link rel="stylesheet" href="../assets/css/style-v3.css">
+<link rel="stylesheet" href="../assets/css/style-v4.css">
+<link rel="stylesheet" href="../assets/css/style-v5.css">
+</head>
+<body class="page-article has-art">
+<div class="bg-fx"><i class="orb a"></i><i class="orb b"></i><i class="orb c"></i></div>
+<div class="read-progress"></div>
+<header class="nav">
+  <div class="nav-left">
+    <a class="nav-back" href="../index.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> 书馆</a>
+    <span class="nav-title">如何做一个严肃的读者</span>
+  </div>
+  <div class="nav-right">
+    <a class="icon-btn only nav-stats" href="../stats.html" title="数据台账" aria-label="数据台账"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg></a>
+    <button class="icon-btn only" data-fav-toggle title="收藏" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+    <button class="icon-btn only" data-open-share="auto" title="分享" aria-label="分享"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <button class="icon-btn only" data-theme-toggle title="切换深浅色" aria-label="切换深浅色"><span class="ic-sun" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="ic-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span></button>
+  </div>
+</header>
+<div class="ledger-bar">
+  <div class="ledger-in">
+    <span class="live-chip"><i class="pulse-dot"></i>LIVE 台账</span>
+    <span class="tki">总浏览<b data-tk="pv">–</b></span>
+    <span class="tki">独立访客<b data-tk="uv">–</b></span>
+    <span class="tki">今日浏览<b data-tk="today">–</b></span>
+    <span class="tki">分享<b data-tk="shares">–</b></span>
+    <span class="tki">在线<b data-tk="online">–</b></span>
+    <span class="tki art-only">本篇浏览<b data-tk="artviews">–</b> · 访客<b data-tk="artuv">–</b></span>
+    <span class="tki tk-clock" data-live-clock="short" title="当前时间（本机实时）">—</span>
+    <a class="ledger-link" href="../stats.html">数据台账 →</a>
+  </div>
+</div>
+<div class="article-layout">
+  <main>
+    <header class="article-head" style="--cc:#9887ef">
+      <span class="cat-pill"><i></i>认知与成长</span><span class="no">NO.13 · 中文精译</span>
+      <h1>如何做一个严肃的读者</h1>
+      <div class="article-meta"><span class="author">✍ Ted Gioia × Henry Oliver</span><span class="m">2026-04-13</span><span class="m">来源 · The Honest Broker</span><span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> —</span><span class="m">约 24 分钟</span><a class="src" href="https://www.honest-broker.com/p/how-to-be-a-serious-reader" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a></div>
+      <div class="orig-title">原标题：How to Be a Serious Reader（Ted Gioia × Henry Oliver · The Honest Broker）</div>
+      <div class="head-actions"><button class="listen-btn" id="listenBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="2"/><rect x="17" y="14" width="4" height="6" rx="2"/></svg><span>听全文</span></button><button class="listen-btn ghost" id="quoteCardBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M11 3l1.7 4.8L17.5 9.5l-4.8 1.7L11 16l-1.7-4.8L4.5 9.5l4.8-1.7z"/><path d="M18.5 15l.8 2.1 2.1.8-2.1.8-.8 2.1-.8-2.1-2.1-.8 2.1-.8z"/></svg><span>金句卡</span></button></div>
+      <div class="copyright-note"><b>版权声明</b> 原文版权归原作者及原发平台（The Honest Broker）所有；本页为学习交流用途的中文译文，内容以原文为准，请点击「查看原文」。如涉侵权，请联系 Jnbno1@163.com 删除。</div>
+    </header>
+    <article class="article-body">
+<p id="p-1"><img alt="" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="../assets/img/13/img_01.jpg"/></p>
+<h2 id="sec-1">诚挚的中间人</h2>
+<p id="p-2">订阅 登录 播放速度 × 分享文章 在当前时间分享文章 从0:00分享文章 0:00/5612751</p>
+<h2 id="sec-2">如何成为严肃读者</h2>
+<p id="p-3">亨利·奥利弗在电视连续剧观看和大众文化水平下降的时代培养文学鉴赏力！<a href="../assets/img/13/img_02.jpg"></a><a href="https://substack.com/@jaredhenderson" rel="noopener noreferrer nofollow" target="_blank">贾里德·汉德森</a> 2026年4月13日 5612751 分享 简介</p>
+<p id="p-4">欢迎回到《诚挚的中间人》访谈系列——也在我们的<a href="https://www.youtube.com/@HonestBrokerShow/videos" rel="noopener noreferrer nofollow" target="_blank">新YouTube频道</a>上提供。您还可以在Apple Podcasts和其他播客平台上找到它。</p>
+<p id="p-5">今天，我很高兴与大家分享我与<a href="https://open.substack.com/users/2432388-henry-oliver?utm_source=mentions" rel="noopener noreferrer nofollow" target="_blank">亨利·奥利弗</a>的对话。</p>
+<h2 id="sec-3"># 请通过订阅高级会员（每月6美元）来支持《诚挚的中间人》。</h2>
+<p id="p-6">亨利·奥利弗是《普通读者》通讯的文学评论家，该通讯帮助您充分利用阅读。他还是乔治梅森大学梅卡图斯中心的研究员和新兴学者。</p>
+<p id="p-7">我与亨利坐下来讨论了文学、诗歌、阅读与同理心之间的关系，以及如何培养您的鉴赏力。</p>
+<p id="p-8">以下是我们的对话摘录。如需完整访谈，请查看页面顶部的视频。</p>
+<p id="p-9"><img alt="" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="../assets/img/13/img_03.jpg"/></p>
+<h2 id="sec-4">与亨利·奥利弗的对话</h2>
+<p id="p-10"><strong>贾里德:</strong> 亨利·奥利弗，感谢你接受我的采访。</p>
+<p id="p-11"><strong>亨利:</strong> 谢谢你的邀请。</p>
+<p id="p-12"><strong>贾里德:</strong> 我想问问你关于菲利斯人以及菲利斯人如何主导了文化的问题。我记得你说过“菲利斯人的统治”？</p>
+<p id="p-13"><strong>亨利:</strong> 是的。很多时候，当我们谈论菲利斯人时，我们指的是那个讨厌的人，他不懂得欣赏高雅艺术。这是一种势利心理。我不感兴趣的是那种势利心理。每个人都是菲利斯人，对吧？我是个菲利斯人。你也是个菲利斯人。</p>
+<p id="p-14">真正重要的问题是文学精英是否是菲利斯人。我们现在有英语教授说泰勒·斯威夫特和玛丽·雪莱一样好。还有《纽约时报》书评版的负责人没有读过《米德尔马契》，也不认为这是问题。这样的例子太多了，这似乎表明精英阶层在某种程度上放弃了做精英。</p>
+<p id="p-15">我认为其中一部分原因是有了所谓的“高端电视”，人们想写关于它的文章，谈论它。</p>
+<blockquote>
+<h2 id="sec-5">“精英阶层在某种程度上放弃了做精英。”</h2>
+</blockquote>
+<p id="p-16"><strong>Jared:</strong> 让我暂时扮演一下魔鬼的代言人，说《继承之战》真的很好。剧本非常有趣。摄影为它的呈现增添了新的层次。叙事也很好。它给你提供了探索各种主题的空间，这在戏剧中是无法实现的，因为戏剧的时间长度和多季情节线不同。告诉我为什么这很疯狂。</p>
+<p id="p-17"><strong>Henry:</strong> 这里有两个问题。《继承之战》好吗？以及《继承之战》是否值得文化精英给予其如此关注？这两个问题是分开的。</p>
+<p id="p-18">也许《继承之战》很好。我既不知道也不关心。我觉得它很无聊。我无法观看太多内容。我个人认为摄影风格非常模仿他人。里面全是我们从其他无数事物中已经习惯了的普通电视套路。我认为对话并不出色。我也觉得剧情拖沓得令人难以忍受。但我很乐意说，好吧，很多人比我更懂电视，他们认为这是一部杰作。就像我说的，我可能只是错了。</p>
+<p id="p-19">但我们是否应该与《李尔王》<strong>并列</strong>讨论这个问题？我们是否应该给予它与伟大小说和戏剧作品相同的关注和批评空间？显然不能。即使支持者也无法为它辩护。你知道，《李尔王》如今已有400年的历史，被公认为西方最伟大的杰作之一。没有人会打印出《继承之战》的剧本并进行仔细阅读。</p>
+<p id="p-20"><strong>Jared:</strong>导致非利士人霸权形成的具体条件是什么？发生了什么变化？</p>
+<p id="p-21"><strong>Henry:</strong>我要说的是，仍然有很多优秀的作品。我不是说一切都变坏了。我的意思是文化中出现了一个新的部分，对吧？我认为其中一部分原因是写关于莎士比亚的文章、新小说的文章或《纽约书评》上发表的内容很难赚钱。要吸引观众也很困难。</p>
+<p id="p-22">能有多少本《纽约书评》？它们的受众基础有多大？没有人真的认为如果我们只做这六件事就能达到一百万订阅者。这不是事实，对吧？所以我认为其中一部分原因就是保持商业性并保持相关性。我们有电视，现在有了社交媒体——这就是人们所在的地方。我有点像在责怪人们。但部分原因是必须以正常的方式适应变化，对吧？</p>
+<p id="p-23">即使你写的是关于像布兰登·泰勒或萨利·鲁尼这样的流行文学小说家，对于“这篇书评讲的是什么”的文章来说，读者群要小得多，而“萨利·鲁尼在我们这一代的当下如何看待保守的性政治”这样的主题则会吸引更多的关注。</p>
+<p id="p-24"><strong>贾里德：</strong>我认为我从未读过一篇关于萨利·鲁尼小说的书评，其中不涉及她的政治立场。或者干脆就是关于萨利·鲁尼本人的。实际上，有令人震惊的一半篇幅都是在谈论萨利·鲁尼在做什么，或者她这次做了什么，或者她是否足够支持某个政治事业，又或者做得太多。同样的情况也会出现在<a href="https://open.substack.com/users/13679-brandon-taylor?utm_source=mentions" rel="noopener noreferrer nofollow" target="_blank">布兰登·泰勒</a>的作品中。很多批评讨论最终都会变成关于布兰登·泰勒本人或他代表什么，而不是说，你知道的，那本小说。</p>
+<p id="p-25">你评论了他的新小说，对吧？</p>
+<p id="p-26"><strong>Henry:</strong> 我认为这是他最好的小说。我觉得它很棒。他以一种不同的方式公开地与思想互动。所以显然，所有的小说都是思想小说。作家们用许多不同的方式来传播思想。他们将这些思想嵌入书的不同部分。它们可能是更开放的，也可能是被颠覆的。但他现在让他的角色具有意识形态色彩，让他们就思想展开争论。叙述者的语气在讨论这些思想时相当介入，并且也将主题联系在一起。所以这有点像我们从伊丽莎白·穆尔德的小说中所习惯的那种风格，对吧？思想直接呈现在页面上并进行斗争。我认为这对他的写作来说是一个非常好的发展。我也认为这对整个小说创作来说是一个很好的发展。</p>
+<p id="p-27"><strong>贾里德:</strong> 你想到伊丽莎白·穆尔（Iris Murdoch）——这是一个很好的比较，因为她是一位小说家。她是一位值得认真对待的严肃小说家。她也仅仅是一个思想者和散文家。而布兰登（Brandon）在逐渐地，如果你只是关注他在网上的活动，他越来越多地与文学批评、哲学进行互动。对于一个优秀作家来说，接触这些内容后很难不想把这些东西带入小说中。但我不知道有多少作家在试图写非实验性文学小说时，有意识地这样做，并且努力在主流出版社出版大部头作品的同时，也参与到这些思想中。</p>
+<p id="p-28"><strong>亨利:</strong> 对，他正在以某种方式复兴现实主义，因为文学界有很大一部分人不喜欢现实主义。他正在捍卫它。他一直在阅读卢卡奇（Lukács）和佐拉（Zola），并且深入研究了现实主义的本质，并试图将其中一些东西带回来。</p>
+<p id="p-29">我认为其他作家也在与不同的思想进行互动，但方式不同。所以凯瑟琳·莱西（Catherine Lacey）写了一本《X的传记》（<em>Biography of X</em>），我想现在大约是一两年前的事了。这本书最令人愉快的地方之一是它深深地植根于20世纪中叶的文化和文学思想之中，但又在整本书中以不同程度对其进行虚构化处理。</p>
+<p id="p-30"><strong>Jared:</strong> 好吧——Brandon Taylor，Catherine Lacey。现在还有哪些当代作家是你很感兴趣的？</p>
+<p id="p-31"><strong>Henry:</strong> 哦，我喜欢Sally Rooney。我不介意。我认为她很棒。你们会有这样的争论，比如说，这只是披着文学小说外衣的商业小说。这真是令人反感的所有这些东西。放松点吧。你可以读一本书并享受它，而不用担心它是否足够像George Eliot。我认为她是一个非常聪明的作家。上一本书，每个人都讨厌它，因为它有那种假的<em>尤利西斯</em>式的写作风格，这让所有人都抓狂了——正如你所说，所有的评论其实都不是真正的书评。它们只是个人随笔，说她曾是他们这一代的声音。为什么她要这样做？</p>
+<p id="p-32">实际上，那本书是对自闭症非常有趣的探索。至少有一个角色明显在某种程度上患有自闭症。现在有很多关于诊断标准扩大的讨论。但在这个新的理解方式中，这个角色是自闭症患者。我认为这是关于我们对自闭症是什么、像这样成为自闭症患者的感觉的更好的小说之一。不是那种著名的关于<em>深夜小狗神秘事件</em>中的男孩的书，那个男孩患有自闭症。那是一种不同的东西。但这本书里的这一点是我发现有趣的。</p>
+<p id="p-33"><strong>Jared:</strong> 你有关注即将出版的新品钦小说的批评讨论吗？</p>
+<p id="p-34"><strong>Henry:</strong> 没有。</p>
+<p id="p-35"><strong>Jared:</strong> 我觉得你不是特别喜欢品钦的人。但是有一篇，我想是在《纽约客》——如果不是的话，我会在下面放一个链接让大家可以查看。那是一篇很大的《纽约客》文章。它的标题大致是，这对品钦的粉丝来说很棒，它也很好地展现了品钦的风格，但对于我们其他人呢？我觉得——这可能是一个很好的例子，说明了这种平民主义的态度，即它是在与一部严肃的小说互动。很好。但是它的第一个反应是，为什么这不是为所有人准备的？</p>
+<p id="p-36"><strong>Henry:</strong> 是的，是的。我认为我们对待艺术的方式中有一种民主冲动，这种冲动是误导性的，因为它制造了一种虚假的对立。有些作品既具有民主性又具有精英性。很多经典作家的作品，比如简·奥斯汀和莎士比亚的作品，在两个层面上都有效。你可以读它来享受故事情节，或者你也可以深入研究脚注并花一生的时间去研究它。那些作者是有意识地做出这些决定的。但很多作品并不是这样。《尤利西斯》就不是这样。显然——每个人都可以阅读它并从中获得一些东西。但是《尤利西斯》是有意识地尝试做些不同的事情。这很好。我们应该再次放松一下。有什么大不了的呢？</p>
+<p id="p-37"><strong>Jared:</strong> 有一个小组——他们每周在公共图书馆见面一次。他们已经读了《芬尼根的守夜人》十年了。大约有六七个成员。有一篇新闻报道过他们。</p>
+<p id="p-38"><strong>Henry:</strong> 他们现在又重新开始了，对吧？</p>
+<p id="p-39"><strong>Jared:</strong> 是的。他们花了好几年时间一起一页页地阅读，并深入研究，因为这是一部能够支撑这种阅读方式的小说。而且它绝对不是一部民主化的小说。如果你认为自己可以在一个月内读完《芬尼根的守夜人》，每天睡前读一个小时——那就现实一点吧。这本书可不是那种类型。</p>
+<p id="p-40"><strong>Henry:</strong> 但是我认为，那正是一个完美的例子。我很高兴你提到了这一点。我喜欢那篇新闻报道，因为它向人们开放了这种非民主化的艺术形式。过去有一种观点——我认为最初是 Frank Kermode 提出的，然后 Philip Larkin 和 Betjeman 也说过——现代主义在道路上竖起了一块“禁止通行”的牌子，说人们不能再进来了。文学不再属于你了。但以一种奇怪的方式来说，这种说法既是也不是真的，而那块牌子同时也是一个邀请，说如果你们每周去图书馆十年的话，它就是属于你们的。对于某些人来说，这其实是一种民主化的方式，对吧？</p>
+<p id="p-41"><strong>Jared:</strong> 如果有人在听这段对话，并且他们认为自己在高中时读过《罗密欧与朱丽叶》，并且很讨厌它。然后他们又读了《仲夏夜之梦》，觉得这本更好一些。再后来，他们读了《奥赛罗》，觉得这本更喜欢。所以我想知道，你会怎么劝说他们再给莎士比亚一个机会呢？也许他们现在年纪稍大一些，不再被迫阅读这些作品了。你具体会怎么做来推广莎士比亚的作品？</p>
+<p id="p-42"><strong>Henry:</strong> 首先我要说的是，你现在不在学校了，你不再是那个学生了。在学校时喜欢或不喜欢的东西很多都不再重要了。所以就放下那些吧。把那些都放在一边。那已经是过去了。莎士比亚是最好的。人们可能会有点挑剔，说我们能不能说他是最好的，或者能不能排个名？随便吧。是的，他就是最好的。他是英语文学宝库的核心。他是你能拥有的最佳阅读体验。你应该给自己一个机会，去看或读一些莎士比亚的作品，就像你会去旅行欣赏令人惊叹的风景、建筑，品尝世界上最好的美食，聆听世界上最棒的音乐一样。没有人会觉得坐八个小时的飞机去另一个地方做些了不起的事情是疯狂的。但是花三个小时读这本书却太可怕了吗？</p>
+<p id="p-43"><strong>Jared:</strong> 所以——你写了一篇关于如何拥有良好品味的文章<a href="https://www.commonreader.co.uk/p/how-to-have-good-taste" rel="noopener noreferrer nofollow" target="_blank">《如何拥有良好的品味》</a>。我认为这是你在 Substack 上最受欢迎的一篇文章。请告诉我一些关于品味是什么以及品味和偏好之间有什么不同。</p>
+<p id="p-44"><strong>Henry:</strong> 所以，品味是指你在一个特定领域内对什么是好或不好有很好的辨别能力。比如你可能在电影、书籍或食物上有品味。但人们越来越多地谈论工作中的品味的重要性，因为人工智能正在做的事情之一是让人类的品味和判断变得越来越重要，并且价值越来越高，因为它显然比人工智能更依赖于我们。</p>
+<p id="p-45">但是关于品味的问题在大众讨论中非常混乱。这种混乱在于人们没有看到品味和偏好之间的区别。有时候当人们说“我需要提高我的品味”时，他们认为自己需要有一套更强的偏好。但这其实不是真正的品味。这只是知道自己喜欢什么，并且在这方面做得更好一些。</p>
+<p id="p-46"><strong>Jared:</strong> 我认为当你第一次发展出对自己审美感受的所有权时，你会开始说，哦，那些东西是垃圾。而这些东西很棒。他们会用非常极端的语言来表达。但这也反映出他们可能并不真正理解自己在说什么。</p>
+<p id="p-47"><strong>Henry:</strong> 我这么认为。而且我认为你是否喜欢它，以及它是否优秀（就像我们之前讨论《继承之战》时提到的）是两个不同的问题，应该分别对待。通常这两个问题会有重叠，但很多时候并不会。品味就是知识。归根结底就是这样。</p>
+<p id="p-48">如果你是一名厨师并且有品味，你可以挑选食材。你可以判断它们是否足够新鲜、够硬。你可以根据食材的新鲜程度或成熟度来预测味道的辛辣或强烈程度。你知道如何将它们搭配在一起。你知道这样做的结果会是什么。因此，在选择和使用以及烹饪食材时的品味，就是你能够随时利用的巨大知识库。</p>
+<p id="p-49"><strong>Jared:</strong> 那么让我再问你一些你在 Substack 上的工作情况。这个出版物叫做《普通读者》。为什么你会选择这个名字？</p>
+<p id="p-50"><strong>Henry:</strong> 这句话出自塞缪尔·约翰逊。他当时正在撰写《格雷传记》。格雷是一位著名的英国诗人，著有《乡村教堂墓地的挽歌》，过去每个学生都熟悉这首诗——他们中的许多人可能还背诵过它——而现在却没有人读了。他在几页中批评了格雷，说他的押韵糟糕透顶，节奏懒散。他显然对一切都很不满。然后他又转过来说，《乡村教堂墓地的挽歌》其实是一首美妙的诗。我与普通读者共鸣，并表示我喜欢这首诗。这句话后来变得非常有名。整个“普通读者”的概念——是否存在这样的人？有些人是否认这一点的。但随着商业社会的发展，18世纪和19世纪出版的书籍数量激增，确实出现了所谓的“普通读者”。</p>
+<blockquote>
+<h2 id="sec-6">“我认为我们将经历一次小规模的人文复兴。”</h2>
+</blockquote>
+<p id="p-51">他们不参与批评或学术研究。也许他们的教育程度不高。也许他们根本没有接受过任何形式的文学正规培训。他们拿起书就阅读，传统就在那里。这个短语后来被弗吉尼亚·伍尔夫著名地引用了，她将她的两本评论文集命名为《普通读者》。而她是从约翰逊那里得到这个短语的。她写出了20世纪最好的文学批评。她就是真正的普通读者。她深深地沉浸在传统之中。所以这就是我得到这个短语的地方。</p>
+<p id="p-52"><strong>杰里德:</strong> 那么你是否觉得自己与那些仅仅因为热爱或渴望阅读文学而不受教育或受教育程度较低的人有一种亲近感？</p>
+<p id="p-53"><strong>亨利:</strong> 我不知道自己是否有这种亲近感，但博客基本上就是关于这些人的。我认为有很多这样的人存在。我认为将来会有更多这样的人。我认为我们将经历一场小规模的人文复兴，而这些人将是其中的重要组成部分。</p>
+<p id="p-54"><strong>Jared:</strong> 我确实怀疑我们将见证自学成才者时代的出现——那些对知识或艺术充满好奇的人。长期以来，我们一直认为如果你想探索这些话题，你需要去上学、上大学，或许还要获得硕士学位，甚至考虑攻读博士学位，然后你才有资格认真讨论这些东西。但我认为越来越多的人有自己掌握教育的冲动。</p>
+<p id="p-55">我对此写过不少内容。我认为人文学科可以从这种趋势中受益。我不支持一些人提出的观点，即学院已经扼杀了人文学科。我认为说这些话的人往往不了解学院里正在发生的事情。但我觉得人文学科可以在学院之外繁荣发展，而像机械工程这样的学科则无法做到这一点。</p>
+<p id="p-56"><strong>亨利:</strong> 没错。而且，即使学院运作良好，它也依赖于拥有普通读者。这种关系比一些STEM学科更为直接。从某种意义上说，那些与之毫无关系的人，从未修过相关学位的人，构成了你主要文本的重要阅读群体。即便教授们不希望直接与这些人互动，仅仅是因为他们的存在，我们才会有这么多的系、课程和毕业生。因此我认为这非常重要。</p>
+<p id="p-57">我也认为如果没有普通读者，就不会有文学。总得有人希望这些书存在。因为在书籍大量销售之前，曾经有过这样的人——乔叟可能没有卖出过任何一本书，也许只卖出了些手稿，但仍然有一些人希望他的诗被朗读出来，这些人并不总是大学里的学生。也许他们在宫廷里，或者以某种方式属于精英阶层，但这没关系。从某种意义上说，他们仍然是普通读者，这对诗歌来说非常重要。</p>
+<p id="p-58"><strong>贾德:</strong> 那么我们对所有这些非精英人士怎么办？那些所谓的精英非精英人士？</p>
+<p id="p-59"><strong>亨利:</strong> 嗯，实际上，这就是我称之为“霸权”的原因——因为他们统治着我们。</p>
+<p id="p-60"><strong>贾德:</strong> 请你再详细解释一下这里所说的“精英”是什么意思。</p>
+<p id="p-61"><strong>亨利:</strong> 运营这些机构的人。大型报纸上的书评人、编辑、教授们。再次强调，这只是其中的一部分。绝不是所有人。外面有那么多优秀的人。但已经到了一个临界点，在媒体中这种现象变得很普遍。这就是我说的，不要完全相信所有的评论家。自己动手，去 Substack、YouTube、Twitter 或其他地方找找，你会在那里找到很棒的东西。</p>
+<p id="p-62">我们有一个老式的模式，即跟随特定的人。过去你只需要读迈克尔·迪达在《华盛顿邮报》上的文章就可以了。他总是很好。你总能从他那里得到一些很好的信息。现在你真的需要四处看看，跟随不同的人，发现不同的东西。这取决于话题。这取决于你在做什么。所以请务必牢记这一点。但《Liberties》是一份新期刊，在过去五六年左右的时间里成立，正在做很棒的工作——一种，用糟糕的比喻来说，就是“挑战者品牌”之类的，一个真正强大的替代选择。我认为 Substack 上有很多好的工作。我认为所有这些不同的方式会催生出一种新的文化。</p>
+<p id="p-63"><strong>贾德:</strong> 我最喜欢和你聊天的地方之一是你谈论你讨厌的作家时的样子。</p>
+<p id="p-64"><strong>亨利:</strong> 你不会让我说出他们的名字吧？</p>
+<p id="p-65"><strong>Jared:</strong> 我们不会讨论任何当代作家。你认为有哪些经典作家是被高估的，只是因为传统而被包括在内的吗？因为你基本上是在捍卫经典作品，理由是这些作品都相当不错。但是，当你看到某些经典作家时，有没有觉得他们的作品并没有什么特别之处，甚至会想：我就是不明白人们为什么这么推崇他们？</p>
+<p id="p-66"><strong>Henry:</strong> 是的，在20世纪有一些这样的作家。很难想起具体的名字，因为最终你会决定永远不再去质疑他们。我认为经典作品是好的。我认为很难把某个人从经典中排除出去。而当有人试图这么做时，往往都失败了。</p>
+<p id="p-67">众所周知，有一代人并不喜欢弥尔顿——T.S. 艾略特那一代。几位非常著名的批评家都对弥尔顿提出了反对意见，认为他被高估了等等。然而，看看结果如何：是克里斯托弗·里克斯写了一本名为《弥尔顿的宏大风格》的好书，并为弥尔顿辩护。弥尔顿仍然在这里。除非你有意识形态偏见或精神失常，否则拿起弥尔顿的作品读一读，你会觉得这确实是最好的作品之一。</p>
+<p id="p-68"><strong>Jared:</strong> 是的。</p>
+<p id="p-69"><strong>Henry:</strong> 当然，没有人希望《失乐园》更长。这一点每个人都同意。但是弥尔顿最好的作品确实令人惊叹。</p>
+<p id="p-70"><strong>Jared:</strong> 你所说的弥尔顿最好的作品不仅仅是指《失乐园》，对吧？</p>
+<p id="p-71"><strong>Henry:</strong> 嗯，很多人会说弥尔顿的最好作品就是那些，其余的就是苦差事了。我认为他至少是个伟大的十四行诗诗人。在他的短诗中，很多你可以在约翰·凯里的版本中读到的作品都非常优秀。但我承认，一般批评认为《利西达斯》和其他一些作品过于夸张，并未达到他的最佳标准。我也认为他的散文非常出色——是我们拥有的最好的散文之一。</p>
+<p id="p-72"><strong>Jared:</strong> 嗯，让我来问问你关于美国文学的看法。我想我昨晚在书店闲逛时告诉过你，每个美国作家内心深处都是盎格鲁迷，我们怀疑我们的文学文化可能无法与之匹敌。有些人甚至不那么秘密地承认这一点。但即使是那些否认的人，我认为我们都认为英国版的我们的书看起来更好。如果有英国版的有声书，听起来也更好。而我们出版的东西和你们海外能买到的东西相比简直就是垃圾。</p>
+<p id="p-73"><strong>Henry:</strong> 但是这些都是表面的因素。</p>
+<p id="p-74"><strong>Jared:</strong> 是的，但我认为内心深处人们开始担心：我们是否像英国一样创作出了伟大的小说或诗歌？</p>
+<p id="p-75"><strong>Henry:</strong> 我认为这是一个非常有效的问题。我对美国文学的了解不多，但我不认为你们有像我们一样优秀的诗歌传统。真正卓越的名字大概只有十二个。我认为一些非裔美国诗人也在那个名单上。这里有一些争议，我觉得这很令人困惑。Gwendolyn Brooks 是你们最好的诗人之一。我甚至不明白为什么这会成为一个问题。</p>
+<p id="p-76"><strong>Jared:</strong> 你喜欢 Langston Hughes 吗？</p>
+<p id="p-77"><strong>Henry:</strong> 是的，他正好是另一个完美的例子。话说回来，你们只有200年的历史吧？而我们的诗歌可以追溯到撒克逊人时期。所以《牛津英国诗选》总结了千年的伟大文化传统。你们无法与之竞争。但我对真正伟大的诗人如此之少感到惊讶。</p>
+<p id="p-78">我怀疑其中一个原因是像 Whitman 和 Dickinson 这样的人是真正的原创者，他们沉浸在悠久的传统中——他们了解《圣经》，了解所有这些事情。而在追求美国诗歌的过程中，这种传统逐渐淡出，变成了复制 Whitman 和 Dickinson 的风格，而不是像他们那样真正地沉浸于悠久的传统之中。这可能是不公平的，但我认为其中有些道理。</p>
+<p id="p-79"><strong>Jared:</strong> 那么小说呢，或者美国小说家呢？</p>
+<p id="p-80"><strong>亨利:</strong> 我并没有以同样的方式阅读美国小说传统。我认为19世纪的作品非常强大。我最近开始读威拉·凯瑟的作品——显然她是你最好的作家之一。但当我进入20世纪时，我真的看不出那些作品有什么特别之处。当然有些作品确实很棒，但我认为很多赞誉被给予了并不那么好的作品。但是到了20世纪末，文学在各个地方的文化中变得越来越不重要了。而美国本身从一开始就不算是一个非常文学化的国家。托克维尔说，在他访问的每一个木屋、每一个小屋里都有一个莎士比亚。</p>
+<p id="p-81"><strong>杰里德:</strong> 竟然很难找到。</p>
+<p id="p-82"><strong>亨利:</strong> 我姑且相信他说的话，但确实你不会在很多地方看到这种影响。开国元勋们非常有文学素养，但是否存在一种普遍的文学文化呢？我认为当你来到这里并从零开始建立一个国家时，你没有《爱丁堡评论》和《季度评论》，也没有一排又一排的书架。所以也许这就是问题的一部分。但是这种想法认为20世纪中期——像索尔·贝娄这样的人——他们都是天才？我实在看不出这一点。但我非常英式。所以这可能是我的问题。</p>
+<p id="p-83"><strong>杰里德:</strong> 我知道你喜欢梅尔维尔。或者至少你喜欢《白鲸记》。</p>
+<p id="p-84"><strong>亨利:</strong> 是的。</p>
+<p id="p-85"><strong>杰里德:</strong> 但你可能不太喜欢他的诗歌。</p>
+<p id="p-86"><strong>亨利:</strong> 我试着读了一些美国内战时期的诗，我认为——是不是《舍曼在雪松溪》？有一首关于某个具体战役的诗，我觉得写得非常好。但总体而言，我认为这些诗基于《白鲸记》会很好，但实际上并不是。</p>
+<p id="p-87"><strong>贾里德:</strong> 《白鲸记》在他作品中显得独一无二。</p>
+<p id="p-88"><strong>亨利:</strong> 我正准备读他的其他小说，听说值得一读。</p>
+<p id="p-89"><strong>贾里德:</strong> 我不认为它们不好。我只是觉得《白鲸记》不仅在他的作品中独树一帜，在美国文学中也是如此。昨晚我们谈到，《白鲸记》是美国的伟大小说。我认为这个论点很容易成立。你觉得——最近有些复兴。我看到我们的朋友泰德是大卫·福斯特·华莱士的粉丝。</p>
+<p id="p-90"><strong>亨利:</strong> 哦，我没读过大卫·福斯特·华莱士的作品。很抱歉，我知道。</p>
+<p id="p-91"><strong>贾里德:</strong> 哇，好吧。那我没什么可谈的了。我能想象你会讨厌《无尽的玩笑》。</p>
+<p id="p-92"><strong>亨利:</strong> 我喜欢他的散文。我认为他是个伟大的散文家。我已经读过大部分这些文章了。我只是没有被吸引。我读了一些《梅森与迪克森》，还有当时其他类似的小说，但都不太喜欢。</p>
+<p id="p-93"><strong>贾里德:</strong> 是啊，你也没读过德·利洛的作品。</p>
+<p id="p-94"><strong>亨利:</strong> 没有。它们都不吸引我。</p>
+<p id="p-95"><strong>Jared:</strong> 我想问你最后一个问题是，我们对所有嘉宾都会提出这个问题。我请你们为听众推荐一本书。这本书应该是每个人都应该读的，但出于某种原因没有人去读它。我已经提前为你准备好了，希望你有好的推荐。</p>
+<p id="p-96"><strong>Henry:</strong> 嗯，我会选择《牛津英国诗歌选》。这本书里适合所有人。它是英语中大部分最佳作品的宝库。你会看到《失乐园》的一些片段，这可能会让你去读弥尔顿的作品；你会看到莎士比亚的一些片段，这可能会让你去看他的某部戏剧。但你也会看到数百位作者完整的作品，你可能会发现自己喜欢伊丽莎白时代的诗人，或者现代主义诗人，或者其他什么。而且这本书里有很多你在学校里学不到的东西。在学校里没有人会接触到罗伯特·赫里克的作品。他非常棒。我最近背诵了他的其中一首诗，因为我非常喜欢它。读这本书你也可能会有同样的经历。</p>
+<p id="p-97"><strong>Jared:</strong> 感谢亨利·奥利弗的加入。</p>
+<p id="p-98"><strong>Henry:</strong> 感谢你的邀请。</p>
+<h2 id="sec-7"># 视频讨论</h2>
+<p id="p-99">评论区折叠</p>
+<p id="p-100"><img alt="" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="../assets/img/13/img_04.jpg"/></p>
+<p id="p-101"><a href="https://www.honest-broker.com" rel="noopener noreferrer nofollow" target="_blank"></a>"诚实经纪人"播客</p>
+<p id="p-102">"诚实经纪人"播客收录了与当今时代顶尖思想家和作家的深入对话。该节目由主持人Jared Henderson和文化评论家Ted Gioia在“诚实经纪人”通讯中合作推出，该通讯涵盖了艺术、文化和媒体领域的内容。</p>
+<p id="p-103">"诚实经纪人"播客收录了与当今时代顶尖思想家和作家的深入对话。该节目由主持人Jared Henderson和文化评论家Ted Gioia在“诚实经纪人”通讯中合作推出，该通讯涵盖了艺术、文化和媒体领域的内容。</p>
+<p id="p-104">订阅收听<a href="https://open.substack.com/pub/tedgioia/p/how-to-be-a-serious-reader?utm_source=podcast-dropdown&amp;redirect=app-marketing" rel="noopener noreferrer nofollow" target="_blank">Substack应用</a></p>
+<p id="p-105">RSS订阅</p>
+<p id="p-106">出现在第<a href="https://substack.com/@jaredhenderson?utm_source=author-byline-face-podcast" rel="noopener noreferrer nofollow" target="_blank">集</a>中</p>
+<p id="p-107"><a href="https://substack.com/@jaredhenderson" rel="noopener noreferrer nofollow" target="_blank">Jared Henderson</a></p>
+<p id="p-108">最近几期节目</p>
+<p id="p-109"><a href="https://www.honest-broker.com/p/what-do-you-have-to-hide" rel="noopener noreferrer nofollow" target="_blank">你有什么可隐藏的？</a>7月21日 • <a href="https://substack.com/@jaredhenderson" rel="noopener noreferrer nofollow" target="_blank">Jared Henderson</a></p>
+<p id="p-110"><a href="https://www.honest-broker.com/p/the-great-books-are-for-everyone" rel="noopener noreferrer nofollow" target="_blank">伟大的书籍属于每一个人</a>6月19日 • <a href="https://substack.com/@jaredhenderson" rel="noopener noreferrer nofollow" target="_blank">Jared Henderson</a></p>
+<p id="p-111"><a href="https://www.honest-broker.com/p/the-new-counterculture" rel="noopener noreferrer nofollow" target="_blank">新的反文化</a>5月14日 • <a href="https://substack.com/@jaredhenderson" rel="noopener noreferrer nofollow" target="_blank">Jared Henderson</a></p>
+<p id="p-112"><a href="https://www.honest-broker.com/p/why-read-the-classic-books" rel="noopener noreferrer nofollow" target="_blank">为什么阅读经典书籍？</a>3月16日 • <a href="https://substack.com/@jaredhenderson" rel="noopener noreferrer nofollow" target="_blank">Jared Henderson</a></p>
+<p id="p-113"><a href="https://www.honest-broker.com/p/the-philosopher-of-games" rel="noopener noreferrer nofollow" target="_blank">游戏哲学家</a> 2月12日 • <a href="https://substack.com/@jaredhenderson" rel="noopener noreferrer nofollow" target="_blank">Jared Henderson</a></p>
+<p id="p-114"><a href="https://www.honest-broker.com/p/this-university-built-an-honors-college" rel="noopener noreferrer nofollow" target="_blank">这所大学建立了一所荣誉学院——然后将其摧毁</a>1月7日 • <a href="https://substack.com/@jaredhenderson" rel="noopener noreferrer nofollow" target="_blank">Jared Henderson</a></p>
+<p id="p-115"><a href="https://www.honest-broker.com/p/publishing-is-getting-smallerand" rel="noopener noreferrer nofollow" target="_blank">出版业正在变小——也许会变得更好</a>2025年12月5日 • <a href="https://substack.com/@jaredhenderson" rel="noopener noreferrer nofollow" target="_blank">Jared Henderson</a></p>
+<h2 id="sec-8"># 准备好继续了吗？</h2>
+<p id="p-116">订阅 © 2026 Ted Gioia · <a href="https://substack.com/privacy" rel="noopener noreferrer nofollow" target="_blank">隐私政策</a> ∙ <a href="https://substack.com/tos" rel="noopener noreferrer nofollow" target="_blank">服务条款</a> ∙ <a href="https://substack.com/ccpa#personal-data-collected" rel="noopener noreferrer nofollow" target="_blank">收集通知</a><a href="https://substack.com/signup?utm_source=substack&amp;utm_medium=web&amp;utm_content=footer" rel="noopener noreferrer nofollow" target="_blank">开始你的Substack</a><a href="https://substack.com/app/app-store-redirect?utm_campaign=app-marketing&amp;utm_content=web-footer-button" rel="noopener noreferrer nofollow" target="_blank">获取应用</a><a href="https://substack.com" rel="noopener noreferrer nofollow" target="_blank">Substack</a> 是 <a href="https://substack.com/get-started" rel="noopener noreferrer nofollow" target="_blank">写作</a>、<a href="https://substack.com/podcasts" rel="noopener noreferrer nofollow" target="_blank">播客</a> 和 <a href="https://substack.com/startups" rel="noopener noreferrer nofollow" target="_blank">媒体创始人</a> 的家园。</p>
+    </article>
+    <footer class="article-foot">
+      <div class="end-actions">
+        <button class="btn grad" data-open-share="auto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> 分享到微信 / 朋友圈</button>
+        <a class="btn ghost" href="https://www.honest-broker.com/p/how-to-be-a-serious-reader" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a>
+        <button class="btn ghost" data-fav-toggle><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> <span class="fav-lbl">收藏</span></button>
+      </div>
+      <div class="share-panel">
+        <div class="sp-left">
+          <h3>微信扫码 · 转到手机上读</h3>
+          <p>扫右侧二维码即可在手机上打开本文；想发朋友圈，复制文案配这张二维码，或直接用系统分享。</p>
+          <div class="end-actions" style="margin-top:14px">
+            <button class="btn grad" id="panelShare">分享给微信好友</button>
+            <button class="btn ghost" id="panelCopy">复制朋友圈文案</button>
+          </div>
+        </div>
+        <div class="sp-qr"><canvas id="panelQr" data-px="150"></canvas></div>
+      </div>
+      <nav class="pn"><a class="prev" href="12.html"><span class="lbl">← 上一篇</span><span class="ttl">大多数人永远“成不了”的数学原因</span></a><a class="next" href="14.html"><span class="lbl">下一篇 →</span><span class="ttl">你的时间感其实被扭曲了</span></a></nav>
+    </footer>
+  </main>
+  <aside class="toc desk" aria-label="目录">
+    <h4>本文目录</h4>
+    <a class="lvl2" href="#sec-1">诚挚的中间人</a><a class="lvl2" href="#sec-2">如何成为严肃读者</a><a class="lvl2" href="#sec-3"># 请通过订阅高级会员（每月6美元）来支持《诚挚的中间人》。</a><a class="lvl2" href="#sec-4">与亨利·奥利弗的对话</a><a class="lvl2" href="#sec-5">“精英阶层在某种程度上放弃了做精英。”</a><a class="lvl2" href="#sec-6">“我认为我们将经历一次小规模的人文复兴。”</a><a class="lvl2" href="#sec-7"># 视频讨论</a><a class="lvl2" href="#sec-8"># 准备好继续了吗？</a>
+  </aside>
+</div>
+<footer class="footer"><div class="wrap">
+  <div class="row" style="align-items:center">
+    <div class="f-brand"><span class="bc-logo">FX</span><div>阅见 · 藏书馆<span style="display:block;font-weight:400;font-size:12px;color:var(--text-3)">YUEJIAN · LONGFORM ARCHIVE · 范式序合 出品</span></div></div>
+    <nav class="f-links"><a href="../index.html">书馆首页</a><a href="../index.html#guide">阅读导读</a><a href="../stats.html">数据台账</a><a href="../index.html#about">关于 · 名片</a><a href="mailto:Jnbno1@163.com">联系作者</a></nav>
+  </div>
+  <p class="copy-strong"><b>版权声明：</b>本站收录文章版权均归原作者及原发平台所有；中文译文由本地大模型生成，仅供学习交流、不作商业用途，每篇均附原文链接与出处。如权利人认为内容侵犯权益，请邮件联系 Jnbno1@163.com，我们将在 48 小时内删除。</p>
+  <p style="margin-top:10px"><strong>廖洲萍</strong> · 创始人 · 企业管理顾问 · AI 数字化转型顾问 ｜ +86 152 9783 5569 ｜ Jnbno1@163.com ｜ 江西赣州盈海家博城 ｜ 赣州市范式序合科技有限公司</p>
+  <p>新增文章：运行 <code>scripts/add_article.py &lt;链接&gt;</code>（支持 X 长文与全球网页文章）自动抓取 → 本地翻译 → 建站。数据台账仅记录匿名统计（随机访客 ID + 设备类型），不收集 IP、姓名或手机号。</p>
+</div></footer>
+<div class="dock">
+  <button class="only-mob" id="dockToc" title="目录" aria-label="目录"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+  <button id="dockShelf" title="我的藏书馆" aria-label="我的藏书馆" data-open-shelf><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v15H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 19a2.5 2.5 0 0 1 2.5-2.5H20"/></svg></button>
+  <button id="dockPrefs" title="阅读设置" aria-label="阅读设置"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20L10 5l6 15M6.2 14.5h7.6M16 20l3-8 3 8M17 17.5h4"/></svg></button>
+  <button id="dockTop" class="top" title="返回顶部" aria-label="返回顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</div>
+<button id="resumeChip" class="btn resume-chip">⏵ 继续上次阅读</button>
+<div class="panel" id="prefsPanel">
+  <h5>阅读设置</h5>
+  <div class="seg" id="fontSeg"><button data-font="sans">黑体</button><button data-font="serif">宋体</button></div>
+  <label>字号<span style="display:flex;gap:6px;align-items:center"><button id="fsMinus" class="chip mini">A-</button><input type="range" id="fsRange" min="14" max="24" step="0.5" aria-label="字号"><button id="fsPlus" class="chip mini">A+</button></span></label>
+</div>
+<div class="modal-mask" id="tocSheet" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="目录">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>目录</h3><button class="sheet-close" data-close-toc aria-label="关闭">✕</button></div>
+    <nav class="toc-mob" id="tocMob"></nav>
+  </div>
+</div>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<div class="audio-bar" id="audioBar" hidden>
+  <div class="ab-progress" id="abProgress"><i id="abProgressFill"></i></div>
+  <div class="ab-in">
+    <button class="ab-btn" id="abPrev" title="上一节" aria-label="上一节"></button>
+    <button class="ab-btn" id="abBack" title="后退 15 秒" aria-label="后退 15 秒"></button>
+    <button class="ab-btn ab-play" id="abPlay" title="播放/暂停" aria-label="播放或暂停"></button>
+    <button class="ab-btn" id="abFwd" title="前进 15 秒" aria-label="前进 15 秒"></button>
+    <button class="ab-btn" id="abNext" title="下一节" aria-label="下一节"></button>
+    <div class="ab-info">
+      <div class="ab-title" id="abTitle">—</div>
+      <div class="ab-sub"><span id="abTime">00:00</span><span id="abDur">/ 00:00</span><span class="ab-voice">晓晓朗读</span></div>
+    </div>
+    <button class="ab-btn ab-speed" id="abSpeed" title="语速">1×</button>
+    <button class="ab-btn" id="abClose" title="关闭播放器" aria-label="关闭">✕</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="shelfMask" aria-hidden="true">
+  <div class="sheet shelf-sheet" role="dialog" aria-label="我的藏书馆">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>我的藏书馆</h3><button class="sheet-close" data-close-shelf aria-label="关闭">✕</button></div>
+    <div class="shelf-stats" id="shelfStats"></div>
+    <div class="shelf-tabs" id="shelfTabs"></div>
+    <div class="shelf-list" id="shelfList"></div>
+    <div class="shelf-foot">
+      <button class="btn grad" id="makeReportBtn">✨ 生成我的阅读报告卡</button>
+      <span class="shelf-hint">收藏、进度只保存在本机浏览器 · 不注册不上传</span>
+    </div>
+  </div>
+</div>
+<div class="modal-mask" id="reportMask" aria-hidden="true">
+  <div class="sheet report-sheet" role="dialog" aria-label="阅读报告卡">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>我的阅读报告</h3><button class="sheet-close" data-close-report aria-label="关闭">✕</button></div>
+    <div class="card-preview"><canvas id="reportCanvas"></canvas></div>
+    <div class="card-actions">
+      <button class="btn grad" id="reportSaveBtn">保存图片</button>
+      <button class="btn ghost" id="reportShareBtn">系统分享</button>
+    </div>
+    <p class="card-tip">保存后到微信「朋友圈」从相册发布 · 长按图片也可保存</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="quoteMask" aria-hidden="true">
+  <div class="sheet report-sheet" role="dialog" aria-label="金句卡">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>金句卡</h3><button class="sheet-close" data-close-quote aria-label="关闭">✕</button></div>
+    <div class="card-preview"><canvas id="quoteCanvas"></canvas></div>
+    <div class="card-actions">
+      <button class="btn grad" id="quoteSaveBtn">保存图片</button>
+      <button class="btn ghost" id="quoteNextBtn">换一句</button>
+      <button class="btn ghost" id="quoteShareBtn">系统分享</button>
+    </div>
+    <p class="card-tip">在正文里选中任意一句 → 弹出「金句卡」· 或点「换一句」用馆藏金句</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareMask" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="分享">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>分享到微信 / 朋友圈</h3><button class="sheet-close" data-close aria-label="关闭">✕</button></div>
+    <div class="sheet-qr">
+      <div class="box"><canvas id="shareQr" data-px="188"></canvas></div>
+      <p>微信扫一扫、或截图/长按识别 · 手机端直接阅读</p>
+    </div>
+    <div class="share-grid">
+      <button class="share-item" id="shCopyLink"><span class="ic" style="background:#8b5cf6">链</span><span>复制链接<small>粘贴给微信好友</small></span></button>
+      <button class="share-item" id="shCopyPyq"><span class="ic" style="background:#22c55e">圈</span><span>复制朋友圈文案<small>配二维码发圈</small></span></button>
+      <button class="share-item" id="shNative"><span class="ic" style="background:#0ea5e9">享</span><span>系统分享<small>手机原生分享面板</small></span></button>
+      <button class="share-item" id="shSaveQr"><span class="ic" style="background:#f59e0b">码</span><span>保存二维码<small>存相册发朋友圈</small></span></button>
+    </div>
+    <div class="wx-guide" id="wxGuide">在微信里打开本页：点击右上角 <b>···</b> → <b>分享给朋友</b> 或 <b>分享到朋友圈</b>，即可带标题卡片分享。</div>
+  </div>
+</div>
+<script src="../assets/data/site-data.js"></script>
+<script src="../assets/data/meta-13.js"></script>
+<script src="../assets/data/audio-data.js"></script>
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/qr.js"></script>
+<script src="../assets/js/share.js"></script>
+<script src="../assets/js/track.js"></script>
+<script src="../assets/js/clock.js"></script>
+<script src="../assets/js/shelf.js"></script>
+<script src="../assets/js/audio.js"></script>
+<script src="../assets/js/reader.js"></script>
+</body>
+</html>

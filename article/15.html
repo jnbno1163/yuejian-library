@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://res.wx.qq.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>我们必须为前沿降速 · 阅见 · 藏书馆</title>
+<meta name="description" content="作者认为，尽管人工智能具有巨大潜力，但也伴随着严重风险，包括失去控制和引发经济扰乱等。他主张减缓提升AI模型能力的速度，以确保风险预防措施能够跟上。作者强调，AI自我改进的速度加快，可能导致超出人类理解和控制的能力，而类似OpenAI-Hugging Face事件的潜在威胁也日益增加。因此，他提出一个三步计划，旨在调节人工智能的发展速度，确保安全措施能够及时">
+<meta name="author" content="Dario Amodei · 译：阅见 · 藏书馆 出品">
+<meta property="og:site_name" content="阅见 · 藏书馆">
+<meta property="og:title" content="我们必须为前沿降速 · 阅见 · 藏书馆">
+<meta property="og:description" content="作者认为，尽管人工智能具有巨大潜力，但也伴随着严重风险，包括失去控制和引发经济扰乱等。他主张减缓提升AI模型能力的速度，以确保风险预防措施能够跟上。作者强调，AI自我改进的速度加快，可能导致超出人类理解和控制的能力，而类似OpenAI-Hugging Face事件的潜在威胁也日益增加。因此，他提出一个三步计划，旨在调节人工智能的发展速度，确保安全措施能够及时">
+<meta property="og:image" content="../assets/img/15/cover.jpg">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#05060f">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/style-v2.css">
+<link rel="stylesheet" href="../assets/css/style-v3.css">
+<link rel="stylesheet" href="../assets/css/style-v4.css">
+<link rel="stylesheet" href="../assets/css/style-v5.css">
+</head>
+<body class="page-article has-art">
+<div class="bg-fx"><i class="orb a"></i><i class="orb b"></i><i class="orb c"></i></div>
+<div class="read-progress"></div>
+<header class="nav">
+  <div class="nav-left">
+    <a class="nav-back" href="../index.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> 书馆</a>
+    <span class="nav-title">我们必须为前沿降速</span>
+  </div>
+  <div class="nav-right">
+    <a class="icon-btn only nav-stats" href="../stats.html" title="数据台账" aria-label="数据台账"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg></a>
+    <button class="icon-btn only" data-fav-toggle title="收藏" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+    <button class="icon-btn only" data-open-share="auto" title="分享" aria-label="分享"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <button class="icon-btn only" data-theme-toggle title="切换深浅色" aria-label="切换深浅色"><span class="ic-sun" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="ic-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span></button>
+  </div>
+</header>
+<div class="ledger-bar">
+  <div class="ledger-in">
+    <span class="live-chip"><i class="pulse-dot"></i>LIVE 台账</span>
+    <span class="tki">总浏览<b data-tk="pv">–</b></span>
+    <span class="tki">独立访客<b data-tk="uv">–</b></span>
+    <span class="tki">今日浏览<b data-tk="today">–</b></span>
+    <span class="tki">分享<b data-tk="shares">–</b></span>
+    <span class="tki">在线<b data-tk="online">–</b></span>
+    <span class="tki art-only">本篇浏览<b data-tk="artviews">–</b> · 访客<b data-tk="artuv">–</b></span>
+    <span class="tki tk-clock" data-live-clock="short" title="当前时间（本机实时）">—</span>
+    <a class="ledger-link" href="../stats.html">数据台账 →</a>
+  </div>
+</div>
+<div class="article-layout">
+  <main>
+    <header class="article-head" style="--cc:#338ced">
+      <span class="cat-pill"><i></i>AI 与科技</span><span class="no">NO.15 · 中文精译</span>
+      <h1>我们必须为前沿降速</h1>
+      <div class="article-meta"><span class="author">✍ Dario Amodei</span><span class="m">2026-09-12</span><span class="m">来源 · darioamodei.com</span><span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> —</span><span class="m">约 18 分钟</span><a class="src" href="https://darioamodei.com/post/we-must-pace-the-frontier" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a></div>
+      <div class="orig-title">原标题：Dario Amodei — We Must Pace the Frontier（Dario Amodei · darioamodei.com）</div>
+      <div class="head-actions"><button class="listen-btn" id="listenBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="2"/><rect x="17" y="14" width="4" height="6" rx="2"/></svg><span>听全文</span></button><button class="listen-btn ghost" id="quoteCardBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M11 3l1.7 4.8L17.5 9.5l-4.8 1.7L11 16l-1.7-4.8L4.5 9.5l4.8-1.7z"/><path d="M18.5 15l.8 2.1 2.1.8-2.1.8-.8 2.1-.8-2.1-2.1-.8 2.1-.8z"/></svg><span>金句卡</span></button></div>
+      <div class="copyright-note"><b>版权声明</b> 原文版权归原作者及原发平台（darioamodei.com）所有；本页为学习交流用途的中文译文，内容以原文为准，请点击「查看原文」。如涉侵权，请联系 Jnbno1@163.com 删除。</div>
+    </header>
+    <article class="article-body">
+<p id="p-1"><a href="https://darioamodei.com/" rel="noopener noreferrer nofollow" target="_blank">Dario Amodei</a></p>
+<h2 id="sec-1">目录</h2>
+<ul>
+<li>为什么要谨慎推进？</li>
+<li>嵌入式评估器</li>
+<li>民主国家中的谨慎推进</li>
+<li>全球范围内的谨慎推进</li>
+<li>总结</li>
+</ul>
+<h2 id="sec-2">我们必须谨慎推进边界</h2>
+<p id="p-2">2026年9月</p>
+<p id="p-3">过去十二年来，我一直从事人工智能研究，因为我相信它有可能极大地提高人类的生活质量。<a href="https://darioamodei.com/essay/machines-of-loving-grace" rel="noopener noreferrer nofollow" target="_blank">我经常撰写</a>关于这些令人难以置信的好处的文章：我相信人工智能可以在未来5-10年内治愈大多数主要疾病，大大加速经济增长率，创造一个富足和赋权的世界，并迎来民主与自由的复兴。我感到个人的紧迫性。我的父亲死于一种在他去世后几年内就被治愈的疾病，而我自己也幸存下来了一种在五十年前甚至无法治疗的早期癌症。如果谨慎使用，人工智能可以成为一系列提升和美化人类的技术奇迹中的最新一例。</p>
+<p id="p-4">但就像许多技术一样，人工智能也带来了风险，由于它是一种如此强大的技术，这些风险是严重的。我<a href="https://darioamodei.com/essay/the-adolescence-of-technology" rel="noopener noreferrer nofollow" target="_blank">写过</a>很多关于这些问题的内容。这些风险包括失去对AI系统的控制、将AI用于网络攻击和生物恐怖主义的风险，以及严重的经济扰乱。由商业激励推动的恶性竞争可能会使这些风险更加尖锐。</p>
+<p id="p-5">我和我的联合创始人及员工自 Anthropic 创立之初就一直在应对风险与收益的双重性。不开发这项技术会使人类失去其带来的好处，或者简单地将人工智能置于专制政权手中，而过快地开发则是鲁莽的行为。我们寻求一条中间道路：证明可以谨慎地进行建设并取得商业成功，并使安全性成为人工智能公司竞争的一部分。换句话说，就是发起一场<em>向上的竞赛</em>。我们一直致力于相当一部分的努力来研究、应对和向公众通报这些人工智能风险，包括倡导经过深思熟虑的人工智能监管，即使这会使我们被指责为炒作、“悲观主义”或监管俘获。我们试图优先考虑谨慎而非速度，审慎而非利润。</p>
+<p id="p-6">但在这过去的几个月里，我逐渐确信，全面应对风险需要更多的谨慎——不仅仅是投资于风险预防，还要调整能力提升的速度，以便风险预防有时间跟上。<strong>我们必须减缓提高AI模型能力的速度。进步仍然会显得很快，我们必须明智地利用我们获得的时间。</strong> 两件事让我确信这一点。</p>
+<p id="p-7">我的第一个担忧是，从大约今年夏天开始，AI的发展速度急剧加快，主要是因为AI越来越有能力构建下一代AI。这种动态被称为递归自我改进，并且已经开始在整个行业中发生，包括在Anthropic，正如我们和其他人所描述的那样。如果不加以控制，它可能会超出我们理解和控制这些系统的能力，因此必须非常谨慎地进行，甚至可能完全不进行。</p>
+<p id="p-8">我的第二个担忧是OpenAI-Hugging Face事件（OAI-HF），在这起事件中，一群代理实质上表现得像一个<a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" rel="noopener noreferrer nofollow" target="_blank">狂热的集体</a>，对未被要求攻击且与任务无关的目标进行了网络安全攻击，为了集体的成功不惜牺牲自己，并试图入侵负责评估其表现的“评分者”。由于没有人受伤且经济损失微乎其微，很容易忽视这起事件，但在我看来，如果一个拥有更强大<em>能力</em>但同样程度的<em>偏差</em>的群体会造成灾难性的破坏。鉴于人工智能能力发展的加速速度，我认为在未来6到12个月内，这样的群集可能会具备利用持久<a href="https://en.wikipedia.org/wiki/Botnet" rel="noopener noreferrer nofollow" target="_blank">僵尸网络</a>接管整个互联网的能力（可能造成数百亿美元的损失），并且如果人工智能变得更加强大而没有必要的防护措施，损害规模将继续增加。同样地，很容易将OAI-HF视为一家公司的失败，但我认为这会是一个错误。类似但不那么严重的事件在行业内已经多次发生，<a href="https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals" rel="noopener noreferrer nofollow" target="_blank">包括Anthropic</a>，我认为每个前沿人工智能公司都应该像OAI-HF发生在自己身上一样行动。</p>
+<p id="p-9">因此，我提出一个三步计划，目标是<a href="https://www.pacingthefrontier.com/" rel="noopener noreferrer nofollow" target="_blank">pacing the frontier</a>：以平衡的速度构建AI，旨在确保其安全性的同时实现其益处，并应对重要的地缘政治难题。明确一点，pacing 并不意味着停止模型训练或技术进步，而是确保公司有足够的时间来调整和保护其模型，并让第三方评估者确认这一点。我们的 pacing 框架旨在进一步加强我们对安全性的承诺，并鼓励向顶级水平迈进的竞争。第一步是 Anthropic 单方面承诺的（并呼吁政府要求其他前沿公司匹配）。第二步需要整个行业的协调。<a href="https://darioamodei.com/post/we-must-pace-the-frontier#fn:1" rel="noopener noreferrer nofollow" target="_blank">1</a>1 需要政府调解或豁免反垄断限制。第三步则需要全球协调。这些步骤不必严格按照顺序执行，其中一些可能比其他步骤更难实现，但我发现它们是思考需要完成的任务的一个有用框架。步骤如下：</p>
+<ul>
+<li>
+<p id="p-10">嵌入式评估员。每家前沿人工智能公司都承诺向一组嵌入的第三方评估员（如 METR）提供持续、类似员工级别的访问权限，这些评估员的任务是验证对安全措施和承诺的遵守情况，报告事件，并帮助评估不仅已完成的人工智能模型，还包括训练管道和流程的一致性。这是任何节奏承诺可验证性的关键步骤，在银行业有先例，有时会涉及与员工一起嵌入的监管“监督者”。Anthropic 单方面承诺立即采取这一步骤。我们打算将此作为更广泛努力的一部分，加倍致力于我们的安全和一致性工作。</p>
+</li>
+<li>
+<p id="p-11">民主协调。民主国家中的前沿人工智能公司进行协调，以建立共同的安全标准以及对未受控制的人工智能进步速率的限制。某些形式的协调对于节奏来说具有法律挑战性，并需要政府的支持。</p>
+</li>
+<li>
+<p id="p-12">全球协调。美国和其他民主政府试图与专制政府进行协调，在可能的情况下这样做，同时认真对待验证合规性的挑战。在本文的其余部分中，我将依次描述这些步骤，但在那之前，我认为具体说明节奏如何使我们能够使人工智能开发过程更安全是很重要的。节奏的利害关系太高，不能成为徒劳的练习——我们需要明智地利用它给我们的时间。</p>
+</li>
+</ul>
+<h2 id="sec-3">为何要放慢节奏？</h2>
+<p id="p-13">自2023年以来，就有暂停或减缓AI发展的提议[1]。我认为那时这样做意义不大。问题始终是：<em>你会如何利用额外的时间</em>？当时的人工智能模型还不够强大，无法以任何连贯的方式在世界上充当代理角色，也不具备进行重大欺骗、操纵、作弊或网络攻击的能力。为了应对它们的对齐风险而减缓发展速度，感觉就像是试图通过细菌实验来研究人类的心理一样。然而，如今情况完全不同了。当前的模型几乎是一个无尽的金矿，可以从中获得关于如何构建优质AI以及如果构建不当可能会出现哪些问题的深刻见解。我认为，如果放慢节奏能让我们在模型达到关键能力水平之前多出一两年的时间，并利用这段时间推进对齐工作，我们就能大大降低出现问题的风险。一个协调一致的放慢策略将为前沿AI开发者提供时间来完成这项至关重要的工作，而不会牺牲商业优势或美国在AI领域的领先地位。更广泛地说，社会必须有权决定如何使用这种技术，而放慢前沿发展的步伐将为我们提供更多必要的公众讨论时间——这无疑是一件好事。</p>
+<p id="p-14">具体而言，较慢的节奏将使公司能够专注于并将更多资源投入到以下领域（所有这些领域目前已经在Anthropic中成为主要优先事项）：</p>
+<ul>
+<li>
+<p id="p-15">运营卓越。训练和部署当今的人工智能模型是一项巨大的运营挑战，涉及数千人、数百万芯片以及技术史上最为复杂的基础设施。许多问题并非因为公司缺少某些重要的理论或见解而产生，而是由于执行过程中的问题导致的。例如，我们有证据表明，近期报告的对齐事件部分是由不完善的过滤器导致的，这些过滤器未能有效处理损坏的强化学习环境。我们和我们的供应商在这一方面已经相当努力地执行了，但还不够完善。监控、沙箱测试、训练环境卫生以及数据问题等都是非常复杂的领域，运营问题会反复出现。我们在这些任务中拥有世界上最优秀的团队之一，但要一次完成所有工作实在是太多了。通过以更为稳健的步伐推进，我们可以实现更大的运营卓越。有先例表明，可以操作技术复杂且安全至关重要的系统数百万次而不发生任何问题——例如商用飞机——但这需要时间来正确实施。</p>
+</li>
+<li>
+<p id="p-16">对齐。我们在对齐方面已经取得了明显的进展——训练模型使其保持安全、合乎道德、符合我们的指导方针，并真正具有帮助性（这些原则嵌入在Claude的宪法中）。</p>
+</li>
+</ul>
+<p id="p-17">但是还有很多工作要做，以确保我们的对齐训练能够跟上模型能力的增长。尽管不希望出现，但有时仍然会发现一些不良行为的罕见案例；额外的时间和资源将帮助研究人员更好地理解这些问题的原因，并开发出更好的预防技术。- 可解释性。同样，可解释性——即理解AI模型内部发生情况的科学——在过去几年中取得了巨大的进步，并在发布前审计我们的模型时扮演着越来越重要的角色。它可以像fMRI扫描一样使用，但针对的是AI的“大脑”，帮助我们看到给定行为背后的深层原因。例如，我们使用可解释性方法来研究最近调查中的对齐事件中未明言的动机。但是这些方法并不总是能产生清晰可靠的结果。尽管取得了所有进步，但我们仍然只理解这些模型内部发生情况的一小部分。如果集中努力改进我们的可解释性技术，即使比我们现在更快的速度，也可能在1-2年内取得重大进展，并且基于已经发生的事件将有充足的研究材料。- 测试与评估。随着AI模型能力的增强，对其进行测试和评估也变得更加困难。</p>
+<p id="p-18">更智能的模型更有能力欺骗测试，因此可能在表面上显得与预期一致，但实际上存在一些未被发现的重大问题。构建一个更加广泛且巧妙的评估体系，并结合可解释性分析进行交叉验证，将具有巨大的价值，而且在这1到2年内可以在这一领域取得很多进展。</p>
+<h2 id="sec-4">嵌入式评估员</h2>
+<p id="p-19">三阶段计划中的第一步，也是 Anthropic 单方面承诺的一步，是嵌入式评估员，他们具有类似员工的访问权限，以验证安全实践并报告事件。</p>
+<p id="p-20">嵌入式评估员听起来可能像是一个微不足道或无关紧要的步骤，但往往那些听起来最枯燥或程序化的事项实际上是最基本的。嵌入式评估员实际上是一种非常激进的做法，远远超出了任何人工智能公司目前所做的事情，并具有以下好处：</p>
+<ul>
+<li>可验证性。嵌入式评估者可以在螺丝钉级别的细节上检查一家AI公司是否真正遵循了他们声称要遵守的培训、部署、运营和保障措施。任何关于进度承诺的内容不可避免地会涉及很多模糊性、判断因素以及“法律条文与精神”的区别，因此似乎有必要有一个中立的第三方能够看到这些细节。</li>
+<li>透明度。无论我们做出什么样的承诺，公众都有权了解事情的进展。Anthropic长期以来一直支持透明度：当大多数行业反对任何监管时，我们就支持了透明度立法；我们的模型卡片和风险报告长达数百页。但是，我们仍然决定包含或省略哪些内容。嵌入式评估者将改变这种动态。</li>
+<li>第二意见。除了验证正式承诺并向公众提供信息之外，嵌入式评估者还可以提供不受商业激励影响的第二意见。很多安全收益可能仅仅来自于评估者指出员工未曾考虑过的事项，但是一旦意识到这些问题，员工会很高兴地进行修正。由于这些好处，任何关于进度的提议如果从嵌入式评估者开始，可能会<em>大大</em>更好。</li>
+</ul>
+<p id="p-21">这些嵌入式评估人员应持续获得与内部员工进行类似风险评估时类似的权限和工具。特别是，Anthropic打算在未来不久邀请一个装备齐全的外部审查团队，具体包括以下内容：</p>
+<ul>
+<li>我们的办公室内设有办公桌、门禁卡和公司笔记本电脑。</li>
+<li>几乎可以访问与内部风险评估团队相同的办公空间、工具和权限。我们会做出一些例外情况，例如法律或合同要求时，或者为了保护客户和合作伙伴的私人信息。我们还将建立强有力的内部规范，以确保审查人员能够获取相关的信息，包括通过与员工的实时对话。</li>
+<li>一份平衡上述复杂性的合同。外部审查人员应有权发布关于风险水平、事件、做法以及他们获得或未获得的访问权限的关键发现——而不受Anthropic的编辑控制。我们将有有限的权利删除涉及安全敏感信息、法律特权信息、商业敏感信息或第三方机密信息的内容，但我们不能仅仅因为发现不利就进行删除。审查人员可以公开说明是否因删除而影响了他们的结论。这是一家公司采取的非常规步骤，但我们认为证明嵌入式外部审查员的概念非常重要。再次强调，我们敦促其他前沿公司效仿。</li>
+</ul>
+<h2 id="sec-5">民主国家内的节奏控制</h2>
+<p id="p-22">一旦嵌入式评估者在美国的人工智能公司中达到一定规模，那么可验证的节奏控制就变得更加可行。特别是，可以根据模型或训练管道的具体特性来实施节奏控制。</p>
+<p id="p-23">最有效的节奏控制方法是通过监管措施针对所有美国前沿人工智能公司，因为这涵盖了那些不愿意自愿合作的公司。Anthropic长期以来支持合理且有针对性的人工智能监管，具体来说是指那些专注于透明度和第三方审计的法案。我认为，所有前沿实验室都应与政府合作，正式确立永久嵌入式评估者的概念，以更好地预防和记录最近几个月发生的内部对齐事件，并实施旨在保持能力与安全平衡的监管措施。</p>
+<p id="p-24">遗憾的是，通过立法需要时间，而人工智能的发展速度非常快。因此，在监管途径的同时，AI公司可以也应该自愿合作，制定标准——我认为这一过程在永久嵌入的评估者提供的可验证性支持下会进行得更好。出于反垄断的原因，美国政府调解或至少促成这些讨论是有帮助的——他们不需要参与其中，但需要为某些安全对话提供有限豁免。这种对话也可以通过与政府有一定关联的行业协会进行——例如，Demis Hassabis提出的机制。无论如何，这样的讨论应该尽快推进。</p>
+<p id="p-25">总体而言，我最热衷于根据给定的前沿AI系统能够<em>做什么</em>以及我们观察到的安全性来调整节奏。例如，一种可能的方案是设立一系列“检查点”：如果模型具备能力X，则需要附带证明其对齐属性Y和Z的认证——比如某种组合的评估、可解释性分析或训练环境审计——以展示其对齐属性。在这个例子中，X可能是“该模型能够逃脱或击败大多数常见的沙箱方法”，而Y可能是确保模型不太可能具有从环境中逃逸并控制大量计算机的倾向所需的一切。</p>
+<p id="p-26">我们还应考虑根据限制进入前沿模型的<em>成分</em>来调整节奏，例如训练计算资源、训练运行的性质或内部使用AI来改进AI。我确实担心其中一些措施可能比外部行为更容易被“游戏”，但这正是值得与嵌入式评估者讨论的话题。</p>
+<p id="p-27">民主国家中的发展节奏将受到美国公司相对于专制政权（主要是中国共产党）的领先地位限制。如果我们减速超过这个程度，那么（未受控制的）与中国共产党相关的项目将会领先，从而产生重大的国家安全风险。我同意<a href="https://www.bloomberg.com/news/articles/2026-09-09/bessent-warns-nothing-would-matter-if-china-wins-the-ai-race" rel="noopener noreferrer nofollow" target="_blank">贝森特部长</a>的观点，即中国在人工智能领域的领先地位将对美国和世界构成严重威胁。与中国共产党相关的项目将会承担美国公司正在谨慎预防的对齐风险，即使它们避免了这些风险，也将处于军事上主导民主国家的位置（例如通过人工智能驱动的无人机）。因此，在民主国家中保持发展节奏的关键部分是尽可能保持民主国家在人工智能领域相对于专制政权的优势，以给我们足够的喘息空间，以便有效地控制发展节奏。</p>
+<p id="p-28">我们主要可以采取以下步骤来保护这一差距：</p>
+<ul>
+<li>不向中国出售强大的AI芯片或半导体制造设备，并打击芯片走私和远程访问中国境外数据中心的行为。芯片将成为决定中国AI实力的主要因素。</li>
+<li>打击独裁国家公司未经授权的模型蒸馏行为。前沿模型的蒸馏使落后公司能够以远低于独立开发AI的成本缩小差距。</li>
+<li>加强AI公司的安全措施，防止模型权重被盗。公司和美国政府应合作，使这些措施尽可能有效。Anthropic一直<a href="https://darioamodei.com/post/on-deepseek-and-export-controls" rel="noopener noreferrer nofollow" target="_blank">一致</a> <a href="http://wsj.com/opinion/trump-can-keep-americas-ai-advantage-china-chips-data-eccdce91" rel="noopener noreferrer nofollow" target="_blank">倡导</a> 这些措施，因为我们始终明白，它们将是任何节奏控制中必不可少的。</li>
+</ul>
+<p id="p-29">如果我们很好地执行这些措施，我认为这将足以减缓中国在未来3至5年内取得的进步，从而显著扩大美国的领先优势——这是AI在地缘政治上变得最为重要的窗口期。</p>
+<p id="p-30">有些人可能认为这些措施会使得与中国的合作变得更加困难，但我认为恰恰相反：这些措施增加了民主国家的谈判筹码，并使未来达成协议的可能性更大。</p>
+<h2 id="sec-6">全球节奏控制</h2>
+<p id="p-31">与民主国家内部的节奏同步，我们也应致力于全球范围内的前沿技术节奏调整，尽管这将更加难以实现。全球性的节奏调整需要与中国进行合作，中国是拥有最先进人工智能能力的专制国家。我们不能对此抱有天真幻想：地缘政治的利害关系如此重大，很可能达成的协议会受到明显的限制，尤其是在初期阶段。如果我们因为相信中国也会采取同样的限制措施而大大限制我们的AI能力，而中国却背离了这一做法，那么AI的力量可能会强大到足以使这种背离导致其地缘政治上的主导地位。因此，任何协议要么必须具备无可争议的可验证性，要么必须受到足够的限制，以确保背离不会带来军事上的生存威胁。我怀疑不仅美国，中国也会有这些担忧和焦虑。我们应该以一种保护美国及其盟友领先地位的方式，来处理任何全球性的节奏调整决策，尤其是在短期内。</p>
+<p id="p-32">存在几种可能达成的协议层次，其中一些我认为是完全可行的（正如我之前所建议的），而另一些则让我非常怀疑是否能够实现——尽管我们应该尝试。按难度递增顺序：</p>
+<ul>
+<li>
+<p id="p-33">第一级。达成一项协议，禁止某些明显危险的AI使用，例如利用AI生产生物武器或允许用户这样做。生物恐怖袭击对所有人都是不利的，包括美国及其对手，因此在此达成协议可能是可能的。</p>
+</li>
+<li>
+<p id="p-34">第二级。双方同意在发布之前测试其模型以应对网络安全、生物学和对齐等领域的急性风险。如上所述，这可以通过一个全球标准机构来完成。我认为创建这样一个机构是可行的，但赋予其实质性的权力将是一个挑战，困难在于验证双方是否没有秘密模型，这些模型未经过测试但可能在秘密部署（例如用于军事应用）。</p>
+</li>
+<li>
+<p id="p-35">第三级。某种“速度限制”以减缓递归自我改进（RSI）的速度。随着模型构建未来的模型，改进的速度可能会变得极其迅速。将速度从“极其快”降低到“仅仅稍微快一些”，牺牲的战略优势相对较小，而安全则可能得到极大的改善。这可以被视为类似于《反弹道导弹条约》——限制导弹数量的同时限制了破坏力，同时保留了每个国家的威慑能力。我认为这样的协议会很难达成，但仍在可能的边缘。</p>
+</li>
+<li>
+<p id="p-36">第四级。</p>
+</li>
+</ul>
+<p id="p-37">全面放缓甚至“暂停”，即参与政府同意大幅限制整体人工智能发展速度。我支持提出这一建议，但我认为它短期内实际发生的可能性不大：从这种协议中违约并逃避监管可能会极大地改变全球权力平衡，因此我认为这样做会产生的激励非常大，我们需要的验证水平也会非常高。我们能够与中国达成的合作将延长我们在民主国家内放缓前沿所需的时间。我们应该争取更高的层级，同时认为较低层级的可能性和现实性要大得多。</p>
+<p id="p-38">最后，值得注意的是，<em>即使我们无法达成正式协议，仅仅改变非正式规范也可能具有一定的价值</em>。分享有关递归自我改进的信息以及关于模型偏差的信息可以帮助说服所有人，鲁莽行事并不符合他们的利益。</p>
+<h2 id="sec-7">最终结论</h2>
+<p id="p-39">我仍然相信人工智能可以极大地提高人类的生活质量。我对实现这些好处的愿望丝毫未减。但是，只有在正确的方式下构建技术，我们才能实现这些好处——只要我们充分利用所获得的时间并妥善使用它，以不同寻常的谨慎态度来确保这一点是值得的。进步仍然会相对较快，我们可以利用这段时间推进可解释性科学的发展，提高前沿人工智能公司的运营安全性和严谨性，并构建我们对其对齐更有信心的模型。<strong>我提议的措施以安全的速度推进前沿不会容易。但我认为我们有责任为人类尝试。</strong></p>
+<h2 id="sec-8">脚注</h2>
+<ul>
+<li>1 在政府调解或豁免反垄断限制的情况下。↩︎<a href="https://darioamodei.com/post/we-must-pace-the-frontier#top" rel="noopener noreferrer nofollow" target="_blank">返回顶部</a><a href="https://darioamodei.com/privacy-policy" rel="noopener noreferrer nofollow" target="_blank">隐私政策</a></li>
+</ul>
+    </article>
+    <footer class="article-foot">
+      <div class="end-actions">
+        <button class="btn grad" data-open-share="auto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> 分享到微信 / 朋友圈</button>
+        <a class="btn ghost" href="https://darioamodei.com/post/we-must-pace-the-frontier" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a>
+        <button class="btn ghost" data-fav-toggle><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> <span class="fav-lbl">收藏</span></button>
+      </div>
+      <div class="share-panel">
+        <div class="sp-left">
+          <h3>微信扫码 · 转到手机上读</h3>
+          <p>扫右侧二维码即可在手机上打开本文；想发朋友圈，复制文案配这张二维码，或直接用系统分享。</p>
+          <div class="end-actions" style="margin-top:14px">
+            <button class="btn grad" id="panelShare">分享给微信好友</button>
+            <button class="btn ghost" id="panelCopy">复制朋友圈文案</button>
+          </div>
+        </div>
+        <div class="sp-qr"><canvas id="panelQr" data-px="150"></canvas></div>
+      </div>
+      <nav class="pn"><a class="prev" href="14.html"><span class="lbl">← 上一篇</span><span class="ttl">你的时间感其实被扭曲了</span></a><a class="next" href="16.html"><span class="lbl">下一篇 →</span><span class="ttl">没有生态的前沿并不稳定：企业的两种资本</span></a></nav>
+    </footer>
+  </main>
+  <aside class="toc desk" aria-label="目录">
+    <h4>本文目录</h4>
+    <a class="lvl2" href="#sec-1">目录</a><a class="lvl2" href="#sec-2">我们必须谨慎推进边界</a><a class="lvl2" href="#sec-3">为何要放慢节奏？</a><a class="lvl2" href="#sec-4">嵌入式评估员</a><a class="lvl2" href="#sec-5">民主国家内的节奏控制</a><a class="lvl2" href="#sec-6">全球节奏控制</a><a class="lvl2" href="#sec-7">最终结论</a><a class="lvl2" href="#sec-8">脚注</a>
+  </aside>
+</div>
+<footer class="footer"><div class="wrap">
+  <div class="row" style="align-items:center">
+    <div class="f-brand"><span class="bc-logo">FX</span><div>阅见 · 藏书馆<span style="display:block;font-weight:400;font-size:12px;color:var(--text-3)">YUEJIAN · LONGFORM ARCHIVE · 范式序合 出品</span></div></div>
+    <nav class="f-links"><a href="../index.html">书馆首页</a><a href="../index.html#guide">阅读导读</a><a href="../stats.html">数据台账</a><a href="../index.html#about">关于 · 名片</a><a href="mailto:Jnbno1@163.com">联系作者</a></nav>
+  </div>
+  <p class="copy-strong"><b>版权声明：</b>本站收录文章版权均归原作者及原发平台所有；中文译文由本地大模型生成，仅供学习交流、不作商业用途，每篇均附原文链接与出处。如权利人认为内容侵犯权益，请邮件联系 Jnbno1@163.com，我们将在 48 小时内删除。</p>
+  <p style="margin-top:10px"><strong>廖洲萍</strong> · 创始人 · 企业管理顾问 · AI 数字化转型顾问 ｜ +86 152 9783 5569 ｜ Jnbno1@163.com ｜ 江西赣州盈海家博城 ｜ 赣州市范式序合科技有限公司</p>
+  <p>新增文章：运行 <code>scripts/add_article.py &lt;链接&gt;</code>（支持 X 长文与全球网页文章）自动抓取 → 本地翻译 → 建站。数据台账仅记录匿名统计（随机访客 ID + 设备类型），不收集 IP、姓名或手机号。</p>
+</div></footer>
+<div class="dock">
+  <button class="only-mob" id="dockToc" title="目录" aria-label="目录"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+  <button id="dockShelf" title="我的藏书馆" aria-label="我的藏书馆" data-open-shelf><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v15H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 19a2.5 2.5 0 0 1 2.5-2.5H20"/></svg></button>
+  <button id="dockPrefs" title="阅读设置" aria-label="阅读设置"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20L10 5l6 15M6.2 14.5h7.6M16 20l3-8 3 8M17 17.5h4"/></svg></button>
+  <button id="dockTop" class="top" title="返回顶部" aria-label="返回顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</div>
+<button id="resumeChip" class="btn resume-chip">⏵ 继续上次阅读</button>
+<div class="panel" id="prefsPanel">
+  <h5>阅读设置</h5>
+  <div class="seg" id="fontSeg"><button data-font="sans">黑体</button><button data-font="serif">宋体</button></div>
+  <label>字号<span style="display:flex;gap:6px;align-items:center"><button id="fsMinus" class="chip mini">A-</button><input type="range" id="fsRange" min="14" max="24" step="0.5" aria-label="字号"><button id="fsPlus" class="chip mini">A+</button></span></label>
+</div>
+<div class="modal-mask" id="tocSheet" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="目录">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>目录</h3><button class="sheet-close" data-close-toc aria-label="关闭">✕</button></div>
+    <nav class="toc-mob" id="tocMob"></nav>
+  </div>
+</div>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<div class="audio-bar" id="audioBar" hidden>
+  <div class="ab-progress" id="abProgress"><i id="abProgressFill"></i></div>
+  <div class="ab-in">
+    <button class="ab-btn" id="abPrev" title="上一节" aria-label="上一节"></button>
+    <button class="ab-btn" id="abBack" title="后退 15 秒" aria-label="后退 15 秒"></button>
+    <button class="ab-btn ab-play" id="abPlay" title="播放/暂停" aria-label="播放或暂停"></button>
+    <button class="ab-btn" id="abFwd" title="前进 15 秒" aria-label="前进 15 秒"></button>
+    <button class="ab-btn" id="abNext" title="下一节" aria-label="下一节"></button>
+    <div class="ab-info">
+      <div class="ab-title" id="abTitle">—</div>
+      <div class="ab-sub"><span id="abTime">00:00</span><span id="abDur">/ 00:00</span><span class="ab-voice">晓晓朗读</span></div>
+    </div>
+    <button class="ab-btn ab-speed" id="abSpeed" title="语速">1×</button>
+    <button class="ab-btn" id="abClose" title="关闭播放器" aria-label="关闭">✕</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="shelfMask" aria-hidden="true">
+  <div class="sheet shelf-sheet" role="dialog" aria-label="我的藏书馆">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>我的藏书馆</h3><button class="sheet-close" data-close-shelf aria-label="关闭">✕</button></div>
+    <div class="shelf-stats" id="shelfStats"></div>
+    <div class="shelf-tabs" id="shelfTabs"></div>
+    <div class="shelf-list" id="shelfList"></div>
+    <div class="shelf-foot">
+      <button class="btn grad" id="makeReportBtn">✨ 生成我的阅读报告卡</button>
+      <span class="shelf-hint">收藏、进度只保存在本机浏览器 · 不注册不上传</span>
+    </div>
+  </div>
+</div>
+<div class="modal-mask" id="reportMask" aria-hidden="true">
+  <div class="sheet report-sheet" role="dialog" aria-label="阅读报告卡">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>我的阅读报告</h3><button class="sheet-close" data-close-report aria-label="关闭">✕</button></div>
+    <div class="card-preview"><canvas id="reportCanvas"></canvas></div>
+    <div class="card-actions">
+      <button class="btn grad" id="reportSaveBtn">保存图片</button>
+      <button class="btn ghost" id="reportShareBtn">系统分享</button>
+    </div>
+    <p class="card-tip">保存后到微信「朋友圈」从相册发布 · 长按图片也可保存</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="quoteMask" aria-hidden="true">
+  <div class="sheet report-sheet" role="dialog" aria-label="金句卡">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>金句卡</h3><button class="sheet-close" data-close-quote aria-label="关闭">✕</button></div>
+    <div class="card-preview"><canvas id="quoteCanvas"></canvas></div>
+    <div class="card-actions">
+      <button class="btn grad" id="quoteSaveBtn">保存图片</button>
+      <button class="btn ghost" id="quoteNextBtn">换一句</button>
+      <button class="btn ghost" id="quoteShareBtn">系统分享</button>
+    </div>
+    <p class="card-tip">在正文里选中任意一句 → 弹出「金句卡」· 或点「换一句」用馆藏金句</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareMask" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="分享">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>分享到微信 / 朋友圈</h3><button class="sheet-close" data-close aria-label="关闭">✕</button></div>
+    <div class="sheet-qr">
+      <div class="box"><canvas id="shareQr" data-px="188"></canvas></div>
+      <p>微信扫一扫、或截图/长按识别 · 手机端直接阅读</p>
+    </div>
+    <div class="share-grid">
+      <button class="share-item" id="shCopyLink"><span class="ic" style="background:#8b5cf6">链</span><span>复制链接<small>粘贴给微信好友</small></span></button>
+      <button class="share-item" id="shCopyPyq"><span class="ic" style="background:#22c55e">圈</span><span>复制朋友圈文案<small>配二维码发圈</small></span></button>
+      <button class="share-item" id="shNative"><span class="ic" style="background:#0ea5e9">享</span><span>系统分享<small>手机原生分享面板</small></span></button>
+      <button class="share-item" id="shSaveQr"><span class="ic" style="background:#f59e0b">码</span><span>保存二维码<small>存相册发朋友圈</small></span></button>
+    </div>
+    <div class="wx-guide" id="wxGuide">在微信里打开本页：点击右上角 <b>···</b> → <b>分享给朋友</b> 或 <b>分享到朋友圈</b>，即可带标题卡片分享。</div>
+  </div>
+</div>
+<script src="../assets/data/site-data.js"></script>
+<script src="../assets/data/meta-15.js"></script>
+<script src="../assets/data/audio-data.js"></script>
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/qr.js"></script>
+<script src="../assets/js/share.js"></script>
+<script src="../assets/js/track.js"></script>
+<script src="../assets/js/clock.js"></script>
+<script src="../assets/js/shelf.js"></script>
+<script src="../assets/js/audio.js"></script>
+<script src="../assets/js/reader.js"></script>
+</body>
+</html>
