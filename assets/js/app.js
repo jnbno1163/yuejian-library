@@ -203,7 +203,7 @@
     }
     var sc = window.__SITE_CONFIG__ || {};
     var shareOpts = {
-      title: (sc.site_name || '阅见 · 藏书馆') + '｜2026 年度精选长文 · 中文精译',
+      title: (sc.site_name || '阅见 · 藏书馆') + '｜全球年度精选长文 · 中文精译',
       desc: '从 X、Substack、独立研究机构精选的全球长文，本地 AI 中文精译，微信扫码即读',
       url: location.href.split('#')[0]
     };
