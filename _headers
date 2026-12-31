@@ -1,0 +1,7 @@
+# 供 Cloudflare Pages / Netlify 使用（GitHub Pages 忽略此文件，CSP 已由页面 meta 兜底）
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cross-Origin-Resource-Policy: same-origin

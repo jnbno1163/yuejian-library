@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://res.wx.qq.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>如何把大工程交给 Claude Code · 阅见 · 全球长文馆</title>
+<meta name="description" content="今年程序员收藏率最高的实战指南之一。大项目怎么拆、上下文怎么给、AI 写代码才不翻车——从真实工程角度把方法讲透。">
+<meta name="author" content="Addy Osmani · 译：阅见 · 全球长文馆 出品">
+<meta property="og:site_name" content="阅见 · 全球长文馆">
+<meta property="og:title" content="如何把大工程交给 Claude Code · 阅见 · 全球长文馆">
+<meta property="og:description" content="今年程序员收藏率最高的实战指南之一。大项目怎么拆、上下文怎么给、AI 写代码才不翻车——从真实工程角度把方法讲透。">
+<meta property="og:image" content="../assets/img/09/cover.jpg">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#05060f">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/style-v2.css">
+<link rel="stylesheet" href="../assets/css/style-v3.css">
+</head>
+<body class="page-article has-art">
+<div class="bg-fx"><i class="orb a"></i><i class="orb b"></i><i class="orb c"></i></div>
+<div class="read-progress"></div>
+<header class="nav">
+  <div class="nav-left">
+    <a class="nav-back" href="../index.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> 书馆</a>
+    <span class="nav-title">如何把大工程交给 Claude Code</span>
+  </div>
+  <div class="nav-right">
+    <a class="icon-btn only nav-stats" href="../stats.html" title="数据台账" aria-label="数据台账"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg></a>
+    <button class="icon-btn only" data-fav-toggle title="收藏" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>
+    <button class="icon-btn only" data-open-share="auto" title="分享" aria-label="分享"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+    <button class="icon-btn only" data-theme-toggle title="切换深浅色" aria-label="切换深浅色"><span class="ic-sun" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="ic-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span></button>
+  </div>
+</header>
+<div class="ledger-bar">
+  <div class="ledger-in">
+    <span class="live-chip"><i class="pulse-dot"></i>LIVE 台账</span>
+    <span class="tki">总浏览<b data-tk="pv">–</b></span>
+    <span class="tki">独立访客<b data-tk="uv">–</b></span>
+    <span class="tki">今日浏览<b data-tk="today">–</b></span>
+    <span class="tki">分享<b data-tk="shares">–</b></span>
+    <span class="tki">在线<b data-tk="online">–</b></span>
+    <span class="tki art-only">本篇浏览<b data-tk="artviews">–</b> · 访客<b data-tk="artuv">–</b></span>
+    <a class="ledger-link" href="../stats.html">数据台账 →</a>
+  </div>
+</div>
+<div class="article-layout">
+  <main>
+    <header class="article-head" style="--cc:#00a888">
+      <span class="cat-pill"><i></i>工程与实践</span><span class="no">NO.09 · 中文精译</span>
+      <h1>如何把大工程交给 Claude Code</h1>
+      <div class="article-meta"><span class="author"><img src="../assets/img/09/avatar.jpg" alt="">Addy Osmani</span><span class="m">@addyosmani</span><span class="m">2026-12-26</span><span class="m">来源 · X</span><span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> 157.1 万</span><span class="m">约 19 分钟</span><a class="src" href="https://x.com/addyosmani/status/2136723307953262903" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a></div>
+      <div class="orig-title">原标题：How to hand Claude Code bigger work（Addy Osmani · X）</div>
+      <div class="copyright-note"><b>版权声明</b> 原文版权归原作者及原发平台（X）所有；本页为学习交流用途的中文译文，内容以原文为准，请点击「查看原文」。如涉侵权，请联系 Jnbno1@163.com 删除。</div>
+    </header>
+    <article class="article-body">
+<p>我之前写过关于<a href="https://x.com/addyosmani/status/2132737146096353512" rel="noopener noreferrer nofollow" target="_blank">如何使用 Claude Code</a>的文章，涉及验证、项目以及尽可能在云端工作的力量。我也写过关于代理式<a href="https://x.com/addyosmani/status/2133821323004760171" rel="noopener noreferrer nofollow" target="_blank">测试</a>的文章。</p>
+<p>让我们更进一步，增加更多技巧！你应该让 Claude 能够<a href="https://x.com/addyosmani/status/2111604705340326393" rel="noopener noreferrer nofollow" target="_blank">验证</a>自己的工作。当你赋予它启动应用程序、运行测试和验证自己断言的能力时，你将它从一个仅仅修复下一个错误的工具转变为一个更强大的问题解决者。</p>
+<p>这里有 12 条更多技巧，第一条专注于让 Claude 能够自我验证，其余则集中在移交更大任务的同时保持控制。它们是为桌面应用和云端编写的，终端命令在不同之处会注明。每个技巧都包括一个方便复制粘贴的代码片段。我建议你今天至少尝试其中一个，我推荐第一个！</p>
+<h2 id="sec-1">1. 教授 Claude 如何运行和测试你的应用程序。这有助于验证。</h2>
+<p>测试通过并不意味着你的应用程序实际上已经启动。给 Claude 提供一种方法来测试这一点，但首先它需要学会如何启动你的应用程序。如果项目更复杂（例如，需要令牌或数据库才能启动，或者有非标准的启动命令），这可能需要几次迭代。此外，新的会话可能需要重新学习。让它进行一次性的学习会话，并将其记录为一项技能。</p>
+<p>在一个小型演示服务器上，Claude 写下一个描述启动命令、令牌和基本测试的小技能大约花了半分钟。在迭代过程中，它甚至发现请求未知端口会导致整个服务器失败。而且，从来没有人关心过询问这一点。</p>
+<p>需要注意的是：记得在将技能提交到仓库之前阅读 Claude 的技能。你和你的团队将会使用它，而你的 Claude 也会运行它，包括云端的那些。一旦你记录了启动过程，你可以使用 <a href="https://code.claude.com/docs/en/skills#run-and-verify-your-app" rel="noopener noreferrer nofollow" target="_blank">/verify</a> 来确保你的更改不仅在测试中有效，而且在实际运行的应用程序中也有效。在桌面应用程序中，Claude 还可以在浏览器面板中打开你的应用并点击浏览，你可以观看它进行操作。</p>
+<p>文档：<a href="https://code.claude.com/docs/en/skills#run-and-verify-your-app" rel="noopener noreferrer nofollow" target="_blank">运行和验证你的应用</a>，<a href="https://code.claude.com/docs/en/desktop#preview-your-app" rel="noopener noreferrer nofollow" target="_blank">预览你的应用</a>。</p>
+<p>验证是一个独立的大话题，我建议团队在这方面投入大量时间。这包括端到端测试、功能图、属性测试、TLA+、精益和多代理对抗性审查。所有这些都提供了在问题失控之前尽早发现错误并修复它们的机会。给您的代理一个验证其工作的方法。这可以显著提高输出质量。</p>
+<h2 id="sec-2">2. 给 Claude 整个雄心勃勃的问题版本</h2>
+<p>如果你告诉 Claude“修复这个崩溃”，你只会得到一个已修复的崩溃。实际上，你想要的是一个没有崩溃的应用程序。</p>
+<p>你可以要求这一点。需要注意的是，你需要确保 Claude 看到的东西和你看到的一样。因此，你应该专注于让其访问你的崩溃报告，确定哪个版本来自哪个提交，并列出重现问题的步骤。</p>
+<p>在一个包含 12 个崩溃报告的演示项目中，它成功地将其中 11 个追溯到了两个根本原因，重现并修复了这两个问题，并为这两种情况编写了测试。它还表示无法理解最后一个崩溃报告，并列出了每周需要访问的内容以完成这项工作。</p>
+<p>查看 crash-reports/ 目录中的崩溃报告，找出大多数崩溃背后的原因。重现每个崩溃，修复它，并向我展示它不再发生。然后告诉我你缺少哪些权限，以便在没有我的情况下每周都能完成这项工作。</p>
+<p>不知道从哪里开始？看看你上次要求它做的事情，然后提高一个层次。例如，从“修复这个测试”到“修复我们所有不稳定的测试并保持它们稳定”，再从“修复这个错误”到“查看反馈队列，修复并验证每个错误”。</p>
+<p>需要注意的是：选择一个单一的领域，并详细阅读前几个修复的内容。注意提示的最后一句话的回答，因为这基本上是你接下来应该连接的事项列表。（在桌面应用程序中，点击提示框旁边的 + 并查找 Connectors。）</p>
+<h2 id="sec-3">3. 描述结果并将步骤留给 Claude</h2>
+<p>让人觉得诱惑的是为 Claude 指定完整的流程：做这个，将那个保存到文件中，启动另一个代理等，然后给我结果。通常，Claude 会遵循你指定的流程，即使有更高效的路径也是如此。对于较大的任务，请描述期望的结果、任何限制条件以及如何知道你已经实现目标，并让其余部分保持开放。</p>
+<p>在我们的示例项目中，下面的 CSV 导出大约花费了 3.2 秒。Claude 分析了它，发现了三个瓶颈，并优化了它以大约 40 毫秒完成，同时验证输出是否相同。（请注意，提示中没有提到这些瓶颈是什么。）</p>
+<p>src/export.js 中的 CSV 导出速度太慢了。请在 100 毫秒内导出 20,000 条记录，输出与今天相同，并且所有测试仍然通过。你如何实现这一点由你自己决定。请展示改进前后的运行时间。</p>
+<p>额外说明：这里的数字做了很多繁重的工作（因为 Claude 可以测量它并迭代直到达到目标），所以你可以选择一个你认为已经乐观的数字。对于长时间运行，请使用一个 <a href="https://code.claude.com/docs/en/goal" rel="noopener noreferrer nofollow" target="_blank">/goal</a><a href="https://code.claude.com/docs/en/goal" rel="noopener noreferrer nofollow" target="_blank">,</a> 这样另一个模型可以告诉你是否达到了目标。如果你没有数字可以工作，考虑一些其他比较（如失败的测试或截图或之前的版本）。明确描述任何约束条件（如“不要修改这些文件”）。只有在实际重要的情况下（如发布时）才写下步骤。</p>
+<p>文档：<a href="https://code.claude.com/docs/en/best-practices#give-claude-a-check-to-run" rel="noopener noreferrer nofollow" target="_blank">给 Claude 一个检查以运行</a>。更多类似的提示可以在 <a href="https://claude.dev/blog/getting-the-most-out-of-opus-5-6/" rel="noopener noreferrer nofollow" target="_blank">充分利用 Opus 5.6</a> 中找到。</p>
+<h2 id="sec-4">4. 让 Claude 在你开始一个大项目之前进行面试</h2>
+<p>在一个大型任务中，有很多决定是你忘记提到的，你只能在 Claude 已经替你做出这些决定后才发现。到那时基本上就是在猜测了。对于小事情无所谓，但对于运行几个小时的任务来说，你肯定不希望在最后发现最初的猜测是错误的。因此，最好事先让你确认一下。</p>
+<p>我希望让客户能够从这个项目中下载他们的潮汐历史记录为 CSV 格式。在你计划或编写任何内容之前，请先查看代码，然后采访我以了解哪些部分仍然不清楚。一次只问一个问题，从那些需要我的回答来改变设计的问题开始，并给出你的最佳猜测。当剩下的部分不再重要时停止提问，并总结我们决定的内容。</p>
+<p>在上一个提示中的项目中，Claude 查看了代码，它的第一个问题是这个项目是否只需要生成文件，还是也需要处理客户是谁以及下载如何进行。它已经有了一个最佳猜测，所以回答起来很快。</p>
+<p>值得一提的是：在你还在办公桌前的时候就完成这些步骤，并将总结内容提供给云端会话。如果代码对你来说是新的，请先请求一个“盲点通行证”，正如 Thariq Shihipar 所说的那样：Claude 告诉你那些你不知道自己不知道的信息。</p>
+<p>有些问题只有在工作开始后才会出现。你可以将其添加到提示中：</p>
+<p>在进行过程中保持一个 implementation-notes.md 文件。如果你必须偏离我们达成的协议，选择更安全的选项，记录下你做了什么以及为什么这样做，并继续前进。当你回来时，首先阅读这个文件。</p>
+<h2 id="sec-5">5. 使用第二个 Claude 挑战结论</h2>
+<p>当你让 Claude 验证其分析时，实际上是在要求它验证其假设。相反，将结论发送给一个新的、独立的子代理，并要求它尝试推翻这些结论。这是在来自提示 1 的示例服务器上发生的情况：第二个子代理启动了应用程序并发送了几条错误请求。结果是一份包含大多数运行命令的结论列表，以及一些由第一个子代理纠正的断言。结论中包括两种使服务器崩溃的方法。</p>
+<p>让一个子代理列出 server.js 中的所有问题。然后让另一个新的、独立的子代理通过运行代码尝试证明每个发现是错误的。只向我展示那些经得起考验的结论，并附上你运行的内容。</p>
+<p>额外提示：使用两个子代理比使用一个更昂贵，因此仅在处理关键代码时使用这种方法。它也可以用于写作：让第二个子代理查找不支持的声明。在桌面应用程序中，“后台任务”面板显示每个子代理正在做什么。</p>
+<p>如果一个错误与竞态条件相关，例如两个工作者争夺同一个任务，则进一步调查并请 Claude 使用 TLA+ 模拟该问题，找到导致该问题的事件序列，并在尝试修复之前在实际代码中重现它。有关更多信息，请参阅我的帖子 <a href="https://addyo.substack.com/p/testing-for-coding-agents" rel="noopener noreferrer nofollow" target="_blank">为编码代理进行测试</a>。</p>
+<p>文档：<a href="https://code.claude.com/docs/en/best-practices" rel="noopener noreferrer nofollow" target="_blank">最佳实践</a>。</p>
+<h2 id="sec-6">6. 使用 Stop 回调触发测试</h2>
+<p>添加一个 Stop 回调，在 Claude 即将完成时运行测试。如果其中任何一个失败，它会返回去修复问题。这可以防止发现“已完成”消息和损坏的构建。</p>
+<p>请注意，您需要确保您的 Stop 回调不会与提示冲突，并且始终从有效的测试开始。</p>
+<p>例如，在一个简单的示例项目中，Claude 被要求仅修改一个文件。然而，修复需要修改第二个文件。结果是 Claude 遵循提示和 Stop 回调之间反复阻塞的循环，这导致了 Claude Code 的干预。</p>
+<p>注意事项：将其添加到 .claude/settings.json 并提交，这样桌面应用程序和使用该仓库的云会话都可以运行它。（项目中的线程不会，因此在那里你依赖于你的 CI。）连续八个方块后，Claude 代码将覆盖下一个方块并结束回合，因此图片显示为 9。请注意，每次 Claude 使用工具时计数器都会重置。如果你的测试套件很慢，仅在其中一部分添加 Stop 回调。请记住，测试仅涵盖你已考虑的内容，因此请与第一条建议一起牢记这一点。</p>
+<p>文档：<a href="https://code.claude.com/docs/en/hooks#stop" rel="noopener noreferrer nofollow" target="_blank">Stop 回调</a>。</p>
+<h2 id="sec-7">7. 如果你需要纠正 Claude 两次，请将其设为规则</h2>
+<p>现在在聊天中进行更正是可以的，但谁知道下周的新会话会发生什么？你是否需要重新输入更正？因此，当你需要纠正同一个问题两次时：将其设为规则。</p>
+<p>在一个简单的示例项目中，有一个旧日期助手。Claude 如此回应：在一行中给出了新日期助手的名称和路径，并找到了仍在使用旧日期助手的文件（它将该文件命名为可能的来源）。</p>
+<p>你再次使用了旧日期助手。在 CLAUDE.md 中添加一条简短规则，以防止下次再发生这种情况，说明新助手的位置，并在我保存之前给我展示那行代码。</p>
+<p>在某些情况下，规则并不是帮助你的方法，因为 Claude 简单地没有你有的东西。你也可以请求这一点：</p>
+<p>为了第一次就做到正确，你需要看到什么？</p>
+<p>也许是一个日志、一个工单或是一个设计文档，而这些文档是 Claude 无法访问的。如果你一次整合了资源，后续在这个项目中的任务都可以从中受益。</p>
+<p>需要注意的是：尽量保持 CLAUDE.md 文件在大约 200 行以内（更长的 CLAUDE.md 文件会失去效果）。对于完整的流程，请要求一个技能。两者都在你的仓库中，因此你的云会话也可以获取它们。你应该定期清理 CLAUDE.md 文件，至少在切换到新模型时进行一次。使用 <a href="https://code.claude.com/docs/en/memory#audit-your-instruction-files" rel="noopener noreferrer nofollow" target="_blank">/doctor prompt-audit</a> CLAUDE.md 命令查看哪些行会被删除或重写，并了解原因。直到你批准之前，都不会有任何改变。</p>
+<p>了解更多关于 <a href="https://code.claude.com/docs/en/memory#when-to-add-to-claude-md" rel="noopener noreferrer nofollow" target="_blank">添加内容到 CLAUDE.md</a> 的信息。</p>
+<h2 id="sec-8">8. 用通俗易懂的语言告诉自动模式它可以做什么和不能做什么</h2>
+<p>如果你正在使用自动模式（该模式自行决定操作，并且你在提示框下方的模式选择器中选择了它），你应该用通俗易懂的语言（就像向新团队成员解释一样）告知它可以做什么和不能做什么。例如，它不知道你不能替换项目中的一个文件夹。</p>
+<p>你可以使用 soft_deny 来指示自动模式哪些事情不应该做，并允许它处理一些常见的卡顿操作。软规则在特定操作请求时可被覆盖。硬规则（hard_deny）则不可被覆盖。</p>
+<p>注意事项：在您的列表中始终包含"$defaults"，以免覆盖默认行为。在您个人的~/.claude/settings.json文件中进行配置（而不是项目中的settings.json文件，后者会被忽略）。桌面应用和终端都会从那里获取设置。云会话不能这样做，因为它运行在另一台机器上，因此您需要在仓库根目录的CLAUDE.md文件中写入规则，就像普通句子一样。自动模式也会考虑这一点。</p>
+<p>最后，如果您有一个永远不想被编辑的文件夹，您可能不希望仅依赖soft_deny。自动模式通常会在您的项目内批准文件编辑而不检查这些规则。同时添加一个权限拒绝规则，例如Edit(data/tide-archive/**)，并将其提交到您仓库的.claude/settings.json文件中，这样使用该仓库的云会话也能获取到它。保留soft_deny规则，因为它涵盖了shell命令，如rm。</p>
+<p>在终端中，您也可以在/permissions下的自动模式标签页中进行配置，或使用<a href="https://code.claude.com/docs/en/auto-mode-config" rel="noopener noreferrer nofollow" target="_blank">/auto-mode-setup</a>来获取初始草稿。</p>
+<p>了解更多关于<a href="https://code.claude.com/docs/en/auto-mode-config" rel="noopener noreferrer nofollow" target="_blank">配置自动模式</a>的信息。</p>
+<h2 id="sec-9">9. 将长时间任务移到云端并关闭您的笔记本电脑</h2>
+<p>如果你正在执行一个长时间运行的任务，没有必要让它在你的笔记本电脑上运行。相反，<a href="https://claude.dev/blog/claude-code-in-the-cloud/" rel="noopener noreferrer nofollow" target="_blank">将其在云端启动</a>（在桌面应用中开始会话时选择云环境），这样当你关闭笔记本电脑时，任务将在后台继续运行，并且你可以在 claude.ai 或手机上查看进度。如果你正在本地执行某个任务中途，打开会话标题旁边的 ⋯ 菜单并选择“在云端继续”。</p>
+<p>你可以同时运行多个会话，因为每个会话都在自己的代码库副本上操作。如果你想与一个 Claude 对话而不是管理八个不同的会话，请使用一个 <a href="https://code.claude.com/docs/en/claude-projects" rel="noopener noreferrer nofollow" target="_blank">Project</a> 来指定结果，并让其启动、管理和报告会话（Projects 仍处于测试阶段）。我们团队中许多人现在以这种方式完成了超过 90% 的工作。</p>
+<p>需要注意的是：你只需要一次连接到 GitHub。只需推送代码，以便云端可以拉取当前分支。当你从桌面应用迁移到云端时，Claude 将收到对话的摘要。对话会指示是否将文件传输。</p>
+<p>如果你有一些必须在你的机器上运行的任务，但你不需要在现场监督它，你可以使用 Remote Control 在手机上进行监控。在会话中输入 /rc，这在桌面应用程序和终端中都有效。确保你的笔记本电脑正在运行且会话处于活动状态，因为它是运行在你的笔记本电脑上的。同时确保你已使用 Claude 账户（而不是 API 密钥）登录，并且如果你是团队或企业版用户，请确保拥有者已经启用了 Remote Control。</p>
+<p>在终端中，使用 claude --cloud "修复 auth.spec.ts 中的不稳定测试" 来启动它，并使用 /desktop 将会话移动到桌面应用程序。使用 claude --teleport 将云会话迁移到你的终端。在此之前，请确保你已提交或暂存本地更改，你在相同的仓库中，并且 Claude 已推送其分支。</p>
+<p>文档：<a href="https://code.claude.com/docs/en/claude-code-on-the-web" rel="noopener noreferrer nofollow" target="_blank">云会话</a>，<a href="https://code.claude.com/docs/en/desktop" rel="noopener noreferrer nofollow" target="_blank">桌面</a>，<a href="https://code.claude.com/docs/en/remote-control" rel="noopener noreferrer nofollow" target="_blank">远程控制</a>。</p>
+<p>最近我发现使用语音与 Claude 交流比打字更有趣。<a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" rel="noopener noreferrer nofollow" target="_blank">Claude Duet</a> 和 Claude Code 中的语音支持功能非常出色。我喜欢能够去散步，列出一些想法，并在返回之前准备好 PR 和视频预览。Duet 对于主动工作非常有用，它只是让我知道事情何时完成。绝对值得一试。</p>
+<h2 id="sec-10">10. 自动化重复性任务</h2>
+<p>一些杂务永远做不完。测试会出问题，文档会过时，总是有更多死代码需要移除。你是否已经向 Claude 请求过相同的杂务两次？那么就把它设置为每周一次的云任务，这样在你的笔记本电脑关闭时它也会运行。</p>
+<p>在桌面应用中，你可以在侧边栏的“计划”下找到这个选项。点击“新建任务”，然后选择“云”，选择你的仓库，并将其设置为周一上午9点运行。至于提示：</p>
+<p>浏览我们最近的 CI 运行，挑选一个最不可靠且尚未有打开的拉取请求的测试。修复它的根本原因。然后打开一个草稿拉取请求，显示它之前失败的情况，以及现在连续通过20次的结果。如果你找不到这样的测试，或者无法重现它，请跳过拉取请求并告诉我你检查了哪些内容。</p>
+<p>一个很好的初始杂务是一个无聊但易于审查的杂务，永远不会真正结束。首先在某个仓库中自动化一项任务。如果它生成了一个糟糕的拉取请求，你可以手动修复它，但也应该向 Claude 请求更新其指令，否则你下周还得再做一次。</p>
+<p>注意事项：您不必将它们全部合并！在几周的时间里，Boris Cherny 的日常任务在多个应用中创建了 388 个 PR，其中 180 个被合并。而且这些 PR 真实有人进行审核。您需要一个 Claude 订阅 + 一个 GitHub 仓库，并且这将计入您的使用量。Claude 在 GitHub 上所做的任何操作都将显示为您的名字。所有连接器默认包含在内，因此请删除任务中不需要的连接器。请注意，这仍然是研究预览版。如果您是终端用户，则命令为 /schedule。</p>
+<p>文档：<a href="https://code.claude.com/docs/en/routines" rel="noopener noreferrer nofollow" target="_blank">计划任务</a>。</p>
+<h2 id="sec-11">11. 让 Claude 准备好拉取请求以进行合并</h2>
+<p>所以您已经完成了更改。通常缓慢的部分是最后一步，这包括创建一个 PR、等待测试、纠正一个拼写错误、再次等待测试、回复审核意见等。使用 /ship 可以帮助您完成这些步骤，然后您可以处理合并。</p>
+<p>注意：首先运行 git status，因为 /ship 可以提交所有未提交的更改，包括您忘记的临时文件。另外，/ship 仅检查文件名中的机密信息，不检查文件内容。（在桌面应用中，git status 命令在终端面板中执行，而 /ship 在聊天面板中执行。）</p>
+<p>注意事项：在桌面端，它会先显示一张卡片，直到你点击允许后才会进行提交或推送。请记住，会话需要保持打开状态，你的机器需要处于唤醒状态，并且分支需要检出。使用 /ship low 进行更轻量级的审查，或者使用 /ship stop 停止。务必首先禁用自动合并以避免在检查通过后您的 PR 自动合并。虽然当 Claude Code 单独工作时会阻止 Claude 的合并命令，但这并不能保证。如果你认为这很重要，请保护该分支。</p>
+<p>而在云端呢？目前还没有 /ship 功能。你直接从会话中创建拉取请求。之后你需要打开自动修复功能，从“…”菜单中的更改卡片标题旁边开启，并且即使你的笔记本电脑处于关闭状态，Claude 也会对失败的检查和审查评论做出反应。你的仓库需要安装 Claude GitHub 应用程序。</p>
+<p>对于 GitHub，它需要 Claude Code 2.1.333 或更高版本（Windows 上为 2.1.339）+ GitHub CLI，并且已登录。/ship 不会在公共仓库中进行提交，因此你需要在分支上自己进行提交。（并且使用终端来进行 /ship 操作，因为桌面应用程序不会推送到公共仓库。）对于 GitLab、Bitbucket 和 Azure DevOps，需要 2.1.348 或更高版本，并且如果你使用 API 密钥或云提供商，你只会获得审查和有限的监控功能。</p>
+<p>文档：<a href="https://code.claude.com/docs/en/ship-command" rel="noopener noreferrer nofollow" target="_blank">/ship</a>，<a href="https://code.claude.com/docs/en/claude-code-on-the-web#auto-fix-pull-requests" rel="noopener noreferrer nofollow" target="_blank">自动修复</a>。</p>
+<h2 id="sec-12">12. 在完成之前确定要审查的内容</h2>
+<p>长期运行的过程可能会产生比你有时间审查更多的变更。因此，在审查代码之前，识别 Claude 的输出、遗漏和决策。</p>
+<p>这是一个提示：</p>
+<p>在我阅读代码之前：如果这些变更错误的话，哪些变更最难撤销？对于每个变更，请展示你用来检查它的内容。然后列出你没有检查的内容，以及我应该知道的任何决定。</p>
+<p>对于来自第 3 点的导出，Claude 表示它在一组数据上比较了旧版本和新版本。它还注意到原始代码中的一些奇怪之处，即如果两个站点具有相同的名称，则会将同一分钟的数据合并为一行。这被保留下来，因为提示要求相同的输出。这些都是在合并之前需要注意的事项，但请注意，这仍然是 Claude 自己的记录，因此最好重复其检查之一。</p>
+<p>接下来，点击更改卡中的行数（例如 +12 -1）以在对话旁边打开差异视图。将鼠标悬停在某一行上并点击 + 以留下评论。一旦发送了您的评论，Claude 将回应它们。与其阅读 Claude 编写的每一行代码，不如专注于难以回滚或代价高昂的变更（例如身份验证、计费、删除数据、迁移）。对于其他变更，请使用第 1 点、第 5 点和第 6 点中的检查方法。</p>
+<p>顺便说一下，如果你想在实施过程中询问工作情况，可以使用 Cmd+;（Windows 上为 Ctrl+;）打开一个侧边聊天，或者输入 /btw。它可以读取到目前为止的会话内容，并且它的回答不会出现在主对话中。</p>
+<p>需要注意的是，在云会话中，差异可能会忽略尚未推送的更改。请让 Claude 进行提交和推送这些更改。在终端中，/diff 会在侧边栏打开更改内容。你需要使用一个 git 仓库，并且在全屏模式（/tui fullscreen）下，终端宽度至少为 110 列。</p>
+<p>文档：<a href="https://code.claude.com/docs/en/desktop#review-changes-with-diff-view" rel="noopener noreferrer nofollow" target="_blank">在桌面应用中审查更改</a>，<a href="https://code.claude.com/docs/en/interactive-mode#review-changes-with-/diff" rel="noopener noreferrer nofollow" target="_blank">/diff</a>。</p>
+<h2 id="sec-13">结论</h2>
+<p>当你完成一个大型任务时，思考一下你仍然需要在哪里介入才能让 Claude 完成工作。也许你需要粘贴日志，或者做出一个你可以直接写下来的决定。纠正这一区域，并朝着更大的目标前进。</p>
+<p>保持一份未成功事项的清单，并在新模型到来时重新审视它。不要仅仅因为你认为 Claude 会失败就默认削减任务。要求所有内容，并一起找到极限。</p>
+<p>希望你会发现这篇写得有用！</p>
+    </article>
+    <footer class="article-foot">
+      <div class="end-actions">
+        <button class="btn grad" data-open-share="auto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> 分享到微信 / 朋友圈</button>
+        <a class="btn ghost" href="https://x.com/addyosmani/status/2136723307953262903" target="_blank" rel="noopener noreferrer nofollow">查看原文 ↗</a>
+        <button class="btn ghost" data-fav-toggle><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> <span class="fav-lbl">收藏</span></button>
+      </div>
+      <div class="share-panel">
+        <div class="sp-left">
+          <h3>微信扫码 · 转到手机上读</h3>
+          <p>扫右侧二维码即可在手机上打开本文；想发朋友圈，复制文案配这张二维码，或直接用系统分享。</p>
+          <div class="end-actions" style="margin-top:14px">
+            <button class="btn grad" id="panelShare">分享给微信好友</button>
+            <button class="btn ghost" id="panelCopy">复制朋友圈文案</button>
+          </div>
+        </div>
+        <div class="sp-qr"><canvas id="panelQr" data-px="150"></canvas></div>
+      </div>
+      <nav class="pn"><a class="prev" href="08.html"><span class="lbl">← 上一篇</span><span class="ttl">生者的黄金时代</span></a><a class="next" href="10.html"><span class="lbl">下一篇 →</span><span class="ttl">Boris Cherny：我如何使用 Claude Code</span></a></nav>
+    </footer>
+  </main>
+  <aside class="toc desk" aria-label="目录">
+    <h4>本文目录</h4>
+    <a class="lvl2" href="#sec-1">1. 教授 Claude 如何运行和测试你的应用程序。这有助于验证。</a><a class="lvl2" href="#sec-2">2. 给 Claude 整个雄心勃勃的问题版本</a><a class="lvl2" href="#sec-3">3. 描述结果并将步骤留给 Claude</a><a class="lvl2" href="#sec-4">4. 让 Claude 在你开始一个大项目之前进行面试</a><a class="lvl2" href="#sec-5">5. 使用第二个 Claude 挑战结论</a><a class="lvl2" href="#sec-6">6. 使用 Stop 回调触发测试</a><a class="lvl2" href="#sec-7">7. 如果你需要纠正 Claude 两次，请将其设为规则</a><a class="lvl2" href="#sec-8">8. 用通俗易懂的语言告诉自动模式它可以做什么和不能做什么</a><a class="lvl2" href="#sec-9">9. 将长时间任务移到云端并关闭您的笔记本电脑</a><a class="lvl2" href="#sec-10">10. 自动化重复性任务</a><a class="lvl2" href="#sec-11">11. 让 Claude 准备好拉取请求以进行合并</a><a class="lvl2" href="#sec-12">12. 在完成之前确定要审查的内容</a><a class="lvl2" href="#sec-13">结论</a>
+  </aside>
+</div>
+<footer class="footer"><div class="wrap">
+  <div class="row" style="align-items:center">
+    <div class="f-brand"><span class="bc-logo">FX</span><div>阅见 · 全球长文馆<span style="display:block;font-weight:400;font-size:12px;color:var(--text-3)">YUEJIAN · GLOBAL LONGFORM LIBRARY · 范式序合 出品</span></div></div>
+    <nav class="f-links"><a href="../index.html">书馆首页</a><a href="../index.html#guide">阅读导读</a><a href="../stats.html">数据台账</a><a href="../index.html#about">关于 · 名片</a><a href="mailto:Jnbno1@163.com">联系作者</a></nav>
+  </div>
+  <p class="copy-strong"><b>版权声明：</b>本站收录文章版权均归原作者及原发平台所有；中文译文由本地大模型生成，仅供学习交流、不作商业用途，每篇均附原文链接与出处。如权利人认为内容侵犯权益，请邮件联系 Jnbno1@163.com，我们将在 48 小时内删除。</p>
+  <p style="margin-top:10px"><strong>廖洲萍</strong> · 创始人 · 企业管理顾问 · AI 数字化转型顾问 ｜ +86 152 9783 5569 ｜ Jnbno1@163.com ｜ 江西赣州盈海家博城 ｜ 赣州市范式序合科技有限公司</p>
+  <p>新增文章：运行 <code>scripts/add_article.py &lt;链接&gt;</code>（支持 X 长文与全球网页文章）自动抓取 → 本地翻译 → 建站。数据台账仅记录匿名统计（随机访客 ID + 设备类型），不收集 IP、姓名或手机号。</p>
+</div></footer>
+<div class="dock">
+  <button class="only-mob" id="dockToc" title="目录" aria-label="目录"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+  <button id="dockPrefs" title="阅读设置" aria-label="阅读设置"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20L10 5l6 15M6.2 14.5h7.6M16 20l3-8 3 8M17 17.5h4"/></svg></button>
+  <button id="dockTop" class="top" title="返回顶部" aria-label="返回顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</div>
+<button id="resumeChip" class="btn resume-chip">⏵ 继续上次阅读</button>
+<div class="panel" id="prefsPanel">
+  <h5>阅读设置</h5>
+  <div class="seg" id="fontSeg"><button data-font="sans">黑体</button><button data-font="serif">宋体</button></div>
+  <label>字号<span style="display:flex;gap:6px;align-items:center"><button id="fsMinus" class="chip mini">A-</button><input type="range" id="fsRange" min="14" max="24" step="0.5" aria-label="字号"><button id="fsPlus" class="chip mini">A+</button></span></label>
+</div>
+<div class="modal-mask" id="tocSheet" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="目录">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>目录</h3><button class="sheet-close" data-close-toc aria-label="关闭">✕</button></div>
+    <nav class="toc-mob" id="tocMob"></nav>
+  </div>
+</div>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<div class="modal-mask" id="shareMask" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-label="分享">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h3>分享到微信 / 朋友圈</h3><button class="sheet-close" data-close aria-label="关闭">✕</button></div>
+    <div class="sheet-qr">
+      <div class="box"><canvas id="shareQr" data-px="188"></canvas></div>
+      <p>微信扫一扫、或截图/长按识别 · 手机端直接阅读</p>
+    </div>
+    <div class="share-grid">
+      <button class="share-item" id="shCopyLink"><span class="ic" style="background:#8b5cf6">链</span><span>复制链接<small>粘贴给微信好友</small></span></button>
+      <button class="share-item" id="shCopyPyq"><span class="ic" style="background:#22c55e">圈</span><span>复制朋友圈文案<small>配二维码发圈</small></span></button>
+      <button class="share-item" id="shNative"><span class="ic" style="background:#0ea5e9">享</span><span>系统分享<small>手机原生分享面板</small></span></button>
+      <button class="share-item" id="shSaveQr"><span class="ic" style="background:#f59e0b">码</span><span>保存二维码<small>存相册发朋友圈</small></span></button>
+    </div>
+    <div class="wx-guide" id="wxGuide">在微信里打开本页：点击右上角 <b>···</b> → <b>分享给朋友</b> 或 <b>分享到朋友圈</b>，即可带标题卡片分享。</div>
+  </div>
+</div>
+<script src="../assets/data/site-data.js"></script>
+<script src="../assets/data/meta-09.js"></script>
+<script src="../assets/js/qr.js"></script>
+<script src="../assets/js/share.js"></script>
+<script src="../assets/js/track.js"></script>
+<script src="../assets/js/reader.js"></script>
+</body>
+</html>
