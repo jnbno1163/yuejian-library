@@ -187,6 +187,23 @@
     var dockToc = $('#dockToc'); if (dockToc) dockToc.addEventListener('click', openTocSheet);
     $all('[data-close-toc]').forEach(function (b) { b.addEventListener('click', closeTocSheet); });
     var tm = $('#tocSheet'); if (tm) tm.addEventListener('click', function (e) { if (e.target === tm) closeTocSheet(); });
+    // 全文搜索直达：定位到 #p-N 段落并高亮 / #sec-N 小节
+    function flashHash() {
+      var h = location.hash;
+      if (!h || !/^#(p|sec)-\d+$/.test(h)) return;
+      var el = null;
+      try { el = document.querySelector(h); } catch (e) { }
+      if (!el) return;
+      if (h.indexOf('#p-') === 0) {
+        el.classList.remove('hit'); void el.offsetWidth; el.classList.add('hit');
+        setTimeout(function () { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 80);
+        setTimeout(function () { el.classList.remove('hit'); }, 5200);
+      } else {
+        setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, 80);
+      }
+    }
+    flashHash();
+    window.addEventListener('hashchange', flashHash);
     onScroll();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

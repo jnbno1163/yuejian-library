@@ -9,6 +9,8 @@
 
   var CAT_COLOR = {};
   list.forEach(function (a) { if (!CAT_COLOR[a.cat]) CAT_COLOR[a.cat] = a.color || '#8b5cf6'; });
+  var ART = {};
+  list.forEach(function (a) { ART[a.id] = a; });
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -93,6 +95,7 @@
         '<div class="card-stats">' +
         '<span title="原帖浏览量"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>' + XL.fmtNum(a.views) + '</span>' +
         '<span title="中文全文字数">' + XL.fmtNum(a.words) + '字</span>' +
+        (window.__AUDIO__ && window.__AUDIO__[a.id] ? '<span title="语音听书（晓晓朗读）">' + (window.XLI ? XLI.headphones : '') + Math.round((window.__AUDIO__[a.id].total || 0) / 60) + '分</span>' : '') +
         '</div>' + status +
         '<button class="fav-btn' + (fav ? ' on' : '') + '" data-fav="' + esc(a.id) + '" title="收藏" aria-label="收藏">' +
         '<svg viewBox="0 0 24 24" fill="' + (fav ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>' +
@@ -112,9 +115,63 @@
     });
   }
 
+  // ---------- 全文搜索（命中正文段落 → 直达 + 高亮） ----------
+  var IDX = window.__SEARCH_INDEX__ || {};
+  function renderSearchHits(qRaw) {
+    var box = $('#searchHits');
+    if (!box) return;
+    var q = String(qRaw || '').trim().toLowerCase();
+    if (q.length < 2) { box.hidden = true; box.innerHTML = ''; return; }
+    var hits = [], total = 0;
+    Object.keys(IDX).forEach(function (id) {
+      var per = 0, blocks = IDX[id];
+      for (var i = 0; i < blocks.length; i++) {
+        var b = blocks[i];
+        var pos = b.t.toLowerCase().indexOf(q);
+        if (pos >= 0) {
+          total++;
+          if (per < 3 && hits.length < 18) { per++; hits.push({ id: id, a: b.a, t: b.t, pos: pos, len: q.length, h: b.h }); }
+        }
+      }
+    });
+    box.innerHTML = '';
+    box.hidden = false;
+    if (!total) {
+      var e = document.createElement('div');
+      e.className = 'sh-empty';
+      e.textContent = '正文未命中「' + qRaw.trim() + '」';
+      box.appendChild(e);
+      return;
+    }
+    var head = document.createElement('div');
+    head.className = 'sh-head';
+    head.textContent = '全文命中 ' + total + ' 处 · 点击直达段落并高亮';
+    box.appendChild(head);
+    hits.forEach(function (hit) {
+      var art = ART[hit.id] || {};
+      var a = document.createElement('a');
+      a.className = 'sh-row';
+      a.href = 'article/' + hit.id + '.html#' + hit.a;
+      var meta = document.createElement('span');
+      meta.className = 'sh-meta';
+      meta.textContent = (art.cat || '') + ' · ' + (art.title || ('NO.' + hit.id)) + (hit.h ? ' · 小节' : '');
+      var sn = document.createElement('span');
+      sn.className = 'sh-sn';
+      var s0 = Math.max(0, hit.pos - 26), s1 = Math.min(hit.t.length, hit.pos + hit.len + 38);
+      sn.appendChild(document.createTextNode((s0 > 0 ? '…' : '') + hit.t.slice(s0, hit.pos)));
+      var mk = document.createElement('mark');
+      mk.textContent = hit.t.slice(hit.pos, hit.pos + hit.len);
+      sn.appendChild(mk);
+      sn.appendChild(document.createTextNode(hit.t.slice(hit.pos + hit.len, s1) + (s1 < hit.t.length ? '…' : '')));
+      a.appendChild(meta);
+      a.appendChild(sn);
+      box.appendChild(a);
+    });
+  }
+
   function bind() {
     var s = $('#search');
-    if (s) s.addEventListener('input', function () { state.q = s.value; renderCards(); });
+    if (s) s.addEventListener('input', function () { state.q = s.value; renderCards(); renderSearchHits(s.value); });
     var sel = $('#sort');
     if (sel) sel.addEventListener('change', function () { state.sort = sel.value; renderCards(); });
     var t = $('[data-theme-toggle]'); // 由 share.js 绑定

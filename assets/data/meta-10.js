@@ -1,2 +1,2 @@
-window.__META__ = {"id": "10", "title": "Boris Cherny：我如何使用 Claude Code", "desc": "Claude Code 创始人亲授工作流：每天并行跑多个 Agent 写代码，Projects、云端运行、自动模式……底层配置和习惯全部公开。", "author": "Boris Cherny", "date": "2026-12-23"};
+window.__META__ = {"id": "10", "title": "Boris Cherny：我如何使用 Claude Code", "desc": "Claude Code 创始人亲授工作流：每天并行跑多个 Agent 写代码，Projects、云端运行、自动模式……底层配置和习惯全部公开。", "author": "Boris Cherny", "date": "2026-12-23", "quotes": ["我在2024年创建了Claude Code。从那时起，团队已经发布了许多新功能，模型也变得更加强大。", "项目有助于解决这个问题，这是我目前写代码最喜欢的方式。", "如今，只需像对待同事一样给 Claude 发送一个高层次的提示。"]};
 window.__SHARE_META__ = {"title": "Boris Cherny：我如何使用 Claude Code · 阅见 · 藏书馆", "desc": "Claude Code 创始人亲授工作流：每天并行跑多个 Agent 写代码，Projects、云端运行、自动模式……底层配置和习惯全部公开。", "img": "../assets/img/10/cover.jpg"};
