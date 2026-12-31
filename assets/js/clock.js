@@ -61,6 +61,9 @@
     nodes.greet.forEach(function (el) { el.textContent = greet(d.getHours()); });
     nodes.lunar.forEach(function (el) { var t = lunarText(d); el.textContent = t || '农历'; if (!t) el.style.display = 'none'; });
     nodes.countdown.forEach(function (el) { el.textContent = countdownText(d); });
+    // 站点抬头年份：跨年零点自动滚动（如 2026 → 2027），永不陈旧
+    if (!nodes.year) nodes.year = $all('[data-live-year]');
+    nodes.year.forEach(function (el) { el.textContent = String(d.getFullYear()); });
   }
   paint();
   setInterval(paint, 1000);
