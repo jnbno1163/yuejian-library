@@ -1,2 +1,2 @@
 window.__META__ = {"id": "10", "title": "Boris Cherny：我如何使用 Claude Code", "desc": "Claude Code 创始人亲授工作流：每天并行跑多个 Agent 写代码，Projects、云端运行、自动模式……底层配置和习惯全部公开。", "author": "Boris Cherny", "date": "2026-12-23"};
-window.__SHARE_META__ = {"title": "Boris Cherny：我如何使用 Claude Code · 阅见 · 全球长文馆", "desc": "Claude Code 创始人亲授工作流：每天并行跑多个 Agent 写代码，Projects、云端运行、自动模式……底层配置和习惯全部公开。", "img": "../assets/img/10/cover.svg"};
+window.__SHARE_META__ = {"title": "Boris Cherny：我如何使用 Claude Code · 阅见 · 全球长文馆", "desc": "Claude Code 创始人亲授工作流：每天并行跑多个 Agent 写代码，Projects、云端运行、自动模式……底层配置和习惯全部公开。", "img": "../assets/img/10/cover.jpg"};
