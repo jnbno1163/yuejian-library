@@ -1,0 +1,55 @@
+/* ============================================================
+   阅见 · 藏书馆 — v5：实时日期时间条（此刻） / 今日金句 / 台账条时钟
+   苹果审美（克制玻璃 + 等宽数字） × GPT 版式（层级清晰、留白）
+   ============================================================ */
+
+/* ---------- 台账条里的实时时钟 ---------- */
+.tk-clock { color: var(--text-2); font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+@media (max-width: 520px) { .tk-clock { display: none; } }
+
+/* ---------- 首页「此刻」条 ---------- */
+.now-strip {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin: 22px 0 0; padding: 10px 16px; border-radius: 16px;
+  border: 1px solid var(--border);
+  background: linear-gradient(120deg, color-mix(in srgb, var(--viz-blue) 9%, transparent), transparent 62%), var(--surface);
+  font-size: 12.5px; color: var(--text-2);
+  width: fit-content; max-width: 100%;
+}
+.now-dot { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 0 rgba(34, 197, 94, .5); animation: livePulse 1.8s infinite; flex: none; }
+.now-greet { font-weight: 700; color: var(--text); }
+.now-full { font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--text); letter-spacing: .02em; white-space: nowrap; }
+.now-lunar, .now-cd { font-family: var(--font-mono); font-size: 11.5px; color: var(--text-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.now-sep { width: 1px; height: 12px; background: var(--border-strong); flex: none; }
+.now-pick {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 99px;
+  border: 1px solid color-mix(in srgb, var(--viz-violet) 45%, transparent);
+  background: color-mix(in srgb, var(--viz-violet) 12%, transparent); color: var(--text); font-size: 12px; max-width: 100%;
+  transition: transform .2s ease, border-color .2s ease;
+}
+.now-pick:hover { border-color: var(--viz-violet); transform: translateY(-1px); }
+.np-k { font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; color: var(--viz-violet); white-space: nowrap; }
+.np-v { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 320px; font-weight: 600; }
+@media (max-width: 980px) { .only-wide { display: none; } }
+@media (max-width: 760px) {
+  .now-strip { width: 100%; gap: 8px; padding: 9px 12px; margin-top: 16px; }
+  .now-pick { margin-left: 0; width: 100%; justify-content: space-between; }
+  .np-v { max-width: none; }
+}
+
+/* ---------- 今日金句（导读区尾部，按日轮换） ---------- */
+.daily-quote {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  margin-top: 18px; padding: 14px 18px; border-radius: 18px;
+  border: 1px solid var(--border);
+  background: linear-gradient(120deg, color-mix(in srgb, var(--viz-violet) 10%, transparent), color-mix(in srgb, var(--viz-blue) 6%, transparent));
+}
+.dq-k { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; color: var(--viz-violet); white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; }
+.dq-k i { font-style: normal; font-size: 10px; letter-spacing: 0; color: var(--text-3); border: 1px solid var(--border); border-radius: 99px; padding: 1px 7px; }
+.dq-v { flex: 1 1 320px; font-size: 14.5px; font-weight: 600; line-height: 1.7; color: var(--text); min-width: 0; }
+.dq-v:hover { color: var(--cyan); }
+.dq-src { font-size: 12px; color: var(--text-3); white-space: nowrap; }
+@media (max-width: 760px) { .dq-src { flex-basis: 100%; white-space: normal; } }
+
+/* ---------- 名片区（已移至页面最后）尾部留白 ---------- */
+.about:last-of-type { padding-bottom: clamp(36px, 6vw, 72px); }
