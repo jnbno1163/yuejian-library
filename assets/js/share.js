@@ -140,6 +140,8 @@
   // 当 serve.py 配置了公众号 WX_APPID/WX_APPSECRET 时，/api/wx-sign 可用，自动接管分享卡片标题/摘要/缩略图
   var wxReady = false;
   function initWxShare() {
+    // GitHub Pages 等纯静态托管没有 /api/wx-sign，直接跳过（避免 404 请求与报错）
+    if (/\.github\.io$/i.test(location.hostname)) return;
     fetch('/api/wx-sign?url=' + encodeURIComponent(location.href.split('#')[0]), { cache: 'no-store' }).then(function (r) {
       return r.json().catch(function () { return null; });   // 始终读完响应体，避免连接悬挂
     }).then(function (cfg) {
