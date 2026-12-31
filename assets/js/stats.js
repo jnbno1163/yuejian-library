@@ -538,7 +538,7 @@
     var s = state.snap; if (!s) return;
     var t = s.totals;
     XL.openShare({
-      title: 'X 年度长文库 · 阅读数据台账',
+      title: ((window.__SITE_CONFIG__ || {}).site_name || '阅见 · 藏书馆') + ' · 阅读数据台账',
       desc: '累计浏览 ' + n0(t.pv) + ' · 独立访客 ' + n0(t.uv) + ' · 分享 ' + n0(t.shares) + ' · 读完 ' + n0(t.completes),
       url: location.href.split('#')[0], a: ''
     });
